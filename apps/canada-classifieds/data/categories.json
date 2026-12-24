@@ -1,0 +1,286 @@
+[
+  {
+    "id": "auto",
+    "name": {
+      "ru": "Авто",
+      "en": "Vehicles"
+    },
+    "fields": [
+      {
+        "id": "year",
+        "label": {
+          "ru": "Год",
+          "en": "Year"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1980,
+        "max": 2030
+      },
+      {
+        "id": "mileage",
+        "label": {
+          "ru": "Пробег, км",
+          "en": "Mileage, km"
+        },
+        "type": "number",
+        "required": true,
+        "min": 0,
+        "max": 1000000
+      },
+      {
+        "id": "transmission",
+        "label": {
+          "ru": "КПП",
+          "en": "Transmission"
+        },
+        "type": "select",
+        "required": true,
+        "min": 0,
+        "max": 1000000,
+        "options": [
+          {
+            "value": "auto",
+            "label": {
+              "ru": "Автомат",
+              "en": "Automatic"
+            }
+          },
+          {
+            "value": "manual",
+            "label": {
+              "ru": "Механика",
+              "en": "Manual"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "housing",
+    "name": {
+      "ru": "Жильё",
+      "en": "Housing"
+    },
+    "fields": [
+      {
+        "id": "rooms",
+        "label": {
+          "ru": "Комнаты",
+          "en": "Rooms"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 20
+      },
+      {
+        "id": "area",
+        "label": {
+          "ru": "Площадь, м²",
+          "en": "Area, m²"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 10000
+      }
+    ]
+  },
+  {
+    "id": "electronics",
+    "name": {
+      "ru": "Электроника",
+      "en": "Electronics"
+    },
+    "fields": [
+      {
+        "id": "diagonal",
+        "label": {
+          "ru": "Диагональ, дюймы",
+          "en": "Screen size, inches"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 100
+      },
+      {
+        "id": "resolution",
+        "label": {
+          "ru": "Разрешение",
+          "en": "Resolution"
+        },
+        "type": "select",
+        "required": true,
+        "min": 0,
+        "max": 1000000,
+        "options": [
+          {
+            "value": "hd",
+            "label": {
+              "ru": "HD",
+              "en": "HD"
+            }
+          },
+          {
+            "value": "fhd",
+            "label": {
+              "ru": "Full HD",
+              "en": "Full HD"
+            }
+          },
+          {
+            "value": "uhd",
+            "label": {
+              "ru": "Ultra HD",
+              "en": "Ultra HD"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "appliances",
+    "name": {
+      "ru": "Бытовая техника",
+      "en": "Appliances"
+    },
+    "fields": [
+      {
+        "id": "capacity",
+        "label": {
+          "ru": "Объём, л",
+          "en": "Capacity, L"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 1000
+      },
+      {
+        "id": "condition",
+        "label": {
+          "ru": "Состояние",
+          "en": "Condition"
+        },
+        "type": "select",
+        "required": true,
+        "min": 0,
+        "max": 1000000,
+        "options": [
+          {
+            "value": "new",
+            "label": {
+              "ru": "Новое",
+              "en": "New"
+            }
+          },
+          {
+            "value": "used",
+            "label": {
+              "ru": "Б/у",
+              "en": "Used"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jobs",
+    "name": {
+      "ru": "Работа",
+      "en": "Jobs"
+    },
+    "fields": [
+      {
+        "id": "hours",
+        "label": {
+          "ru": "Часов в неделю",
+          "en": "Hours per week"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 60
+      },
+      {
+        "id": "schedule",
+        "label": {
+          "ru": "График",
+          "en": "Schedule"
+        },
+        "type": "select",
+        "required": true,
+        "min": 0,
+        "max": 1000000,
+        "options": [
+          {
+            "value": "full",
+            "label": {
+              "ru": "Полный день",
+              "en": "Full time"
+            }
+          },
+          {
+            "value": "part",
+            "label": {
+              "ru": "Частичная занятость",
+              "en": "Part time"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "services",
+    "name": {
+      "ru": "Услуги",
+      "en": "Services"
+    },
+    "fields": [
+      {
+        "id": "duration",
+        "label": {
+          "ru": "Длительность, ч",
+          "en": "Duration, hours"
+        },
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 24
+      },
+      {
+        "id": "mode",
+        "label": {
+          "ru": "Формат",
+          "en": "Format"
+        },
+        "type": "select",
+        "required": true,
+        "min": 0,
+        "max": 1000000,
+        "options": [
+          {
+            "value": "remote",
+            "label": {
+              "ru": "Удалённо",
+              "en": "Remote"
+            }
+          },
+          {
+            "value": "visit",
+            "label": {
+              "ru": "На месте",
+              "en": "In person"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

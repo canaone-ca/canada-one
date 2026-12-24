@@ -1,0 +1,402 @@
+[
+  {
+    "id": "rent",
+    "topic": "housing",
+    "time": "soon",
+    "people": [],
+    "ru": {
+      "title": "Разговор об аренде",
+      "description": "Консультант помогает составить просьбу об отсрочке платежа.",
+      "docs": [
+        "Копия договора аренды"
+      ],
+      "steps": [
+        "Выписать спорные пункты договора",
+        "Подготовить вопросы для встречи с владельцем"
+      ]
+    },
+    "en": {
+      "title": "Rent mediation",
+      "description": "A counsellor helps you draft a request to defer rent.",
+      "docs": [
+        "Copy of your lease"
+      ],
+      "steps": [
+        "List lease terms you want to discuss",
+        "Prepare questions for the landlord"
+      ]
+    }
+  },
+  {
+    "id": "move",
+    "topic": "housing",
+    "time": "plan",
+    "people": [],
+    "ru": {
+      "title": "Поиск жилья",
+      "description": "Помощь с подбором квартиры по бюджету и району.",
+      "docs": [
+        "Список ежемесячных расходов"
+      ],
+      "steps": [
+        "Выбрать удобные районы",
+        "Составить список вопросов для просмотра"
+      ]
+    },
+    "en": {
+      "title": "Home search",
+      "description": "Get help finding a rental by budget and neighbourhood.",
+      "docs": [
+        "Monthly expense list"
+      ],
+      "steps": [
+        "Choose neighbourhoods",
+        "Write questions for a viewing"
+      ]
+    }
+  },
+  {
+    "id": "family-rent",
+    "topic": "housing",
+    "time": "soon",
+    "people": [
+      "family"
+    ],
+    "ru": {
+      "title": "Помощь с арендой для семей",
+      "description": "Семье помогают найти временное жильё рядом со школой.",
+      "docs": [
+        "Подтверждение места учёбы"
+      ],
+      "steps": [
+        "Записать, сколько мест нужно",
+        "Уточнить маршрут до школы"
+      ]
+    },
+    "en": {
+      "title": "Family rental support",
+      "description": "Find a temporary home near school.",
+      "docs": [
+        "Proof of school enrolment"
+      ],
+      "steps": [
+        "List how many beds you need",
+        "Check the route to school"
+      ]
+    }
+  },
+  {
+    "id": "ride",
+    "topic": "health",
+    "time": "soon",
+    "people": [],
+    "ru": {
+      "title": "Поездка на приём",
+      "description": "Координатор подбирает транспорт до места приёма.",
+      "docs": [
+        "Подтверждение записи"
+      ],
+      "steps": [
+        "Указать адрес посадки",
+        "Уточнить, как вернуться домой"
+      ]
+    },
+    "en": {
+      "title": "Ride to an appointment",
+      "description": "A coordinator arranges a ride to your appointment.",
+      "docs": [
+        "Booking confirmation"
+      ],
+      "steps": [
+        "Choose a pickup address",
+        "Confirm the return trip"
+      ]
+    }
+  },
+  {
+    "id": "visit",
+    "topic": "health",
+    "time": "plan",
+    "people": [],
+    "ru": {
+      "title": "Подготовка к приёму",
+      "description": "Помощник собирает с вами вопросы для специалиста.",
+      "docs": [
+        "Письмо о записи"
+      ],
+      "steps": [
+        "Составить список вопросов",
+        "Уточнить, можно ли взять сопровождающего"
+      ]
+    },
+    "en": {
+      "title": "Appointment planning",
+      "description": "An assistant helps you prepare questions for a specialist.",
+      "docs": [
+        "Appointment letter"
+      ],
+      "steps": [
+        "Write down your questions",
+        "Ask if a companion can join"
+      ]
+    }
+  },
+  {
+    "id": "language",
+    "topic": "health",
+    "time": "plan",
+    "people": [
+      "new"
+    ],
+    "ru": {
+      "title": "Перевод на приёме",
+      "description": "Помощь с поиском переводчика для первого визита.",
+      "docs": [
+        "Приглашение на приём"
+      ],
+      "steps": [
+        "Выбрать язык разговора",
+        "Согласовать формат перевода"
+      ]
+    },
+    "en": {
+      "title": "Interpreting at a visit",
+      "description": "Arrange an interpreter for your first visit.",
+      "docs": [
+        "Visit invitation"
+      ],
+      "steps": [
+        "Choose a language",
+        "Agree on the interpreting format"
+      ]
+    }
+  },
+  {
+    "id": "food",
+    "topic": "benefits",
+    "time": "soon",
+    "people": [],
+    "ru": {
+      "title": "Набор продуктов",
+      "description": "Помощь с получением продуктов первой необходимости.",
+      "docs": [
+        "Список пищевых ограничений"
+      ],
+      "steps": [
+        "Уточнить состав набора",
+        "Выбрать место получения"
+      ]
+    },
+    "en": {
+      "title": "Food parcel",
+      "description": "Get help arranging a parcel of staple foods.",
+      "docs": [
+        "List of dietary restrictions"
+      ],
+      "steps": [
+        "Check the contents",
+        "Choose a pickup location"
+      ]
+    }
+  },
+  {
+    "id": "form",
+    "topic": "benefits",
+    "time": "plan",
+    "people": [],
+    "ru": {
+      "title": "Разбор заявления",
+      "description": "Специалист объясняет поля анкеты на пособие.",
+      "docs": [
+        "Черновик заявления"
+      ],
+      "steps": [
+        "Выделить непонятные поля",
+        "Сверить список приложений"
+      ]
+    },
+    "en": {
+      "title": "Benefit form review",
+      "description": "Get help understanding a benefit application.",
+      "docs": [
+        "Draft application"
+      ],
+      "steps": [
+        "Mark unclear fields",
+        "Review the attachment list"
+      ]
+    }
+  },
+  {
+    "id": "bills",
+    "topic": "benefits",
+    "time": "plan",
+    "people": [
+      "solo"
+    ],
+    "ru": {
+      "title": "Помощь с оплатой счетов",
+      "description": "Помощник разбирает расходы одного домохозяйства и варианты поддержки.",
+      "docs": [
+        "Копия счёта"
+      ],
+      "steps": [
+        "Отметить регулярные расходы",
+        "Уточнить варианты компенсации"
+      ]
+    },
+    "en": {
+      "title": "Household bills",
+      "description": "Review living costs and possible support for a single-person household.",
+      "docs": [
+        "Copy of a bill"
+      ],
+      "steps": [
+        "Identify recurring costs",
+        "Ask about reimbursement options"
+      ]
+    }
+  },
+  {
+    "id": "errands",
+    "topic": "seniors",
+    "time": "soon",
+    "people": [],
+    "ru": {
+      "title": "Доставка покупок",
+      "description": "Помощник забирает готовый заказ для пожилого человека.",
+      "docs": [
+        "Подтверждение заказа"
+      ],
+      "steps": [
+        "Согласовать место передачи",
+        "Проверить список покупок"
+      ]
+    },
+    "en": {
+      "title": "Shopping delivery",
+      "description": "A helper collects a prepared order for an older adult.",
+      "docs": [
+        "Order confirmation"
+      ],
+      "steps": [
+        "Agree on a drop-off location",
+        "Check the shopping list"
+      ]
+    }
+  },
+  {
+    "id": "visits",
+    "topic": "seniors",
+    "time": "plan",
+    "people": [],
+    "ru": {
+      "title": "Прогулки с сопровождающим",
+      "description": "Подбор спутника для прогулок пожилого человека.",
+      "docs": [
+        "Список удобных маршрутов"
+      ],
+      "steps": [
+        "Выбрать место встречи",
+        "Обсудить места для отдыха"
+      ]
+    },
+    "en": {
+      "title": "Walking companion",
+      "description": "Arrange company on walks for an older adult.",
+      "docs": [
+        "List of suitable routes"
+      ],
+      "steps": [
+        "Choose a meeting point",
+        "Discuss rest stops"
+      ]
+    }
+  },
+  {
+    "id": "device",
+    "topic": "seniors",
+    "time": "plan",
+    "people": [
+      "older"
+    ],
+    "ru": {
+      "title": "Освоение смартфона",
+      "description": "Индивидуальные занятия по настройке телефона.",
+      "docs": [
+        "Список нужных функций"
+      ],
+      "steps": [
+        "Выбрать удобный формат занятия",
+        "Потренироваться менять размер текста"
+      ]
+    },
+    "en": {
+      "title": "Smartphone basics",
+      "description": "Get individual help with phone settings.",
+      "docs": [
+        "List of useful features"
+      ],
+      "steps": [
+        "Choose a lesson format",
+        "Practise changing text size"
+      ]
+    }
+  },
+  {
+    "id": "entry",
+    "topic": "access",
+    "time": "soon",
+    "people": [],
+    "ru": {
+      "title": "Доступный вход",
+      "description": "Координатор помогает найти вход без ступенек.",
+      "docs": [
+        "План здания"
+      ],
+      "steps": [
+        "Уточнить, где находится пандус",
+        "Проверить доступ к лифту"
+      ]
+    },
+    "en": {
+      "title": "Step-free entrance",
+      "description": "A coordinator helps locate a step-free entrance.",
+      "docs": [
+        "Building plan"
+      ],
+      "steps": [
+        "Ask where the ramp is",
+        "Check lift access"
+      ]
+    }
+  },
+  {
+    "id": "format",
+    "topic": "access",
+    "time": "plan",
+    "people": [],
+    "ru": {
+      "title": "Документы крупным шрифтом",
+      "description": "Помощь с заказом материалов в удобном формате.",
+      "docs": [
+        "Образец документа"
+      ],
+      "steps": [
+        "Выбрать размер шрифта",
+        "Согласовать способ получения"
+      ]
+    },
+    "en": {
+      "title": "Large-print documents",
+      "description": "Arrange documents in an accessible format.",
+      "docs": [
+        "Sample document"
+      ],
+      "steps": [
+        "Choose a type size",
+        "Agree on a delivery method"
+      ]
+    }
+  }
+]

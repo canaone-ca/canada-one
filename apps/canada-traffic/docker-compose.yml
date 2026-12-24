@@ -1,0 +1,5 @@
+services:
+  traffic:
+    build: .
+    ports:
+      - "${BIND_ADDRESS:?Use docker.py}:18745:80"

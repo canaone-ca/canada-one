@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#C8102E">
+  <title>Подбор помощи · Canada One</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a id="skip" href="#content"></a>
+  <header><div class="wrap bar">
+    <strong><img alt="" src="icon.svg" width="34" height="34"> Canada One</strong>
+    <div role="group" id="font"><button id="normal">A</button><button id="large">A+</button></div>
+    <div role="group" id="language"><button id="ru" lang="ru" aria-label="Русский">RU</button><button id="en" lang="en" aria-label="English">EN</button></div>
+  </div></header>
+  <div class="wrap">
+    <h1></h1>
+    <p id="demo"></p>
+    <p id="offline" role="status" hidden></p>
+    <p id="warning" role="alert" hidden></p>
+    <nav><button id="now"></button><button id="catalog"></button></nav>
+    <main id="content" tabindex="-1"></main>
+    <footer><a href="https://canaone.ca/">Canada One ↗</a></footer>
+  </div>
+</body>
+</html>

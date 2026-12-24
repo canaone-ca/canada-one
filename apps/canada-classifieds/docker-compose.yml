@@ -1,0 +1,6 @@
+services:
+  classifieds:
+    build: .
+    network_mode: bridge
+    ports:
+      - "${BIND_ADDRESS:?Use docker.py}:18775:80"

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "story-01",
+    "city": "toronto",
+    "topic": "transport",
+    "date": "2026-12-24T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Новая петля автобуса свяжет набережную и жилой квартал",
+      "summary": "В демо-сценарии короткий маршрут получит две дополнительные остановки у прогулочной зоны.",
+      "body": [
+        "Автобус будет проходить через жилой квартал и возвращаться к набережной по соседней улице. Остановки в обоих направлениях обозначены разными цветами.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "New bus loop to link the waterfront and a residential block",
+      "summary": "In this demo scenario, a short route gains two stops near a walking area.",
+      "body": [
+        "The bus passes through a residential block and returns to the waterfront along the next street. Stops in opposite directions use different colours.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-02",
+    "city": "toronto",
+    "topic": "weather",
+    "date": "2026-12-24T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Утренний туман станет темой прогулки-наблюдения",
+      "summary": "В выдуманном прогнозе прохладное утро сменится ясным днём.",
+      "body": [
+        "Участники прогулки смогут сравнить видимость у воды и в глубине квартала. В сценарии предусмотрены короткая и длинная петли без обязательного общего старта.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Morning mist inspires an observation walk",
+      "summary": "In the fictional forecast, a cool morning gives way to a clear afternoon.",
+      "body": [
+        "Walk participants can compare visibility by the water and further inland. The scenario offers short and long loops without a mandatory group start.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-03",
+    "city": "toronto",
+    "topic": "events",
+    "date": "2026-12-23T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Во дворе появится вечер обмена настольными играми",
+      "summary": "Демо-событие объединяет тихую игровую зону и стол для обмена комплектами.",
+      "body": [
+        "Вымышленная площадка разделена на несколько столов по продолжительности партии. Рядом оставлено свободное место для знакомства с правилами без участия в игре.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "A courtyard evening for swapping board games",
+      "summary": "The demo event combines a quiet play area with a table for swapping sets.",
+      "body": [
+        "The fictional venue divides tables by game length. A separate space lets visitors learn the rules without joining a game.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-04",
+    "city": "toronto",
+    "topic": "services",
+    "date": "2026-12-23T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Районная мастерская введёт полку обмена инструментами",
+      "summary": "В демонстрационном сервисе инструменты можно будет оставить для соседей.",
+      "body": [
+        "На полке предусмотрены отдельные ячейки для ручного инструмента и расходных материалов. В вымышленном журнале посетитель отмечает предмет и планируемое время возврата.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Neighbourhood workshop adds a tool exchange shelf",
+      "summary": "The demonstration service lets neighbours leave tools for one another.",
+      "body": [
+        "The shelf has separate compartments for hand tools and supplies. A fictional log records each item and its planned return time.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-05",
+    "city": "vancouver",
+    "topic": "transport",
+    "date": "2026-12-22T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "У велоперехода испытают отдельную зону ожидания",
+      "summary": "Выдуманный проект разводит пешеходный поток и велосипеды у перекрёстка.",
+      "body": [
+        "Перед переходом нарисована небольшая площадка для велосипедов. Пешая дорожка в сценарии остаётся прямой, а поворот отмечен контрастной полосой.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Cycle crossing to test a separate waiting area",
+      "summary": "A fictional project separates pedestrians and bicycles near a junction.",
+      "body": [
+        "A small bicycle waiting area is marked before the crossing. In this scenario, the pedestrian path stays straight and a contrasting strip marks the turn.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-06",
+    "city": "vancouver",
+    "topic": "weather",
+    "date": "2026-12-22T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Дождливый день посвятят наблюдению за лужами",
+      "summary": "Демо-прогноз сопровождает городской маршрут с навесами.",
+      "body": [
+        "На выдуманной прогулке предлагают замечать, как вода собирается на разных покрытиях. Наблюдения можно записать на бумаге и сравнить после окончания дождя.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Rainy day brings a puddle observation activity",
+      "summary": "The demo forecast accompanies a walking route with sheltered stops.",
+      "body": [
+        "The fictional walk invites visitors to observe water collecting on different surfaces. Notes can be recorded on paper and compared after the rain.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-07",
+    "city": "vancouver",
+    "topic": "events",
+    "date": "2026-12-21T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Небольшой двор примет выставку бумажных городов",
+      "summary": "Вымышленная выставка покажет макеты улиц из переработанной бумаги.",
+      "body": [
+        "Макеты размещены на низких столах, чтобы их было удобно рассматривать с разных сторон. Рядом предусмотрена свободная зона, где посетители собирают собственный квартал.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Small courtyard hosts a paper city exhibition",
+      "summary": "A fictional exhibition presents street models made from reused paper.",
+      "body": [
+        "Models sit on low tables for viewing from different angles. A nearby open area lets visitors assemble a neighbourhood of their own.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-08",
+    "city": "vancouver",
+    "topic": "services",
+    "date": "2026-12-21T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "В читальном зале появятся тихие часы для работы",
+      "summary": "Демо-расписание выделяет время без групповых занятий.",
+      "body": [
+        "В вымышленном зале разделены места для разговоров и индивидуального чтения. На входе размещён простой указатель доступных столов без записи персональных данных.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Reading room introduces quiet working hours",
+      "summary": "The demo timetable sets aside time without group activities.",
+      "body": [
+        "The fictional room separates conversation areas from individual reading desks. A simple entrance board shows available tables without collecting personal details.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-09",
+    "city": "calgary",
+    "topic": "transport",
+    "date": "2026-12-20T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Пешеходную дорожку соединят с остановкой коротким проходом",
+      "summary": "Вымышленное изменение сокращает обход вокруг зелёной площадки.",
+      "body": [
+        "В сценарии проход идёт по краю площадки и не пересекает игровую зону. У обоих входов предусмотрено место, где можно остановиться и свериться с указателями.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Short passage links a footpath to a stop",
+      "summary": "A fictional change shortens the walk around a green space.",
+      "body": [
+        "The scenario places the passage along the edge without crossing the play area. Both entrances include space to pause and check the signs.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-10",
+    "city": "calgary",
+    "topic": "weather",
+    "date": "2026-12-20T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "После прохладной ночи откроют дневную прогулочную петлю",
+      "summary": "Демо-прогноз показывает заметную разницу между утром и днём.",
+      "body": [
+        "В выдуманном маршруте участки в тени чередуются с открытыми площадками. Для наблюдения за изменением температуры предложено вернуться в ту же точку через несколько часов.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Daytime walking loop follows a cool night",
+      "summary": "The demo forecast shows a clear difference between morning and afternoon.",
+      "body": [
+        "The fictional route alternates shaded sections with open spaces. Visitors can return to the same point a few hours later to observe a temperature change.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-11",
+    "city": "calgary",
+    "topic": "events",
+    "date": "2026-12-19T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Соседский зал проведёт обмен семенами для балконов",
+      "summary": "В демонстрационном событии есть столы для маленьких посадочных наборов.",
+      "body": [
+        "Каждый вымышленный набор снабжён карточкой с местом для описания условий выращивания. Пустые конверты лежат отдельно, чтобы посетители могли упаковать выбранные семена.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Community hall holds a balcony seed swap",
+      "summary": "The demonstration event provides tables for small planting kits.",
+      "body": [
+        "Each fictional kit has a card with space to describe growing conditions. Empty envelopes are available separately for visitors to pack their selections.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-12",
+    "city": "calgary",
+    "topic": "services",
+    "date": "2026-12-19T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Пункт повторного использования добавит зону проверки вещей",
+      "summary": "В демо-сервисе перед обменом можно осмотреть предмет на свободном столе.",
+      "body": [
+        "Стол расположен рядом с полкой для упаковки. В сценарии повреждённые предметы отделяют от готовых к обмену и прикрепляют описание состояния.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Reuse point adds an item inspection area",
+      "summary": "The demo service provides a free table for checking items before a swap.",
+      "body": [
+        "The table stands beside a packaging shelf. In the scenario, damaged items are separated from those ready to swap and receive a condition note.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-13",
+    "city": "montreal",
+    "topic": "transport",
+    "date": "2026-12-18T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "На остановочной площадке попробуют новую схему очереди",
+      "summary": "Выдуманная разметка оставляет свободным проход вдоль павильона.",
+      "body": [
+        "Очередь в сценарии начинается сбоку, а не перед входом в павильон. На покрытии обозначены направление движения и отдельное место для короткого ожидания.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Stop area tries a new queue layout",
+      "summary": "Fictional markings keep a path clear alongside the shelter.",
+      "body": [
+        "The scenario starts the queue at the side rather than in front of the shelter entrance. Ground markings show the walking direction and a separate short-wait space.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-14",
+    "city": "montreal",
+    "topic": "weather",
+    "date": "2026-12-18T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Снежные узоры станут поводом для утренних наблюдений",
+      "summary": "Вымышленная погодная заметка предлагает сравнить открытые и защищённые места.",
+      "body": [
+        "Демо-маршрут проходит вдоль невысоких ограждений и свободной площадки. На схеме отмечены точки, где рисунок снега можно рассмотреть с дорожки, не заходя на газон.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Snow patterns inspire morning observations",
+      "summary": "A fictional weather note compares open and sheltered places.",
+      "body": [
+        "The demo route follows low fences and an open square. A sketch marks places where snow patterns can be seen from the path without stepping onto the grass.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-15",
+    "city": "montreal",
+    "topic": "events",
+    "date": "2026-12-17T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Квартальный зал устроит день создания открыток",
+      "summary": "Демо-встреча посвящена простым рисункам городских деталей.",
+      "body": [
+        "В вымышленном зале подготовлены бумага и пустые карточки. Посетитель может выбрать короткое задание или работать над собственной открыткой в свободном темпе.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Neighbourhood hall offers a postcard-making day",
+      "summary": "The demo gathering focuses on simple drawings of city details.",
+      "body": [
+        "Paper and blank cards are ready in the fictional hall. Visitors can choose a short activity or work on their own postcards at their own pace.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-16",
+    "city": "montreal",
+    "topic": "services",
+    "date": "2026-12-17T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Общий шкаф для вещей получит понятные разделители",
+      "summary": "В демонстрационном проекте вещи сортируют по назначению.",
+      "body": [
+        "Внутри вымышленного шкафа предусмотрены отделения для сумок, сезонных аксессуаров и пустой упаковки. На дверце размещён пример того, как оставить краткое описание предмета.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Shared cupboard gains clearer dividers",
+      "summary": "The demonstration project sorts items by purpose.",
+      "body": [
+        "The fictional cupboard has sections for bags, seasonal accessories and empty packaging. A door notice shows how to leave a short item description.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-17",
+    "city": "ottawa",
+    "topic": "transport",
+    "date": "2026-12-16T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "У прогулочной аллеи появится место для парковки самокатов",
+      "summary": "Выдуманная площадка помогает освободить вход на дорожку.",
+      "body": [
+        "В демо-проекте стоянка находится в стороне от основного движения. Контур на покрытии показывает границы площадки, а соседний проход оставлен без стоек.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Walking avenue adds a scooter parking spot",
+      "summary": "A fictional parking area helps keep the path entrance clear.",
+      "body": [
+        "The demo project places parking away from the main flow. A ground outline shows the area boundaries while the adjacent passage has no racks.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-18",
+    "city": "ottawa",
+    "topic": "weather",
+    "date": "2026-12-16T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Переменная облачность станет темой дневника неба",
+      "summary": "В демо-прогнозе несколько облачных промежутков чередуются с прояснениями.",
+      "body": [
+        "В выдуманном дневнике предусмотрены три поля для зарисовок в разное время дня. Участники сравнивают форму облаков, не пытаясь составлять настоящий прогноз.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Changing cloud cover becomes a sky diary activity",
+      "summary": "The demo forecast alternates cloudy spells and brighter intervals.",
+      "body": [
+        "The fictional diary offers three spaces for sketches at different times of day. Participants compare cloud shapes without trying to produce a real forecast.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-19",
+    "city": "ottawa",
+    "topic": "events",
+    "date": "2026-12-15T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "На открытой площадке пройдёт обмен головоломками",
+      "summary": "Демонстрационное событие рассчитано на спокойное общение и обмен наборами.",
+      "body": [
+        "Вымышленные столы разделены по размеру наборов. Рядом оставлены свободные подносы, чтобы можно было проверить комплектность перед обменом.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Outdoor space hosts a puzzle swap",
+      "summary": "The demonstration event offers relaxed conversation and puzzle exchanges.",
+      "body": [
+        "Fictional tables are grouped by set size. Spare trays nearby let visitors check that pieces are present before swapping.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-20",
+    "city": "ottawa",
+    "topic": "services",
+    "date": "2026-12-15T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Городская комната добавит стол для заполнения бумажных форм",
+      "summary": "В демо-сервисе предусмотрено тихое место без записи и регистрации.",
+      "body": [
+        "На вымышленном столе лежат чистая бумага и образцы организации документов. Сервис в сценарии предоставляет только место для работы и не принимает заявления.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Community room adds a desk for paper forms",
+      "summary": "The demo service offers a quiet space without booking or registration.",
+      "body": [
+        "The fictional desk holds blank paper and examples of document organisation. In this scenario, the service only provides workspace and does not accept applications.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-21",
+    "city": "edmonton",
+    "topic": "transport",
+    "date": "2026-12-14T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Короткий маршрут соединит две прогулочные зоны",
+      "summary": "Вымышленная транспортная заметка описывает удобный проход через квартал.",
+      "body": [
+        "В демо-схеме путь начинается у небольшой площади и заканчивается рядом с зелёной аллеей. На развилке предусмотрен указатель с двумя направлениями.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Short route connects two walking areas",
+      "summary": "A fictional transport brief describes a convenient passage through a block.",
+      "body": [
+        "The demo sketch starts at a small square and ends near a green avenue. A sign at the fork shows two directions.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-22",
+    "city": "edmonton",
+    "topic": "weather",
+    "date": "2026-12-14T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Ветер станет темой наблюдений на открытой площади",
+      "summary": "Демонстрационный прогноз описывает переменчивый день без реальных измерений.",
+      "body": [
+        "В вымышленном задании сравнивают движение бумажной ленты у стены и на открытом месте. Результат записывают словами, а не используют как совет для поездки.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Wind becomes an observation theme in an open square",
+      "summary": "The demonstration forecast describes a changeable day without real measurements.",
+      "body": [
+        "The fictional activity compares a paper ribbon beside a wall and in an open spot. Results are recorded in words rather than used as travel advice.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-23",
+    "city": "edmonton",
+    "topic": "events",
+    "date": "2026-12-13T16:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Маленькая выставка расскажет о звуках двора",
+      "summary": "Демо-событие предлагает нарисовать звуковую карту без записей голосов.",
+      "body": [
+        "На вымышленной площадке лежат пустые планы двора. Участники отмечают условными значками шелест листвы, шаги и шум дождя, затем сравнивают рисунки.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Small exhibition explores courtyard sounds",
+      "summary": "The demo event invites visitors to draw a sound map without recording voices.",
+      "body": [
+        "Blank courtyard plans are available at the fictional venue. Participants use symbols for rustling leaves, footsteps and rain, then compare their drawings.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  },
+  {
+    "id": "story-24",
+    "city": "edmonton",
+    "topic": "services",
+    "date": "2026-12-13T09:00:00Z",
+    "readingMinutes": 1,
+    "ru": {
+      "title": "Полка обмена книгами получит раздел коротких текстов",
+      "summary": "В демонстрационном сервисе небольшие издания собраны отдельно.",
+      "body": [
+        "В вымышленном разделе есть место для буклетов, сборников и пустых закладок. Посетители могут оставить записку о состоянии книги без имени и контактных данных.",
+        "В этом выдуманном примере внимание уделено понятной организации пространства: видимым указателям, свободным проходам и возможности выбрать удобный темп. Подробности нужны для проверки карточки и полного текста в приложении.",
+        "Новость создана исключительно для демонстрации. У неё нет реального организатора, расписания или места проведения; планировать посещение по этому тексту не следует."
+      ]
+    },
+    "en": {
+      "title": "Book exchange shelf adds a short-reading section",
+      "summary": "The demonstration service groups shorter publications separately.",
+      "body": [
+        "The fictional section has room for booklets, collections and blank bookmarks. Visitors can leave a condition note without a name or contact details.",
+        "This fictional example focuses on clear organisation: visible signs, open passages and the freedom to choose a comfortable pace. These details demonstrate how the card and full story work in the app.",
+        "This story exists solely as a demonstration. It has no real organiser, timetable or venue; this text should not be used to plan a visit."
+      ]
+    }
+  }
+]

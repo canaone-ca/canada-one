@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!index.html
+!*.js
+!*.css
+!*.svg
+!*.png
+!manifest.webmanifest
+!config.json
+!data/
+!data/*.json
+!art/
+!art/*.svg

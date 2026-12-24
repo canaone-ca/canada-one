@@ -1,0 +1,31 @@
+{
+  "stations": [
+    {"id":"a1","ru":"Иней","en":"Frost","x":56,"y":146,"zone":3,"label":"top"},
+    {"id":"a2","ru":"Луч","en":"Ray","x":56,"y":240,"zone":3,"label":"bottom"},
+    {"id":"a3","ru":"Роса","en":"Dew","x":138,"y":240,"zone":2,"label":"bottom"},
+    {"id":"ab","ru":"Клён","en":"Maple","x":220,"y":240,"zone":1,"label":"topLeft"},
+    {"id":"a5","ru":"Маяк","en":"Flare","x":310,"y":240,"zone":1,"label":"bottom"},
+    {"id":"ac","ru":"Лира","en":"Lyre","x":400,"y":240,"zone":1,"label":"topRight"},
+    {"id":"a7","ru":"Дюна","en":"Dune","x":490,"y":240,"zone":2,"label":"bottom"},
+    {"id":"a8","ru":"Шёлк","en":"Silk","x":580,"y":240,"zone":2,"label":"top"},
+    {"id":"a9","ru":"Чайка","en":"Gull","x":580,"y":330,"zone":3,"label":"bottom"},
+    {"id":"b1","ru":"Мята","en":"Mint","x":220,"y":54,"zone":3,"label":"left"},
+    {"id":"b2","ru":"Кедр","en":"Cedar","x":220,"y":140,"zone":2,"label":"left"},
+    {"id":"b4","ru":"Свеча","en":"Wick","x":220,"y":325,"zone":1,"label":"left"},
+    {"id":"bc","ru":"Парус","en":"Sail","x":220,"y":415,"zone":2,"label":"topLeft"},
+    {"id":"b6","ru":"Сова","en":"Owl","x":220,"y":496,"zone":3,"label":"right"},
+    {"id":"c1","ru":"Лотос","en":"Lotus","x":400,"y":54,"zone":3,"label":"right"},
+    {"id":"c2","ru":"Янтарь","en":"Amber","x":400,"y":140,"zone":2,"label":"right"},
+    {"id":"c4","ru":"Лён","en":"Flax","x":400,"y":325,"zone":1,"label":"right"},
+    {"id":"c5","ru":"Опал","en":"Opal","x":400,"y":415,"zone":2,"label":"right"},
+    {"id":"c6","ru":"Звон","en":"Chime","x":310,"y":415,"zone":2,"label":"bottom"},
+    {"id":"c8","ru":"Липа","en":"Lime","x":138,"y":415,"zone":2,"label":"bottom"},
+    {"id":"c9","ru":"Перо","en":"Quill","x":56,"y":415,"zone":3,"label":"top"},
+    {"id":"c10","ru":"Луна","en":"Moon","x":56,"y":496,"zone":3,"label":"right"}
+  ],
+  "lines": [
+    {"id":"A","ru":"Заря","en":"Dawn","color":"#b20c45","stops":["a1","a2","a3","ab","a5","ac","a7","a8","a9"],"minutes":[3,4,3,3,3,4,2,4]},
+    {"id":"B","ru":"Волна","en":"Wave","color":"#0759a6","stops":["b1","b2","ab","b4","bc","b6"],"minutes":[4,3,2,4,3]},
+    {"id":"C","ru":"Сирень","en":"Lilac","color":"#7235ae","stops":["c1","c2","ac","c4","c5","c6","bc","c8","c9","c10"],"minutes":[3,4,4,4,7,7,4,3,4]}
+  ]
+}

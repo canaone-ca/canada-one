@@ -1,0 +1,103 @@
+*{box-sizing:border-box}
+:root{--ink:#132942;--muted:#465d74;--red:#c8102e;--line:#dce4ec}
+body{margin:0;background:#f4f7fa;color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+.wrap{width:min(1080px,93%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.bar,.bar strong,.title,.heading,.bar div,button,nav,.reading,.weeklist span,article{display:flex;align-items:center}
+.bar{gap:16px;min-height:74px}
+.bar strong{margin-right:auto;gap:10px;font-size:23px;letter-spacing:-1px}
+.bar div{background:#edf1f5;border-radius:12px;padding:3px}
+button,select{cursor:pointer;font:inherit;color:inherit;font-weight:650;border:0;border-radius:9px;background:transparent;padding:9px 14px;justify-content:center;gap:8px}
+button:hover,select:hover{background:#ffe9ed}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #005bb5;outline-offset:3px}
+.bar button{font-size:14px;min-width:43px;padding:7px 10px}
+[aria-pressed=true]{background:white;color:var(--red);box-shadow:0 1px 5px #16365922}
+.title{gap:13px;margin:26px auto 18px;flex-wrap:wrap}
+h1,h2,p{margin:0}
+h1{font-size:36px;letter-spacing:-1.6px}
+h2{font-size:23px;letter-spacing:-.7px}
+.title span{font-size:13px;font-weight:700;color:#9e1128;background:#ffe5ea;border-radius:40px;padding:5px 11px}
+#offline{background:#dce7f1;color:var(--ink)}
+label{margin-left:auto}
+select{background:white;border:1px solid #c0cedb;min-width:200px}
+nav,.stats,.weeklist,article,.hours div{border-radius:18px;border:1px solid var(--line);background:white;box-shadow:0 4px 14px #15355904}
+nav{padding:5px;gap:4px;margin-bottom:18px}
+nav button{flex:auto;font-size:15px;min-height:45px}
+[aria-current=page]{background:var(--red);color:white;border-radius:13px}
+[aria-current=page]:hover{background:#ab0924}
+svg{fill:none;width:22px;height:22px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hero{background:linear-gradient(90deg,#d9effc 0%,#d9effc 27%,transparent 60%),url(winter.svg) right bottom/auto 100% no-repeat,linear-gradient(#9ecff1,#ebf7ff);border-radius:23px;padding:30px 42px;min-height:280px}
+.hero small{font-weight:600;color:#294a63}
+.reading{font-weight:650;font-size:94px;letter-spacing:-6px;line-height:1.15;gap:29px}
+.reading svg{width:71px;height:71px;stroke-width:1.35;color:#135b8c}
+.hero h2{font-size:26px}
+.hero p{margin-top:5px;font-weight:550}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;padding:18px 0}
+.stats div{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:18px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats svg,article svg{grid-row:span 2;color:#176293;background:#e6f4ff;width:50px;height:50px;padding:11px;border-radius:15px}
+small{font-size:14px;color:var(--muted)}
+.stats b,.hours b{font-size:21px}
+.heading{justify-content:space-between;margin:26px 0 14px;flex-wrap:wrap;gap:6px}
+.heading button,a{color:var(--red);font-size:15px}
+.hours{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.hours div{padding:15px 3px;display:grid;justify-items:center;gap:6px}
+.hours div>svg,.weeklist svg{width:32px;height:32px;color:#22699a}
+.hours .clear.clear,.weeklist .clear{color:#995900;fill:#ffd071}
+.hours span{display:flex;align-items:center;font-size:13px;color:#135982;gap:3px}
+.hours span svg{width:14px;height:14px}
+.weeklist div{display:grid;grid-template-columns:1.3fr 1.3fr 52px 1fr 52px;align-items:center;gap:16px;padding:17px 30px}
+.weeklist div+div{border-top:1px solid var(--line)}
+.weeklist span{gap:12px}
+.weeklist small{text-align:right;font-size:16px}
+.weeklist i{background:#ecf1f5;border-radius:10px}
+.weeklist i:after{content:'';display:block;margin-left:var(--left);width:min(var(--width),100% - var(--left));height:8px;border-radius:10px;background:linear-gradient(90deg,#237ab8,#e69e46)}
+.cards{display:grid;gap:12px;margin-bottom:16px}
+article{padding:25px;gap:20px}
+article p{font-size:18px;font-weight:550}
+article .alerts{background:#ffe8eb;color:var(--red)}
+footer{margin:35px 0;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:850px){
+  nav button{flex-direction:column;gap:4px;font-size:13px;padding:8px 4px}
+  .stats div{grid-template-columns:auto;justify-items:center;text-align:center;padding:0 3px}
+  .stats svg{grid-row:auto;width:32px;height:32px;padding:5px;margin-bottom:6px}
+  .hours{grid-template-columns:repeat(3,1fr)}
+  .hero{background-size:100% 100%,auto 80%,100% 100%;padding:24px}
+}
+@media(max-width:610px){
+  .bar{gap:6px;min-height:60px}
+  .bar strong{font-size:16px;letter-spacing:-.6px;gap:5px}
+  .bar img{width:25px;height:25px}
+  .bar button{font-size:12px;min-width:32px;padding:8px 6px}
+  .title{margin:15px auto 12px;gap:8px}
+  h1{font-size:27px}
+  .title span{font-size:11px;padding:4px 8px}
+  label,select{width:100%}
+  nav{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;margin-bottom:12px;border-radius:15px}
+  nav button{grid-column:span 2;flex-direction:row;font-size:12px;gap:4px;min-height:39px}
+  nav button:nth-child(n+4){grid-column:span 3}
+  nav svg{width:16px;height:16px}
+  .hero{min-height:230px;padding:18px;background:linear-gradient(110deg,#ddf1ff 16%,transparent 80%),url(winter.svg) right bottom/auto 66% no-repeat,linear-gradient(#a7d6f5,#eefaff);border-radius:18px}
+  .reading{font-size:61px;gap:16px;letter-spacing:-3px}
+  .reading svg{width:40px;height:40px}
+  .hero h2{font-size:20px}
+  .hero p{background:#e5f5ffed;border-radius:8px;font-size:13px;padding:4px 6px;width:fit-content}
+  .stats{padding:12px 0;margin-top:10px}
+  .stats div{grid-template-rows:38px 35px auto}
+  .stats b{font-size:16px}
+  small{font-size:12px}
+  .heading{margin:18px 0 10px}
+  h2{font-size:18px}
+  .heading button{font-size:12px;padding:8px 0}
+  .hours{gap:6px}
+  .hours div{padding:10px 0;border-radius:13px}
+  .weeklist div{grid-template-columns:1fr 1fr 40px 40px;gap:5px;font-size:13px;padding:16px 8px}
+  .weeklist small{font-size:13px}
+  .weeklist b:last-child{text-align:right}
+  .weeklist i{display:none}
+  .weeklist span{gap:4px}
+  .weeklist svg{width:20px;height:20px}
+  article{padding:16px;gap:12px;align-items:start}
+  article p{font-size:16px}
+  article svg{width:40px;height:40px;padding:8px}
+}

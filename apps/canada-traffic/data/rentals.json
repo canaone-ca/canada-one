@@ -1,0 +1,7 @@
+[
+  {"ru":"Студия у воды","en":"Waterside studio","station":"bc","rent":1380},
+  {"ru":"Лофт с террасой","en":"Terrace loft","station":"c1","rent":1450},
+  {"ru":"Мансарда","en":"Attic suite","station":"a1","rent":1310},
+  {"ru":"Квартира у сада","en":"Garden flat","station":"a5","rent":1350},
+  {"ru":"Домик с патио","en":"Patio cottage","station":"c10","rent":1325}
+]

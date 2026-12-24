@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="sky" x2="0.35" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#d6f4f4"/></linearGradient></defs>
+<rect x="0" y="0" width="360" height="240" rx="0" fill="url(#sky)"/>
+<circle cx="270" cy="69" r="52" fill="#ffffff"/>
+<rect x="0" y="181" width="360" height="59" rx="0" fill="#f5fbff"/>
+<path d="M0 182H360" fill="none" stroke="#b9daf1" stroke-width="2"/>
+<path d="M41 74h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="59" cy="59" r="2" fill="#5984a3"/>
+<path d="M303 128h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="321" cy="113" r="2" fill="#5984a3"/>
+<path d="M285 43h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="303" cy="28" r="2" fill="#5984a3"/>
+<ellipse cx="180" cy="198" rx="114" ry="10" fill="#b3d2e5"/>
+<rect x="75" y="35" width="181" height="154" rx="2" fill="#b9daf1" stroke="#173658" stroke-width="3"/>
+<rect x="84" y="44" width="163" height="135" rx="0" fill="#e1f3fc"/>
+<path d="M165 42V182M81 111H247" fill="none" stroke="#ffffff" stroke-width="7"/>
+<rect x="66" y="185" width="200" height="11" rx="3" fill="#ffffff" stroke="#173658" stroke-width="3"/>
+<path d="M113 76h18m-9 -9v18" fill="none" stroke="#387fc1" stroke-width="3"/>
+<path d="M197 139h18m-9 -9v18" fill="none" stroke="#387fc1" stroke-width="3"/>
+<path d="M125 156h18m-9 -9v18" fill="none" stroke="#387fc1" stroke-width="3"/>
+<g transform="rotate(-28 230 127)">
+<rect x="178" y="88" width="108" height="14" rx="4" fill="#173658"/>
+<rect x="187" y="102" width="90" height="8" rx="3" fill="#42afa8"/>
+<rect x="225" y="108" width="14" height="92" rx="6" fill="#387fc1" stroke="#173658" stroke-width="3"/>
+</g>
+</svg>

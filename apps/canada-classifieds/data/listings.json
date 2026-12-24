@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "demo-0-0",
+    "category": "auto",
+    "title": {
+      "ru": "Красный хетчбэк с подогревом сидений",
+      "en": "Red hatchback with heated seats"
+    },
+    "city": "Toronto",
+    "price": 8500,
+    "date": "2026-12-15",
+    "attributes": {
+      "year": 2015,
+      "mileage": 128400,
+      "transmission": "auto"
+    },
+    "description": {
+      "ru": [
+        "Ездили в основном по городу. В узком дворе выручали короткий капот и задние датчики парковки.",
+        "В сентябре заменили передние колодки. На заднем бампере осталась царапина от велосипедной педали."
+      ],
+      "en": [
+        "We mostly drove it in town. The short hood and rear parking sensors made our tight courtyard easy to navigate.",
+        "We replaced the front brake pads in September. A bike pedal left a scratch on the rear bumper."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Два ключа",
+        "Зимние шины на дисках"
+      ],
+      "en": [
+        "Two keys",
+        "Winter tires on rims"
+      ]
+    }
+  },
+  {
+    "id": "demo-0-1",
+    "category": "auto",
+    "title": {
+      "ru": "Синий универсал с поперечинами на крыше",
+      "en": "Blue wagon with roof rails and crossbars"
+    },
+    "city": "Vancouver",
+    "price": 16400,
+    "date": "2026-12-11",
+    "attributes": {
+      "year": 2018,
+      "mileage": 96500,
+      "transmission": "auto"
+    },
+    "description": {
+      "ru": [
+        "Возили на крыше два каяка. Крепления для лодок уже сняли, а поперечины оставляем покупателю.",
+        "Задний ряд складывается в ровный пол. Под ковриком багажника есть отдельный лоток для грязной обуви."
+      ],
+      "en": [
+        "We carried two kayaks on the roof. We took off the kayak cradles but the crossbars come with the car.",
+        "The rear seats fold flat. A separate bin under the cargo mat keeps muddy boots away from the rest of your gear."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Полный привод",
+        "Съёмная шторка багажника"
+      ],
+      "en": [
+        "All-wheel drive",
+        "Retractable cargo cover"
+      ]
+    }
+  },
+  {
+    "id": "demo-0-2",
+    "category": "auto",
+    "title": {
+      "ru": "Белый пикап с длинным кузовом",
+      "en": "White pickup with an eight-foot bed"
+    },
+    "city": "Calgary",
+    "price": 23900,
+    "date": "2026-12-08",
+    "attributes": {
+      "year": 2019,
+      "mileage": 153200,
+      "transmission": "auto"
+    },
+    "description": {
+      "ru": [
+        "После закрытия столярной мастерской продаю рабочий пикап. Листы фанеры длиной восемь футов ложатся в кузов при закрытом борте.",
+        "На внутренней стороне борта следы от погрузки. В октябре заменил аккумулятор и сохранил чек."
+      ],
+      "en": [
+        "I'm selling my work truck after closing my woodworking shop. It takes eight-foot sheets of plywood with the tailgate closed.",
+        "Loading lumber left marks inside the tailgate. I put in a new battery in October and kept the receipt."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Кабина на троих",
+        "Резиновый вкладыш в кузове"
+      ],
+      "en": [
+        "Three-seat cab",
+        "Rubber bed mat"
+      ]
+    }
+  },
+  {
+    "id": "demo-0-3",
+    "category": "auto",
+    "title": {
+      "ru": "Серый седан с шестиступенчатой механикой",
+      "en": "Grey sedan with a six-speed manual"
+    },
+    "city": "Ottawa",
+    "price": 11250,
+    "date": "2026-12-07",
+    "attributes": {
+      "year": 2017,
+      "mileage": 106870,
+      "transmission": "manual"
+    },
+    "description": {
+      "ru": [
+        "Машина каждый день ходит по трассе, поэтому пробег немного вырастет. На шестой передаче в салоне тихо.",
+        "Сцепление меняли на 92 тысячах километров. На капоте видны мелкие сколы от гравия."
+      ],
+      "en": [
+        "I still commute on the highway, so the mileage will go up a little. The cabin is quiet in sixth gear.",
+        "The clutch was replaced at 92,000 km. There are small stone chips on the hood."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Круиз-контроль",
+        "Двигатель 1,8 л"
+      ],
+      "en": [
+        "Cruise control",
+        "1.8 L engine"
+      ]
+    }
+  },
+  {
+    "id": "demo-0-4",
+    "category": "auto",
+    "title": {
+      "ru": "Жёлтое купе с люком",
+      "en": "Yellow coupe with a sunroof"
+    },
+    "city": "Montreal",
+    "price": 13800,
+    "date": "2026-12-12",
+    "attributes": {
+      "year": 2013,
+      "mileage": 78200,
+      "transmission": "manual"
+    },
+    "description": {
+      "ru": [
+        "Летом выезжаю на нём за город, зимой храню в гараже. Люк открывается полностью, уплотнитель поменял прошлой весной.",
+        "Сзади два небольших места. На боковине водительского кресла потёрлась ткань, шов цел."
+      ],
+      "en": [
+        "I drive it out of town in summer and garage it each winter. The sunroof slides all the way back and got a new seal last spring.",
+        "There are two small seats in the back. The fabric on the driver's bolster shows wear, but the seam is intact."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Легкосплавные диски 17 дюймов",
+        "Штатная аудиосистема"
+      ],
+      "en": [
+        "17-inch alloy wheels",
+        "Original stereo"
+      ]
+    }
+  },
+  {
+    "id": "demo-0-5",
+    "category": "auto",
+    "title": {
+      "ru": "Семиместный зелёный минивэн",
+      "en": "Green seven-passenger minivan"
+    },
+    "city": "Edmonton",
+    "price": 21750,
+    "date": "2026-12-06",
+    "attributes": {
+      "year": 2020,
+      "mileage": 119600,
+      "transmission": "auto"
+    },
+    "description": {
+      "ru": [
+        "Во втором ряду два отдельных кресла с проходом между ними. Дети сами проходили назад, даже когда оба кресла были заняты.",
+        "Правая сдвижная дверь иногда закрывается со второй попытки в сильный мороз. Слева привод работает ровно."
+      ],
+      "en": [
+        "Two individual seats in the middle row leave an aisle. Our kids could walk to the back even with both seats occupied.",
+        "In extreme cold the right sliding door sometimes takes two tries to close. The left power door works smoothly."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Камера заднего вида",
+        "Третий ряд убирается в пол"
+      ],
+      "en": [
+        "Backup camera",
+        "Third row folds into the floor"
+      ]
+    }
+  },
+  {
+    "id": "demo-1-0",
+    "category": "housing",
+    "title": {
+      "ru": "Студия с арочным окном во двор",
+      "en": "Studio with an arched courtyard window"
+    },
+    "city": "Toronto",
+    "price": 1890,
+    "date": "2026-12-09",
+    "attributes": {
+      "rooms": 1,
+      "area": 36
+    },
+    "description": {
+      "ru": [
+        "Сдаю на год студию на втором этаже. Под окном помещается письменный стол, а кровать можно поставить в нишу у входа.",
+        "В месячную плату входят вода и отопление. Электричество оплачивается отдельно по счётчику."
+      ],
+      "en": [
+        "I'm renting this second-floor studio for a year. There's room for a desk under the window and a bed in the alcove by the entrance.",
+        "Monthly rent includes water and heat. Electricity is metered separately."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Прачечная в цоколе",
+        "Лестница без лифта"
+      ],
+      "en": [
+        "Laundry room downstairs",
+        "Stairs only"
+      ]
+    }
+  },
+  {
+    "id": "demo-1-1",
+    "category": "housing",
+    "title": {
+      "ru": "Квартира с отдельной спальней и балконом",
+      "en": "One-bedroom apartment with a balcony"
+    },
+    "city": "Vancouver",
+    "price": 2580,
+    "date": "2026-12-10",
+    "attributes": {
+      "rooms": 2,
+      "area": 54
+    },
+    "description": {
+      "ru": [
+        "С балкона видны верхушки клёнов. Утром солнце попадает в гостиную, спальня выходит на теневую сторону.",
+        "Сдаём без мебели с января. В аренду за месяц включены место в велопарковке и небольшая кладовая."
+      ],
+      "en": [
+        "The balcony looks out over maple trees. Morning sun reaches the living room while the bedroom stays shaded.",
+        "Available unfurnished in January. Monthly rent covers a bike parking spot and a small storage locker."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Стиральная машина в квартире",
+        "Балкон 6 м²"
+      ],
+      "en": [
+        "In-suite washer",
+        "6 m² balcony"
+      ]
+    }
+  },
+  {
+    "id": "demo-1-2",
+    "category": "housing",
+    "title": {
+      "ru": "Таунхаус с гаражом и тремя спальнями",
+      "en": "Three-bedroom townhouse with garage"
+    },
+    "city": "Calgary",
+    "price": 2240,
+    "date": "2026-12-15",
+    "attributes": {
+      "rooms": 4,
+      "area": 118
+    },
+    "description": {
+      "ru": [
+        "Из гаража сразу попадаешь в прихожую с сушилкой для обуви. На первом этаже общая кухня-гостиная, все спальни наверху.",
+        "Цена указана за месяц при аренде на год. Жильцы сами оплачивают газ и электричество и чистят снег перед гаражом."
+      ],
+      "en": [
+        "The garage leads into a mudroom with a boot dryer. The kitchen and living space share the main floor, with all bedrooms upstairs.",
+        "The monthly rate is for a one-year lease. Tenants pay gas and power and clear the driveway."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Два санузла",
+        "Огороженный дворик"
+      ],
+      "en": [
+        "Two bathrooms",
+        "Fenced patio"
+      ]
+    }
+  },
+  {
+    "id": "demo-1-3",
+    "category": "housing",
+    "title": {
+      "ru": "Квартира с библиотекой вдоль стены",
+      "en": "One-bedroom suite with built-in bookshelves"
+    },
+    "city": "Ottawa",
+    "price": 2010,
+    "date": "2026-12-04",
+    "attributes": {
+      "rooms": 2,
+      "area": 61
+    },
+    "description": {
+      "ru": [
+        "В гостиной целая стена полок от пола до потолка. Возле окна оставили свободное место под кресло и торшер.",
+        "С февраля можно снять на шесть месяцев. В цену за месяц входит парковка за домом, интернет подключаете сами."
+      ],
+      "en": [
+        "Floor-to-ceiling bookshelves line one living room wall. We left a spot by the window for an armchair and a reading lamp.",
+        "A six-month lease is available from February. Monthly rent includes parking behind the building. You'll arrange your own internet."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Дубовый паркет",
+        "Кухня с дверью"
+      ],
+      "en": [
+        "Oak parquet",
+        "Separate enclosed kitchen"
+      ]
+    }
+  },
+  {
+    "id": "demo-1-4",
+    "category": "housing",
+    "title": {
+      "ru": "Лофт с кирпичной стеной и высокими потолками",
+      "en": "Loft with exposed brick and high ceilings"
+    },
+    "city": "Montreal",
+    "price": 1740,
+    "date": "2026-12-08",
+    "attributes": {
+      "rooms": 1,
+      "area": 67
+    },
+    "description": {
+      "ru": [
+        "В бывшей швейной мастерской сохранили кирпичную кладку и балки. Большие окна выходят на запад, вечером много света.",
+        "Спальное место отделено раздвижной ширмой. Отопление входит в месячную аренду, летом можно поставить переносной кондиционер."
+      ],
+      "en": [
+        "The brickwork and beams date back to the building's days as a sewing workshop. Tall west-facing windows bring in evening light.",
+        "A sliding screen divides off the sleeping area. Monthly rent covers heating, and portable air conditioners are welcome in summer."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Потолки 3,6 м",
+        "Грузовой лифт для переезда"
+      ],
+      "en": [
+        "3.6 m ceilings",
+        "Freight elevator for move-in"
+      ]
+    }
+  },
+  {
+    "id": "demo-1-5",
+    "category": "housing",
+    "title": {
+      "ru": "Дом с крытым крыльцом и яблоней",
+      "en": "Bungalow with a covered porch and apple tree"
+    },
+    "city": "Edmonton",
+    "price": 1975,
+    "date": "2026-12-13",
+    "attributes": {
+      "rooms": 3,
+      "area": 94
+    },
+    "description": {
+      "ru": [
+        "Сдаётся одноэтажный дом с двумя спальнями. Из кухни есть выход во двор, где летом можно разбить грядки.",
+        "За указанную сумму в месяц сдаём весь дом вместе с подвалом. Коммунальные услуги и уход за газоном на жильцах."
+      ],
+      "en": [
+        "This two-bedroom bungalow is for rent. The kitchen opens onto a yard with space for a vegetable garden.",
+        "Monthly rent covers the whole house, including the basement. Tenants handle utilities and lawn care."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Два места на подъездной дорожке",
+        "Сарай для инвентаря"
+      ],
+      "en": [
+        "Driveway for two cars",
+        "Garden shed"
+      ]
+    }
+  },
+  {
+    "id": "demo-2-0",
+    "category": "electronics",
+    "title": {
+      "ru": "Матовый монитор на поворотной стойке",
+      "en": "Matte monitor with a pivot stand"
+    },
+    "city": "Toronto",
+    "price": 115,
+    "date": "2026-12-09",
+    "attributes": {
+      "diagonal": 24,
+      "resolution": "fhd"
+    },
+    "description": {
+      "ru": [
+        "Использовал вторым экраном для чтения документов. Стойка поворачивает панель вертикально и регулируется по высоте одной рукой.",
+        "На основании след от кружки. Сам экран чистый, при проверке на белом фоне тёмных точек не увидел."
+      ],
+      "en": [
+        "I used this as a second screen for documents. The panel rotates into portrait mode and the height adjusts with one hand.",
+        "A mug left a ring on the base. The screen is clean and I saw no dark spots on a white test image."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Частота 75 Гц",
+        "В комплекте видеокабель 1,5 м"
+      ],
+      "en": [
+        "75 Hz refresh rate",
+        "1.5 m video cable included"
+      ]
+    }
+  },
+  {
+    "id": "demo-2-1",
+    "category": "electronics",
+    "title": {
+      "ru": "Телевизор 4K на двух ножках",
+      "en": "50-inch 4K TV with two feet"
+    },
+    "city": "Vancouver",
+    "price": 340,
+    "date": "2026-12-14",
+    "attributes": {
+      "diagonal": 50,
+      "resolution": "uhd"
+    },
+    "description": {
+      "ru": [
+        "После перестановки телевизор не помещается на новую тумбу. Между крайними точками ножек 98 см, проверьте ширину своей полки.",
+        "На пульте стёрлись стрелки громкости, обе кнопки работают. Родную коробку с пенопластом сохранили."
+      ],
+      "en": [
+        "After rearranging the room we found the TV too wide for our new console. Allow 98 cm across the feet on your shelf.",
+        "The volume markings have worn off the remote but both buttons work. We kept the original box and foam inserts."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Три видеовхода",
+        "Оптический аудиовыход"
+      ],
+      "en": [
+        "Three video inputs",
+        "Optical audio output"
+      ]
+    }
+  },
+  {
+    "id": "demo-2-2",
+    "category": "electronics",
+    "title": {
+      "ru": "Переносной экран в складном чехле",
+      "en": "Portable monitor with a folding cover"
+    },
+    "city": "Calgary",
+    "price": 125,
+    "date": "2026-12-05",
+    "attributes": {
+      "diagonal": 16,
+      "resolution": "fhd"
+    },
+    "description": {
+      "ru": [
+        "Брал в поездки как дополнительный экран к ноутбуку. Магнитный чехол складывается треугольником и держит панель под двумя углами.",
+        "Отдельного аккумулятора нет. Для работы по одному кабелю нужен порт с передачей видео и питанием."
+      ],
+      "en": [
+        "I took this along as a second laptop screen on trips. The magnetic cover folds into a triangular stand with two viewing angles.",
+        "There's no built-in battery. Single-cable use requires a port that supplies both power and video."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Масса без чехла 760 г",
+        "Короткий кабель USB-C"
+      ],
+      "en": [
+        "760 g without the cover",
+        "Short USB-C cable"
+      ]
+    }
+  },
+  {
+    "id": "demo-2-3",
+    "category": "electronics",
+    "title": {
+      "ru": "Лёгкий ноутбук с подсветкой клавиш",
+      "en": "Lightweight laptop with backlit keys"
+    },
+    "city": "Ottawa",
+    "price": 395,
+    "date": "2026-12-11",
+    "attributes": {
+      "diagonal": 14,
+      "resolution": "fhd"
+    },
+    "description": {
+      "ru": [
+        "Печатала на нём конспекты и проводила видеовстречи. Одного заряда сейчас хватает примерно на пять часов работы с текстом.",
+        "На крышке остался светлый прямоугольник от наклейки. Перед передачей сброшу систему до заводских настроек."
+      ],
+      "en": [
+        "I used it for lecture notes and video calls. A charge now lasts about five hours of writing.",
+        "A sticker left a pale rectangle on the lid. I'll reset the laptop to factory settings before pickup."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Оперативная память 16 ГБ",
+        "Твердотельный накопитель 512 ГБ"
+      ],
+      "en": [
+        "16 GB RAM",
+        "512 GB solid-state drive"
+      ]
+    }
+  },
+  {
+    "id": "demo-2-4",
+    "category": "electronics",
+    "title": {
+      "ru": "Графический дисплей с пером для рисования",
+      "en": "Pen display for digital illustration"
+    },
+    "city": "Montreal",
+    "price": 265,
+    "date": "2026-12-02",
+    "attributes": {
+      "diagonal": 22,
+      "resolution": "fhd"
+    },
+    "description": {
+      "ru": [
+        "Рисовал на нём раскадровки. Подставка наклоняется почти до горизонтали, удобно вести длинные линии от плеча.",
+        "Для работы подключается к компьютеру. На защитной плёнке есть тонкие линии от пера, заметные только при выключенном экране."
+      ],
+      "en": [
+        "I drew storyboards on this display. The stand tilts nearly flat, leaving room for long strokes from the shoulder.",
+        "It needs a computer to run. Fine pen marks on the screen protector are only visible when the display is off."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Перо без батарейки",
+        "Шесть запасных наконечников"
+      ],
+      "en": [
+        "Battery-free pen",
+        "Six spare nibs"
+      ]
+    }
+  },
+  {
+    "id": "demo-2-5",
+    "category": "electronics",
+    "title": {
+      "ru": "Большой настенный телевизор с кронштейном",
+      "en": "65-inch wall-mounted TV with bracket"
+    },
+    "city": "Edmonton",
+    "price": 460,
+    "date": "2026-12-12",
+    "attributes": {
+      "diagonal": 65,
+      "resolution": "uhd"
+    },
+    "description": {
+      "ru": [
+        "Смотрели на нём хоккей в общей комнате. Кронштейн позволяет слегка наклонить экран вниз, настольной подставки уже нет.",
+        "К моменту вывоза снимем телевизор со стены. Коробки нет, понадобятся два человека и плотное одеяло для перевозки."
+      ],
+      "en": [
+        "We watched hockey on this in the family room. The bracket tilts down slightly and we no longer have the tabletop stand.",
+        "We'll take the TV down before pickup. Bring two people and a thick moving blanket as the box is gone."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Пульт с голосовым поиском",
+        "Боковой разъём для флешки"
+      ],
+      "en": [
+        "Voice search remote",
+        "Side USB port for a flash drive"
+      ]
+    }
+  },
+  {
+    "id": "demo-3-0",
+    "category": "appliances",
+    "title": {
+      "ru": "Мини-холодильник под столешницу",
+      "en": "Under-counter mini fridge"
+    },
+    "city": "Toronto",
+    "price": 95,
+    "date": "2026-12-13",
+    "attributes": {
+      "capacity": 92,
+      "condition": "used"
+    },
+    "description": {
+      "ru": [
+        "Стоял под рабочей поверхностью в фотостудии. В дверцу входит двухлитровая бутылка, верхняя полка снимается для высоких кувшинов.",
+        "После переезда больше не нужен. Слева внизу небольшая вмятина, дверь закрывается плотно."
+      ],
+      "en": [
+        "This sat under the counter at our photo studio. The door holds a two-litre bottle and the top shelf lifts out for tall pitchers.",
+        "We no longer need it after moving. There's a small dent low on the left side and the door seals tightly."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Высота 84 см",
+        "Дверца с переставными петлями"
+      ],
+      "en": [
+        "84 cm tall",
+        "Reversible door"
+      ]
+    }
+  },
+  {
+    "id": "demo-3-1",
+    "category": "appliances",
+    "title": {
+      "ru": "Морозильный ларь с подвесной корзиной",
+      "en": "Chest freezer with a hanging basket"
+    },
+    "city": "Vancouver",
+    "price": 210,
+    "date": "2026-12-11",
+    "attributes": {
+      "capacity": 198,
+      "condition": "used"
+    },
+    "description": {
+      "ru": [
+        "Замораживали в нём летние ягоды и овощи. Мелкие пакеты удобно держать сверху в корзине, снизу помещаются три ящика.",
+        "Перед продажей разморозили и вымыли. Оставим включённым накануне осмотра, чтобы можно было проверить температуру."
+      ],
+      "en": [
+        "We stored summer berries and vegetables in it. Small bags stay handy in the basket, with room for three bins below.",
+        "We've defrosted and cleaned it. We'll plug it in the night before a viewing so you can check the temperature."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Слив в передней стенке",
+        "Ширина 82 см"
+      ],
+      "en": [
+        "Front drain plug",
+        "82 cm wide"
+      ]
+    }
+  },
+  {
+    "id": "demo-3-2",
+    "category": "appliances",
+    "title": {
+      "ru": "Красная микроволновка с двумя ручками",
+      "en": "Red microwave with dial controls"
+    },
+    "city": "Calgary",
+    "price": 89,
+    "date": "2026-12-06",
+    "attributes": {
+      "capacity": 23,
+      "condition": "new"
+    },
+    "description": {
+      "ru": [
+        "Получили в подарок, а в новой кухне уже есть встроенная печь. Коробку открыли только для проверки комплекта.",
+        "Верхней ручкой выбирается мощность, нижней заводится таймер. Стеклянный поддон ещё в заводской упаковке."
+      ],
+      "en": [
+        "This was a gift and our new kitchen already has a built-in microwave. We opened the box just to check the contents.",
+        "The top dial sets power and the lower one winds the timer. The glass turntable is still in its factory wrapping."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Мощность 800 Вт",
+        "Поддон диаметром 27 см"
+      ],
+      "en": [
+        "800 W output",
+        "27 cm turntable"
+      ]
+    }
+  },
+  {
+    "id": "demo-3-3",
+    "category": "appliances",
+    "title": {
+      "ru": "Настольная духовка для хлеба и пиццы",
+      "en": "Countertop oven for bread and pizza"
+    },
+    "city": "Ottawa",
+    "price": 78,
+    "date": "2026-12-10",
+    "attributes": {
+      "capacity": 32,
+      "condition": "used"
+    },
+    "description": {
+      "ru": [
+        "Пекла в ней по две небольшие буханки за раз. Круглая форма на 30 см проходит между направляющими.",
+        "Вентилятор можно выключить для сдобы. На противне остались пятна от масла, решётка чистая."
+      ],
+      "en": [
+        "I baked two small loaves at a time in this oven. A 30 cm round pan fits between the rack guides.",
+        "The fan switches off for delicate bakes. The tray has oil stains and the wire rack is clean."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Нагрев до 230 °C",
+        "Съёмный поддон для крошек"
+      ],
+      "en": [
+        "Heats to 230°C",
+        "Removable crumb tray"
+      ]
+    }
+  },
+  {
+    "id": "demo-3-4",
+    "category": "appliances",
+    "title": {
+      "ru": "Винный шкаф с деревянными полками",
+      "en": "Wine cooler with wooden shelves"
+    },
+    "city": "Montreal",
+    "price": 320,
+    "date": "2026-12-14",
+    "attributes": {
+      "capacity": 105,
+      "condition": "used"
+    },
+    "description": {
+      "ru": [
+        "В шкаф входит 36 стандартных бутылок. Для широких бутылок я вынимал нижнюю полку, она сохранилась.",
+        "При запуске компрессора слышен короткий гул. Шкаф рассчитан на свободную установку с зазором сзади."
+      ],
+      "en": [
+        "The cooler holds 36 standard bottles. I took out the bottom shelf for wider bottles and still have it.",
+        "The compressor hums briefly at startup. This freestanding unit needs ventilation space at the back."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Одна температурная зона",
+        "Подсветка с выключателем"
+      ],
+      "en": [
+        "Single temperature zone",
+        "Switchable interior light"
+      ]
+    }
+  },
+  {
+    "id": "demo-3-5",
+    "category": "appliances",
+    "title": {
+      "ru": "Двухдверный холодильник с морозилкой слева",
+      "en": "Side-by-side fridge with freezer on the left"
+    },
+    "city": "Edmonton",
+    "price": 1090,
+    "date": "2026-12-05",
+    "attributes": {
+      "capacity": 566,
+      "condition": "new"
+    },
+    "description": {
+      "ru": [
+        "Заказали до установки кухонных шкафов и ошиблись с шириной ниши. Холодильник стоит в упаковке, к сети его не подключали.",
+        "Корпус шириной 91 см. Перед вывозом стоит измерить все дверные проёмы, особенно на поворотах."
+      ],
+      "en": [
+        "We ordered before the cabinets went in and misjudged the opening. The fridge is still packed and has never been plugged in.",
+        "The cabinet is 91 cm wide. Measure the doorways along your route before pickup, especially around tight corners."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Два ящика для овощей",
+        "Высота с петлями 179 см"
+      ],
+      "en": [
+        "Two crisper drawers",
+        "179 cm high including hinges"
+      ]
+    }
+  },
+  {
+    "id": "demo-4-0",
+    "category": "jobs",
+    "title": {
+      "ru": "Пекарь в утреннюю смену",
+      "en": "Early morning bread baker"
+    },
+    "city": "Toronto",
+    "price": 24,
+    "date": "2026-12-07",
+    "attributes": {
+      "hours": 40,
+      "schedule": "full"
+    },
+    "description": {
+      "ru": [
+        "К открытию выпекаем багеты и булочки, после первой партии ставим тесто на завтра. Нужен пекарь, который умеет отслеживать расстойку по виду теста.",
+        "Смена начинается в пять утра со вторника по субботу. Оплата почасовая, первый месяц работаете в паре со старшим пекарем."
+      ],
+      "en": [
+        "We bake baguettes and rolls for opening, then mix tomorrow's dough. We're looking for a baker who can judge proofing by eye.",
+        "Shifts start at 5 a.m. Tuesday through Saturday. Pay is hourly and you'll work alongside our lead baker for the first month."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Пять смен по восемь часов",
+        "Фартуки стираем в пекарне"
+      ],
+      "en": [
+        "Five eight-hour shifts",
+        "Aprons laundered on site"
+      ]
+    }
+  },
+  {
+    "id": "demo-4-1",
+    "category": "jobs",
+    "title": {
+      "ru": "Флорист на три дня в неделю",
+      "en": "Florist for three days a week"
+    },
+    "city": "Vancouver",
+    "price": 22,
+    "date": "2026-12-09",
+    "attributes": {
+      "hours": 18,
+      "schedule": "part"
+    },
+    "description": {
+      "ru": [
+        "По четвергам принимаем срезанные цветы, по пятницам и субботам собираем букеты на заказ. Ищем человека с опытом спиральной сборки.",
+        "Каждая смена длится шесть часов. Ставка указана за час, время на подготовку витрины тоже оплачиваем."
+      ],
+      "en": [
+        "Cut flowers arrive on Thursdays. Fridays and Saturdays are for custom bouquets. We're looking for someone familiar with spiral hand-tying.",
+        "Each shift lasts six hours. The rate is hourly and includes paid time to set up the display."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Секаторы выдаём",
+        "Нужны фото трёх своих букетов"
+      ],
+      "en": [
+        "Pruners provided",
+        "Bring photos of three bouquets you've made"
+      ]
+    }
+  },
+  {
+    "id": "demo-4-2",
+    "category": "jobs",
+    "title": {
+      "ru": "Кладовщик на склад запчастей",
+      "en": "Parts warehouse stock clerk"
+    },
+    "city": "Calgary",
+    "price": 25,
+    "date": "2026-12-13",
+    "attributes": {
+      "hours": 37,
+      "schedule": "full"
+    },
+    "description": {
+      "ru": [
+        "На утренней приёмке сверяем маркировку коробок с накладными. После обеда собираем мелкие заказы для ремонтных мастерских.",
+        "Работа по будням с почасовой оплатой. В пятницу заканчиваем на три часа раньше, чем в остальные дни."
+      ],
+      "en": [
+        "Morning deliveries involve matching carton labels to packing slips. Afternoons are for picking small orders for repair shops.",
+        "Weekday shifts pay by the hour. Friday finishes three hours earlier than the other workdays."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Обучим работе со сканером",
+        "Коробки до 15 кг"
+      ],
+      "en": [
+        "Scanner training provided",
+        "Cartons weigh up to 15 kg"
+      ]
+    }
+  },
+  {
+    "id": "demo-4-3",
+    "category": "jobs",
+    "title": {
+      "ru": "Веломеханик для сезонного обслуживания",
+      "en": "Bike mechanic for seasonal tune-ups"
+    },
+    "city": "Ottawa",
+    "price": 28,
+    "date": "2026-12-14",
+    "attributes": {
+      "hours": 24,
+      "schedule": "part"
+    },
+    "description": {
+      "ru": [
+        "В мастерскую чаще всего привозят городские велосипеды. Нужен механик, который самостоятельно выправит восьмёрку и настроит переключатели.",
+        "Предлагаем три полных смены в неделю, одна из них в субботу. Платим за час работы, включая время на приём велосипеда."
+      ],
+      "en": [
+        "Most bikes coming through the shop are city commuters. We need a mechanic who can true a wheel and index gears independently.",
+        "We offer three full shifts a week, including Saturday. The hourly rate covers bike intake as well as bench time."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Отдельная ремонтная стойка",
+        "Заказы ведём на планшете"
+      ],
+      "en": [
+        "Dedicated repair stand",
+        "Work orders on a tablet"
+      ]
+    }
+  },
+  {
+    "id": "demo-4-4",
+    "category": "jobs",
+    "title": {
+      "ru": "Переплётчик для малых тиражей",
+      "en": "Bookbinder for short print runs"
+    },
+    "city": "Montreal",
+    "price": 26,
+    "date": "2026-12-10",
+    "attributes": {
+      "hours": 35,
+      "schedule": "full"
+    },
+    "description": {
+      "ru": [
+        "Делаем альбомы и блокноты партиями по 20–50 штук. В работу входят раскрой картона, обтяжка крышек тканью и сборка под прессом.",
+        "Нужен опыт ручного переплёта. Платим по часам, на знакомство с нашим оборудованием отводим две оплачиваемые смены."
+      ],
+      "en": [
+        "We make albums and notebooks in batches of 20 to 50. You'll cut board, cover cases in cloth and assemble books under a press.",
+        "Hand-binding experience is required. Pay is hourly, with two paid shifts to get familiar with our equipment."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "График с понедельника по пятницу",
+        "Семь рабочих часов в день"
+      ],
+      "en": [
+        "Monday to Friday",
+        "Seven working hours a day"
+      ]
+    }
+  },
+  {
+    "id": "demo-4-5",
+    "category": "jobs",
+    "title": {
+      "ru": "Бариста выходного дня",
+      "en": "Weekend barista"
+    },
+    "city": "Edmonton",
+    "price": 20,
+    "date": "2026-12-03",
+    "attributes": {
+      "hours": 16,
+      "schedule": "part"
+    },
+    "description": {
+      "ru": [
+        "По выходным открываем кофейню в восемь. Первый час один бариста работает с молоком, второй принимает заказы, затем меняемся.",
+        "Ищем человека, который умеет настроить помол перед открытием. К почасовой ставке добавляются чаевые за смену."
+      ],
+      "en": [
+        "We open at eight on weekends. For the first hour one barista steams milk while the other takes orders, then we switch.",
+        "We're looking for someone who can dial in the grinder before opening. Shift tips are on top of the hourly wage."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Суббота и воскресенье",
+        "Кофе и обед за счёт кофейни"
+      ],
+      "en": [
+        "Saturday and Sunday",
+        "Coffee and lunch on the house"
+      ]
+    }
+  },
+  {
+    "id": "demo-5-0",
+    "category": "services",
+    "title": {
+      "ru": "Соберу стеллаж и выровняю полки",
+      "en": "Shelving unit assembly and levelling"
+    },
+    "city": "Toronto",
+    "price": 130,
+    "date": "2026-12-12",
+    "attributes": {
+      "duration": 2,
+      "mode": "visit"
+    },
+    "description": {
+      "ru": [
+        "Привезу инструмент и соберу один стеллаж шириной до двух метров. Сначала разложу детали на защитном коврике и сверю крепёж с инструкцией.",
+        "В цену двухчасового выезда входит крепление к подходящей стене. Заранее уточните материал стены, чтобы я подобрал анкеры."
+      ],
+      "en": [
+        "I'll bring tools and assemble one shelving unit up to two metres wide. I'll lay the parts on a protective mat and check the hardware against the instructions.",
+        "The two-hour visit includes anchoring to a suitable wall. Let me know the wall material in advance so I can bring matching anchors."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Выставлю стойки по уровню",
+        "Сложу упаковку для переработки"
+      ],
+      "en": [
+        "Uprights checked with a level",
+        "Packaging flattened for recycling"
+      ]
+    }
+  },
+  {
+    "id": "demo-5-1",
+    "category": "services",
+    "title": {
+      "ru": "Акварель по видеосвязи — рисуем дождь",
+      "en": "Paint a rainy street in watercolour online"
+    },
+    "city": "Vancouver",
+    "price": 45,
+    "date": "2026-12-08",
+    "attributes": {
+      "duration": 1,
+      "mode": "remote"
+    },
+    "description": {
+      "ru": [
+        "За час напишем мокрую улицу на листе размером с открытку. Покажу сверху, как оставить светлые отражения в лужах без белой краски.",
+        "Цена за индивидуальный урок. Перед встречей пришлю простой контур, который можно перенести на бумагу заранее."
+      ],
+      "en": [
+        "In an hour we'll paint a wet street on postcard-sized paper. An overhead camera shows how to leave bright puddle reflections without white paint.",
+        "The fee covers a private lesson. I'll send a simple outline beforehand so you can trace it onto your paper."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Понадобятся три цвета",
+        "Подойдёт одна круглая кисть"
+      ],
+      "en": [
+        "You'll need three colours",
+        "One round brush is enough"
+      ]
+    }
+  },
+  {
+    "id": "demo-5-2",
+    "category": "services",
+    "title": {
+      "ru": "Вымою окна и сетки на первом этаже",
+      "en": "Ground-floor window and screen cleaning"
+    },
+    "city": "Calgary",
+    "price": 165,
+    "date": "2026-12-07",
+    "attributes": {
+      "duration": 3,
+      "mode": "visit"
+    },
+    "description": {
+      "ru": [
+        "За один выезд вымою с обеих сторон до восьми окон, доступных с земли. Сниму москитные сетки и промою их отдельно.",
+        "На работу закладываю три часа. В стоимость входит очистка направляющих, для промывки понадобится доступ к воде."
+      ],
+      "en": [
+        "One visit covers both sides of up to eight windows reachable from the ground. I'll remove the insect screens and wash them separately.",
+        "I allow three hours for the job. The price includes cleaning the tracks. I'll need access to water for rinsing."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Рамы протру вручную",
+        "Работу в мороз перенесём"
+      ],
+      "en": [
+        "Frames wiped by hand",
+        "Visits rescheduled in freezing weather"
+      ]
+    }
+  },
+  {
+    "id": "demo-5-3",
+    "category": "services",
+    "title": {
+      "ru": "Восстановлю цвета на старых сканах",
+      "en": "Colour correction for scanned family photos"
+    },
+    "city": "Ottawa",
+    "price": 85,
+    "date": "2026-12-06",
+    "attributes": {
+      "duration": 2,
+      "mode": "remote"
+    },
+    "description": {
+      "ru": [
+        "Уберу жёлтый оттенок и мелкие пылинки на пяти отсканированных снимках. Сначала согласуем цвет одного кадра, затем обработаю остальные.",
+        "Цена за два часа обработки готовых файлов. Бумажные оригиналы остаются у вас, глубокие разрывы в этот объём не входят."
+      ],
+      "en": [
+        "I'll correct yellow casts and remove small dust spots from five scans. We'll agree on the colour of the first image before I edit the rest.",
+        "The fee covers two hours of work on existing files. You keep the prints. Repairing major tears falls outside this package."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Копии для печати в TIFF",
+        "Уменьшенные версии для телефона"
+      ],
+      "en": [
+        "TIFF copies for printing",
+        "Smaller versions for your phone"
+      ]
+    }
+  },
+  {
+    "id": "demo-5-4",
+    "category": "services",
+    "title": {
+      "ru": "Настрою домашнее пианино",
+      "en": "In-home upright piano tuning"
+    },
+    "city": "Montreal",
+    "price": 195,
+    "date": "2026-12-05",
+    "attributes": {
+      "duration": 2,
+      "mode": "visit"
+    },
+    "description": {
+      "ru": [
+        "Начну с проверки строя по всему диапазону. Затем настрою середину и перейду к басам и верхнему регистру.",
+        "Цена за один двухчасовой визит для регулярно обслуживаемого пианино. Если инструмент давно не настраивали, заранее обсудим необходимость второго прохода."
+      ],
+      "en": [
+        "I'll check the pitch across the keyboard first, then tune the middle section before moving to the bass and treble.",
+        "The fee covers a two-hour visit for a regularly maintained piano. If it's been years since the last tuning, we'll discuss a possible second pass first."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Проверю работу педалей",
+        "На время настройки нужна тишина"
+      ],
+      "en": [
+        "Pedal function check",
+        "Please allow for a quiet room"
+      ]
+    }
+  },
+  {
+    "id": "demo-5-5",
+    "category": "services",
+    "title": {
+      "ru": "Урок таблиц на примере домашнего бюджета",
+      "en": "Spreadsheet lesson with a household budget"
+    },
+    "city": "Edmonton",
+    "price": 55,
+    "date": "2026-12-15",
+    "attributes": {
+      "duration": 1,
+      "mode": "remote"
+    },
+    "description": {
+      "ru": [
+        "Вместе соберём таблицу расходов и настроим выпадающий список категорий. Покажу, как одной формулой суммировать покупки за выбранный месяц.",
+        "За часовое занятие вы сами заполните несколько строк учебными суммами. Личные выписки не понадобятся."
+      ],
+      "en": [
+        "We'll build an expense tracker and set up a category dropdown. I'll show you how one formula can total purchases for a chosen month.",
+        "During this one-hour session you'll enter a few rows of sample amounts yourself. No personal statements are needed."
+      ]
+    },
+    "bullets": {
+      "ru": [
+        "Работаем с демонстрацией экрана",
+        "Готовый файл останется у вас"
+      ],
+      "en": [
+        "Live screen sharing",
+        "Keep the completed workbook"
+      ]
+    }
+  }
+]

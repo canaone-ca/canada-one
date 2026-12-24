@@ -1,0 +1,5 @@
+{
+  "baseCents": 285, "perZoneCents": 65, "carCentsPerKm": 48,
+  "parkingCents": 400, "transferMinutes": 3, "walkMinutes": 4,
+  "weeksPerMonth": 4.33
+}

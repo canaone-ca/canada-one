@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#C8102E" />
+    <title>Объявления · Canada One</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"
+          ><img alt="" src="icon.svg" width="34" height="34" /> Canada One</a
+        >
+        <div role="group" id="languages" aria-label="Язык / Language">
+          <button id="ru" lang="ru" aria-pressed="true">RU</button>
+          <button id="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+    <div class="wrap">
+      <div class="title">
+        <strong id="app-title">Объявления</strong
+        ><span id="demo-label" class="badge"></span
+        ><span id="offline" role="status" hidden></span>
+      </div>
+      <nav id="nav"></nav>
+      <main id="app"></main>
+      <footer>
+        <span id="notice"></span> ·
+        <a href="https://canaone.ca/">Canada One ↗</a>
+      </footer>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

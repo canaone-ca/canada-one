@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="sky" x2="0.35" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#d8efff"/></linearGradient></defs>
+<rect x="0" y="0" width="360" height="240" rx="0" fill="url(#sky)"/>
+<circle cx="80" cy="69" r="52" fill="#ffffff"/>
+<rect x="0" y="181" width="360" height="59" rx="0" fill="#f5fbff"/>
+<path d="M0 182H360" fill="none" stroke="#b9daf1" stroke-width="2"/>
+<path d="M307 74h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="325" cy="59" r="2" fill="#5984a3"/>
+<path d="M45 128h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="63" cy="113" r="2" fill="#5984a3"/>
+<path d="M63 43h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="81" cy="28" r="2" fill="#5984a3"/>
+<ellipse cx="180" cy="198" rx="114" ry="10" fill="#b3d2e5"/>
+<rect x="164" y="150" width="32" height="40" rx="4" fill="#5984a3" stroke="#173658" stroke-width="3"/>
+<rect x="125" y="187" width="110" height="9" rx="4" fill="#173658"/>
+<rect x="71" y="39" width="218" height="122" rx="7" fill="#173658"/>
+<rect x="79" y="48" width="202" height="105" rx="2" fill="#ffffff"/>
+<rect x="93" y="56" width="127" height="87" rx="3" fill="#b9daf1"/>
+<circle cx="180.63" cy="80.36" r="13.92" fill="#ffbd53"/>
+<path d="M93 143v-21.75l38.1 -44.37l30.48 37.41l21.59 -21.75l36.83 30.45V143Z" fill="#42afa8"/>
+<path d="M93 143Q181.89999999999998 97.75999999999999 220 122.99V143Z" fill="#173658"/>
+<circle cx="248" cy="68" r="8" fill="#ee5154"/>
+<circle cx="248" cy="89" r="8" fill="#ffbd53"/>
+<circle cx="248" cy="110" r="8" fill="#42afa8"/>
+<circle cx="248" cy="131" r="8" fill="#387fc1"/>
+<g transform="rotate(31 282 133)">
+<rect x="276" y="76" width="12" height="98" rx="6" fill="#d88850" stroke="#173658" stroke-width="3"/>
+<rect x="274" y="157" width="16" height="19" rx="2" fill="#96bdcf" stroke="#173658" stroke-width="3"/>
+<path d="M274 176Q268 192 286 206Q283 190 290 176Z" fill="#387fc1" stroke="#173658" stroke-width="3"/>
+</g>
+<ellipse cx="98" cy="185" rx="52" ry="19" fill="#96bdcf"/>
+<ellipse cx="98" cy="182" rx="52" ry="19" fill="#ffffff"/>
+<circle cx="67" cy="181" r="7" fill="#ee5154"/>
+<circle cx="88" cy="181" r="7" fill="#ffbd53"/>
+<circle cx="109" cy="181" r="7" fill="#387fc1"/>
+<circle cx="130" cy="181" r="7" fill="#42afa8"/>
+</svg>

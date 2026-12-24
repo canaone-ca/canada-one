@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" stroke-linejoin="round" stroke-linecap="round">
+<defs><linearGradient id="sky" x2="0.35" y2="1"><stop stop-color="#f8fcff"/><stop offset="1" stop-color="#dcefff"/></linearGradient></defs>
+<rect x="0" y="0" width="360" height="240" rx="0" fill="url(#sky)"/>
+<circle cx="80" cy="69" r="52" fill="#ffffff"/>
+<rect x="0" y="181" width="360" height="59" rx="0" fill="#f5fbff"/>
+<path d="M0 182H360" fill="none" stroke="#b9daf1" stroke-width="2"/>
+<path d="M307 74h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="325" cy="59" r="2" fill="#5984a3"/>
+<path d="M45 128h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="63" cy="113" r="2" fill="#5984a3"/>
+<path d="M63 43h12m-6 -6v12" fill="none" stroke="#96bdcf" stroke-width="3"/>
+<circle cx="81" cy="28" r="2" fill="#5984a3"/>
+<ellipse cx="180" cy="198" rx="114" ry="10" fill="#b3d2e5"/>
+<rect x="99" y="36" width="163" height="158" rx="13" fill="#ee5154" stroke="#173658" stroke-width="3"/>
+<rect x="112" y="81" width="137" height="104" rx="6" fill="#33597a" stroke="#173658" stroke-width="3"/>
+<rect x="108" y="43" width="144" height="32" rx="7" fill="#ffffff"/>
+<circle cx="130" cy="59" r="8" fill="#387fc1" stroke="#173658" stroke-width="3"/>
+<circle cx="155" cy="59" r="8" fill="#387fc1" stroke="#173658" stroke-width="3"/>
+<circle cx="230" cy="59" r="8" fill="#387fc1" stroke="#173658" stroke-width="3"/>
+<rect x="154" y="79" width="52" height="19" rx="4" fill="#173658"/>
+<path d="M197 91H262" fill="none" stroke="#173658" stroke-width="8"/>
+<path d="M175 96V124M185 96V124" fill="none" stroke="#d88850" stroke-width="3"/>
+<circle cx="228" cy="144" r="19" fill="#ffffff" stroke="#173658" stroke-width="4"/>
+<circle cx="228" cy="144" r="10" fill="#e1f3fc" stroke="#173658" stroke-width="3"/>
+<path d="M133 125h94q0 52 -47 52t-47 -52Z" fill="#ffffff" stroke="#173658" stroke-width="4"/>
+<ellipse cx="180" cy="125" rx="43" ry="9" fill="#744837"/>
+<ellipse cx="180" cy="125" rx="29" ry="6" fill="#ebc28b"/>
+<ellipse cx="180" cy="125" rx="16" ry="4" fill="#ffffff"/>
+<rect x="92" y="181" width="178" height="15" rx="4" fill="#96bdcf" stroke="#173658" stroke-width="3"/>
+</svg>

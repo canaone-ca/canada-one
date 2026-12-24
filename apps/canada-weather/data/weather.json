@@ -1,0 +1,984 @@
+{
+  "date": "2026-12-24",
+  "hour": 10,
+  "cities": {
+    "Toronto": {
+      "wind": 22,
+      "humidity": 82,
+      "hourly": [
+        {
+          "temp": -4,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -3,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -3,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -2,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -2,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -3,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -4,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -5,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -5,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -6,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -6,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -6,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -7,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -7,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -8,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -8,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -9,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -9,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -9,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -10,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -10,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -9,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -8,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -7,
+          "sky": "cloud",
+          "pop": 35
+        }
+      ],
+      "week": [
+        {
+          "low": -8,
+          "high": -2,
+          "sky": "snow"
+        },
+        {
+          "low": -10,
+          "high": -3,
+          "sky": "snow"
+        },
+        {
+          "low": -9,
+          "high": -1,
+          "sky": "cloud"
+        },
+        {
+          "low": -6,
+          "high": 0,
+          "sky": "clear"
+        },
+        {
+          "low": -7,
+          "high": -2,
+          "sky": "cloud"
+        },
+        {
+          "low": -9,
+          "high": -4,
+          "sky": "snow"
+        },
+        {
+          "low": -11,
+          "high": -5,
+          "sky": "clear"
+        }
+      ]
+    },
+    "Calgary": {
+      "wind": 32,
+      "humidity": 63,
+      "hourly": [
+        {
+          "temp": -13,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -12,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -12,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -11,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -11,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -12,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -13,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -14,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -14,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -15,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -15,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -15,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -16,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -16,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -17,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -17,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -18,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -18,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -18,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -19,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -19,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -18,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -17,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -16,
+          "sky": "cloud",
+          "pop": 35
+        }
+      ],
+      "week": [
+        {
+          "low": -17,
+          "high": -11,
+          "sky": "clear"
+        },
+        {
+          "low": -19,
+          "high": -12,
+          "sky": "snow"
+        },
+        {
+          "low": -18,
+          "high": -10,
+          "sky": "cloud"
+        },
+        {
+          "low": -15,
+          "high": -9,
+          "sky": "clear"
+        },
+        {
+          "low": -16,
+          "high": -11,
+          "sky": "cloud"
+        },
+        {
+          "low": -18,
+          "high": -13,
+          "sky": "snow"
+        },
+        {
+          "low": -20,
+          "high": -14,
+          "sky": "clear"
+        }
+      ]
+    },
+    "Vancouver": {
+      "wind": 16,
+      "humidity": 92,
+      "hourly": [
+        {
+          "temp": 6,
+          "sky": "rain",
+          "pop": 90
+        },
+        {
+          "temp": 7,
+          "sky": "rain",
+          "pop": 95
+        },
+        {
+          "temp": 7,
+          "sky": "rain",
+          "pop": 100
+        },
+        {
+          "temp": 8,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": 8,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": 7,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": 6,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": 5,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": 5,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": 4,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": 4,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": 4,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": 3,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": 3,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": 2,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": 2,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": 1,
+          "sky": "rain",
+          "pop": 95
+        },
+        {
+          "temp": 1,
+          "sky": "rain",
+          "pop": 100
+        },
+        {
+          "temp": 1,
+          "sky": "rain",
+          "pop": 90
+        },
+        {
+          "temp": 0,
+          "sky": "rain",
+          "pop": 95
+        },
+        {
+          "temp": 0,
+          "sky": "rain",
+          "pop": 100
+        },
+        {
+          "temp": 1,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": 2,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": 3,
+          "sky": "cloud",
+          "pop": 35
+        }
+      ],
+      "week": [
+        {
+          "low": 2,
+          "high": 8,
+          "sky": "rain"
+        },
+        {
+          "low": 0,
+          "high": 7,
+          "sky": "rain"
+        },
+        {
+          "low": 1,
+          "high": 9,
+          "sky": "cloud"
+        },
+        {
+          "low": 4,
+          "high": 10,
+          "sky": "clear"
+        },
+        {
+          "low": 3,
+          "high": 8,
+          "sky": "cloud"
+        },
+        {
+          "low": 1,
+          "high": 6,
+          "sky": "rain"
+        },
+        {
+          "low": -1,
+          "high": 5,
+          "sky": "clear"
+        }
+      ]
+    },
+    "Montreal": {
+      "wind": 20,
+      "humidity": 78,
+      "hourly": [
+        {
+          "temp": -8,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -7,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -7,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -6,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -6,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -7,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -8,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -9,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -9,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -10,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -10,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -10,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -11,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -11,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -12,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -12,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -13,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -13,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -13,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -14,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -14,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -13,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -12,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -11,
+          "sky": "cloud",
+          "pop": 35
+        }
+      ],
+      "week": [
+        {
+          "low": -12,
+          "high": -6,
+          "sky": "snow"
+        },
+        {
+          "low": -14,
+          "high": -7,
+          "sky": "snow"
+        },
+        {
+          "low": -13,
+          "high": -5,
+          "sky": "cloud"
+        },
+        {
+          "low": -10,
+          "high": -4,
+          "sky": "clear"
+        },
+        {
+          "low": -11,
+          "high": -6,
+          "sky": "cloud"
+        },
+        {
+          "low": -13,
+          "high": -8,
+          "sky": "snow"
+        },
+        {
+          "low": -15,
+          "high": -9,
+          "sky": "clear"
+        }
+      ]
+    },
+    "Ottawa": {
+      "wind": 15,
+      "humidity": 73,
+      "hourly": [
+        {
+          "temp": -10,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -9,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -9,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -8,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -8,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -9,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -10,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -11,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -11,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -12,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -12,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -12,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -13,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -13,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -14,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -14,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -15,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -15,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -15,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -16,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -16,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -15,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -14,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -13,
+          "sky": "cloud",
+          "pop": 35
+        }
+      ],
+      "week": [
+        {
+          "low": -14,
+          "high": -8,
+          "sky": "cloud"
+        },
+        {
+          "low": -16,
+          "high": -9,
+          "sky": "snow"
+        },
+        {
+          "low": -15,
+          "high": -7,
+          "sky": "cloud"
+        },
+        {
+          "low": -12,
+          "high": -6,
+          "sky": "clear"
+        },
+        {
+          "low": -13,
+          "high": -8,
+          "sky": "cloud"
+        },
+        {
+          "low": -15,
+          "high": -10,
+          "sky": "snow"
+        },
+        {
+          "low": -17,
+          "high": -11,
+          "sky": "clear"
+        }
+      ]
+    },
+    "Edmonton": {
+      "wind": 11,
+      "humidity": 69,
+      "hourly": [
+        {
+          "temp": -18,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -17,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -17,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -16,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -16,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -17,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -18,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -19,
+          "sky": "clear",
+          "pop": 10
+        },
+        {
+          "temp": -19,
+          "sky": "clear",
+          "pop": 15
+        },
+        {
+          "temp": -20,
+          "sky": "clear",
+          "pop": 5
+        },
+        {
+          "temp": -20,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -20,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -21,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -21,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -22,
+          "sky": "cloud",
+          "pop": 35
+        },
+        {
+          "temp": -22,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -23,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -23,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -23,
+          "sky": "snow",
+          "pop": 80
+        },
+        {
+          "temp": -24,
+          "sky": "snow",
+          "pop": 85
+        },
+        {
+          "temp": -24,
+          "sky": "snow",
+          "pop": 90
+        },
+        {
+          "temp": -23,
+          "sky": "cloud",
+          "pop": 25
+        },
+        {
+          "temp": -22,
+          "sky": "cloud",
+          "pop": 30
+        },
+        {
+          "temp": -21,
+          "sky": "cloud",
+          "pop": 35
+        }
+      ],
+      "week": [
+        {
+          "low": -22,
+          "high": -16,
+          "sky": "clear"
+        },
+        {
+          "low": -24,
+          "high": -17,
+          "sky": "snow"
+        },
+        {
+          "low": -23,
+          "high": -15,
+          "sky": "cloud"
+        },
+        {
+          "low": -20,
+          "high": -14,
+          "sky": "clear"
+        },
+        {
+          "low": -21,
+          "high": -16,
+          "sky": "cloud"
+        },
+        {
+          "low": -23,
+          "high": -18,
+          "sky": "snow"
+        },
+        {
+          "low": -25,
+          "high": -19,
+          "sky": "clear"
+        }
+      ]
+    }
+  }
+}
