@@ -1,0 +1,9 @@
+# Русский: CITATION_RU.cff | English: CITATION.cff
+cff-version: 1.2.0
+message: "Please cite Canada One when using these guides or applications."
+title: "Canada One"
+authors:
+  - name: "Canada One"
+url: "https://canaone.ca/"
+license: CC-BY-4.0
+abstract: "Bilingual user guides for Canada One and standalone demonstration applications. The guide text is licensed under CC BY 4.0. Each application is licensed under MIT."

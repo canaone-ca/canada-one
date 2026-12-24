@@ -1,10 +1,11 @@
+import {initialLanguage, applyLanguage} from './language.js';
 import {strings,cities,topics} from './strings.js';
 import {validateNews,filterNews,readSaved,toggleSaved,relatedNews} from './model.js';
 const $=s=>document.querySelector(s);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const storage={getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)};
 const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
-let lang=get('canada-news.lang')==='en'?'en':'ru',items=[],saved=readSaved(storage),filters={city:'',topic:'',query:'',sort:'newest'},dataState='',noticeKey='',offlineReady=false;
+let lang=initialLanguage(get('canada-news.lang')==='en'?'en':'ru'),items=[],saved=readSaved(storage),filters={city:'',topic:'',query:'',sort:'newest'},dataState='',noticeKey='',offlineReady=false;
 const t=k=>strings[lang][k];
 const cover=a=>`art/${a.topic}-${[...a.id].reduce((n,c)=>n+c.charCodeAt(0),0)%6}.svg`;
 const date=a=>new Intl.DateTimeFormat(lang==='ru'?'ru-CA':'en-CA',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(a.date));
@@ -18,10 +19,10 @@ function empty(kind){return `<div class="empty"><h2>${t('empty')}</h2><p>${t(kin
 function renderResults(){const rows=filterNews(items,filters);$('#resultcount').textContent=`${t('results')}: ${rows.length} ${t('of')} ${items.length}`;$('#results').innerHTML=rows.length?`<div class="grid">${rows.map(card).join('')}</div>`:empty('emptySearch');}
 function render(focus=false){
  const hash=location.hash||'#feed',shelf=hash==='#saved',article=hash.startsWith('#article/');
- document.documentElement.lang=lang;document.title=`${t('title')} · Canada One`;
+ applyLanguage(lang);document.title=`${t('title')} · Canada One`;
  $('#ru').setAttribute('aria-pressed',String(lang==='ru'));$('#en').setAttribute('aria-pressed',String(lang==='en'));
  $('.skip').textContent=lang==='ru'?'К содержимому':'Skip to content';
- $('#section-title').textContent=t('title');
+ $('#section-title').textContent=t('title');$('.brand span').textContent=t('title');
  $('#demo').textContent=t('demo');$('#offline').textContent=t('offline');$('#offline').hidden=navigator.onLine;
  $('#ready').textContent=t(offlineReady?'ready':'loading');$('#footer').textContent=t('fiction');
  $('#nav').innerHTML=`<a href="#feed" ${!shelf&&!article?'aria-current="page"':''}>▤ ${t('feed')}</a><a href="#saved" ${shelf?'aria-current="page"':''}>☆ ${t('saved')} <span class="count">${saved.length}</span></a>`;

@@ -4,7 +4,7 @@
 
 This page explains what the site is for, what it can do and which buttons to press. You don't need any technical knowledge.
 
-🇷🇺 [Читать по-русски](README.md)
+[Читать по-русски](README.md)
 
 ## Download everything in one file
 
@@ -26,6 +26,7 @@ This page explains what the site is for, what it can do and which buttons to pre
 | Settle in after moving | [Your first weeks in Canada](en/08-first-weeks.md) |
 | Find a doctor, pharmacy or hospital in Toronto | [Doctors and pharmacies](en/09-health.md) |
 | Check the subway, elevators or airport | [Getting around](en/10-transport.md) |
+| Find out when to leave and check traffic | [Toronto road map](en/15-toronto-road-map.md) |
 | Follow news and events | [News, events, weather](en/11-news-events-weather.md) |
 | Tell people about your business | [For businesses](en/12-business.md) |
 | Jump to a section | [Site map](en/13-site-map.md) |
@@ -67,22 +68,28 @@ Not everything is in English yet. Some ads and articles are only in Russian.
 
 ## About this repository
 
-It holds guides for people and five small demo apps. The website's own source code is not here, and we don't take questions through GitHub: please email or call.
+It holds guides for people and nine small demo apps. The website's own source code is not here, and we don't take questions through GitHub: please email or call.
 
 The guides were checked against the site on **December 23, 2026**. If a button on the site has a different name, trust the site.
 
 You may copy, print and translate the text under the [CC BY 4.0 licence](LICENSE): credit Canada One and canaone.ca, link to the licence and say if you changed anything. The name, logo and pictures are not included, but you may share and print the whole PDF unchanged: [details](TRADEMARK.md).
 
-## Apps
+## Mini apps
 
-| App | What it does | Screenshot | How to run |
+Run the command in a terminal in the app folder. [Download one app and test it offline](apps/README_EN.md).
+
+| Screen | App folder | What you can do | Run with Python 3 |
 | --- | --- | --- | --- |
-| Classifieds | Filter listings by city and price and save your favourites. | ![Classifieds](apps/canada-classifieds/docs/screenshots/en-1440-home.png) | [Setup guide](apps/canada-classifieds/README_EN.md) |
-| News | Browse local news by topic and save articles to read offline. | ![News](apps/canada-news/docs/screenshots/en-1440-feed.png) | [Setup guide](apps/canada-news/README_EN.md) |
-| Find support | Find support programs and print a document checklist. | ![Find support](apps/canada-social/docs/screenshots/en-1440-now.png) | [Setup guide](apps/canada-social/README_EN.md) |
-| Traffic | Compare driving and subway travel times and estimate rent and transit costs. | ![Traffic](apps/canada-traffic/docs/screenshots/en-1440-now.png) | [Setup guide](apps/canada-traffic/README_EN.md) |
-| Weather | Check the hourly and weekly forecasts and get tips on what to wear. | ![Weather](apps/canada-weather/docs/screenshots/en-1440-now.png) | [Setup guide](apps/canada-weather/README_EN.md) |
+| [<img src="apps/canada-traffic/docs/screenshots/en-390-now.png" width="64" alt="Current traffic">](apps/canada-traffic/docs/screenshots/en-390-now.png) | [Traffic](apps/canada-traffic/) | Compare travel times by car and subway. | `python3 -m http.server 18744 --bind localhost` |
+| [<img src="apps/canada-classifieds/docs/screenshots/en-390-home.png" width="64" alt="Listing search">](apps/canada-classifieds/docs/screenshots/en-390-home.png) | [Classifieds](apps/canada-classifieds/) | Filter listings by city and price. | `python3 -m http.server 18774 --bind localhost` |
+| [<img src="apps/canada-news/docs/screenshots/en-390-saved.png" width="64" alt="Saved articles">](apps/canada-news/docs/screenshots/en-390-saved.png) | [News](apps/canada-news/) | Save articles to read offline. | `python3 -m http.server 18754 --bind localhost` |
+| [<img src="apps/canada-events/docs/screenshots/en-390-detail.png" width="64" alt="Event details">](apps/canada-events/docs/screenshots/en-390-detail.png) | [Events](apps/canada-events/) | Pick an event and add it to your calendar. | `python3 -m http.server 18784 --bind localhost` |
+| [<img src="apps/canada-weather/docs/screenshots/en-390-week.png" width="64" alt="Weekly forecast">](apps/canada-weather/docs/screenshots/en-390-week.png) | [Weather](apps/canada-weather/) | Check the weekly forecast and plan what to wear. | `python3 -m http.server 18734 --bind localhost` |
+| [<img src="apps/canada-social/docs/screenshots/en-390-now.png" width="64" alt="Program finder">](apps/canada-social/docs/screenshots/en-390-now.png) | [Find support](apps/canada-social/) | Find a support program and print a document checklist. | `python3 -m http.server 18764 --bind localhost` |
+| [<img src="apps/canada-directory/docs/screenshots/en-390-favorites.png" width="64" alt="Saved businesses">](apps/canada-directory/docs/screenshots/en-390-favorites.png) | [Business directory](apps/canada-directory/) | Find services in your language and save a contact. | `python3 -m http.server 18794 --bind localhost` |
+| [<img src="apps/canada-newcomer/docs/screenshots/en-390-progress.png" width="64" alt="Checklist progress">](apps/canada-newcomer/docs/screenshots/en-390-progress.png) | [New to Canada](apps/canada-newcomer/) | Choose your province and check off completed tasks. | `python3 -m http.server 18804 --bind localhost` |
+| [<img src="apps/canada-health/docs/screenshots/en-390-guide.png" width="64" alt="Care options">](apps/canada-health/docs/screenshots/en-390-guide.png) | [Health](apps/canada-health/) | Find where to get care and prepare for a phone call. | `python3 -m http.server 18814 --bind localhost` |
 
-All five apps use fictional data.
+The apps use demo data. Health and New to Canada also include public reference information from official agencies.
 
 The guides are licensed under [CC BY 4.0](LICENSE). The code in [apps/](apps/) is licensed under MIT. Each app folder includes its own `LICENSE` file.

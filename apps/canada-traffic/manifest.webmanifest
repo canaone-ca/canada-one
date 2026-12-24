@@ -1,12 +1,24 @@
 {
-  "name":"Canada One · Traffic",
-  "short_name":"Traffic",
-  "start_url":"./",
-  "display":"standalone",
-  "theme_color":"#C8102E",
-  "background_color":"#f5f7fa",
-  "icons":[
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
-  ]
+  "name": "Traffic · Canada One",
+  "short_name": "Traffic",
+  "start_url": "./?lang=en",
+  "display": "standalone",
+  "theme_color": "#C8102E",
+  "background_color": "#f5f7fa",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "lang": "en",
+  "description": "Trip planning, road conditions and housing comparisons."
 }

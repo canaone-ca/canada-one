@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Объявления
 
 [English](README_EN.md) · [Canada One](https://canaone.ca/) · [Все экраны](docs/screenshots/)
@@ -6,7 +8,7 @@
 
 **Демо-данные.** Все 36 объявлений выдуманы. SVG-иллюстрации нарисованы специально для приложения. Реальных продавцов, контактов и сделок нет. Кнопка «Написать» показывает пример сообщения. Новое объявление остаётся только в этом браузере и получает соответствующую пометку. Цены в CAD: за предмет, для жилья — за месяц, работы — за час, услуг — за сеанс.
 
-![Категории](docs/screenshots/ru-1440-home.png)
+
 
 [Список](docs/screenshots/ru-390-list.png) · [Карточка](docs/screenshots/ru-390-detail.png) · [Избранное](docs/screenshots/ru-390-favorites.png) · [Подача](docs/screenshots/ru-390-post.png) · [Предпросмотр](docs/screenshots/ru-390-preview.png) · [Офлайн](docs/screenshots/ru-390-offline.png)
 
@@ -74,3 +76,10 @@ node --test
 **Почему нельзя открыть HTML двойным щелчком?** Модули и JSON требуют HTTP. Запустите Python или Docker по инструкции.
 
 Лицензия: [MIT](LICENSE), © Canada One.
+
+
+## Кадры экрана
+
+![Объявления · 390](art/ru-390.png)
+
+![Объявления · 1440](art/ru-1440.png)

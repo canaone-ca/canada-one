@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Events · Canada One",
+  "short_name": "Events",
+  "lang": "en",
+  "start_url": "./?lang=en",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#C8102E",
+  "description": "Concerts, theatre, art and family weekends.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

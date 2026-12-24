@@ -1,0 +1,225 @@
+Русский · English
+
+# Canada One · Business directory
+
+> Local services, in a language you speak.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- User guide
+- Data format
+- Contributor guide
+- Changelog
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.
+
+
+Русский · English
+
+# Canada One · Business directory
+
+Русский · English
+
+Find a service by city, RU/UK/EN language and opening hours. Open its card for a fictional address and 555-01xx phone number. Save a provider for later. Twelve fictional businesses.
+
+**Demo data.** The app runs entirely on local files. All events, businesses, prices, phone numbers and addresses are fictional. Do not book or call using sample listings.
+
+
+
+## First launch
+
+Download and unpack the app into an empty folder. Open the folder containing `index.html`. You need Python 3.9 or later; there are no packages or build steps.
+
+**Windows:** type `powershell` in the folder address bar. Check `py -3 --version`, then run:
+
+```powershell
+py -3 -m http.server 18794 --bind localhost
+```
+
+**macOS:** open Terminal, type `cd `, drag the app folder into the window and press Enter. Check `python3 --version`.
+
+**Linux:** open a terminal in the app folder and check `python3 --version`. If Python is missing, install Python 3 through your system’s package manager.
+
+On macOS and Linux run:
+
+```sh
+python3 -m http.server 18794 --bind localhost
+```
+
+Open localhost:18794. Choose EN or RU in the header. Leave the terminal running. Press Ctrl+C to stop the server.
+
+## Docker
+
+Install Docker Desktop or Docker Engine with Compose v2 and start it. Open a terminal in the app folder. Windows: replace `python3` with `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Open localhost:18795. First build may download the pinned nginx image. Only the local computer can reach this port. After editing files, repeat the launch command. Stop and remove the container with:
+
+```sh
+python3 docker.py down
+```
+
+## Your data
+
+Edit `data/content.json`; see data format. Keep both translations. The app deliberately accepts local JSON only. Government links are plain hyperlinks; they are never fetched in code. Changing cached files requires updating the cache version in `sw.js` and reloading online.
+
+## Offline and installation
+
+After the first successful load, wait for the service worker to activate, then reload once. You can disconnect and reopen the same address in the same browser. Government websites need internet. To install on a phone, host the static folder on HTTPS and use Install app or Add to Home Screen. Localhost is secure only on the device running the server. Choose a language before installing; the manifest title follows RU/EN. Existing installed names may require reinstallation to change.
+
+## Tests
+
+Node.js 22 or later. No dependencies or network required.
+
+```sh
+node --test
+```
+
+## FAQ
+
+**Blank page after double-click?** Use the HTTP server above; modules cannot load from a file URL.
+
+**Where is my progress or saved list?** Only in this browser’s local storage, separately for this app. A different browser or port has a separate store. Private mode may block storage; the app then warns and keeps state in memory.
+
+**How do I reset?** Use the reset button for filters or checklist progress. Browser site-data settings clear all preferences.
+
+**Does this send my data anywhere?** No analytics, accounts, API requests, external images or fonts. Only local application files are loaded. External official links open only when clicked.
+
+**Does “Open now” include holidays?** No, this is a fictional weekly schedule. It uses each city’s time zone, updates every minute, includes the opening minute and excludes the closing minute.
+
+License: MIT, © Canada One.
+
+
+## Screenshots
+
+Business directory · 390
+
+Business directory · 1440
+
+
+Русский · English
+
+# Data format
+
+Edit the local UTF-8 file `data/content.json`. All translated strings have `{ "ru": "…", "en": "…" }`. IDs are stable and unique. Do not insert HTML. `strings.json` contains interface translations.
+
+`items`: `id`, `title`, `description`, `kind`, `city`, `languages` (RU/UK/EN), `phone`, `address`, `hours`, `art`. `hours` maps 0 Sunday … 6 Saturday to `["09:00","18:00"]`. A missing day is closed; overnight shifts are not supported. `cities` includes an IANA `timezone`.
+
+Stable IDs preserve locally saved items and check marks. Increment the cache version in `sw.js` after edits. Keep `type` unchanged. The application does not load remote JSON, even if a URL is placed in this file.
+
+
+Русский · English
+
+# Canada One · Компании и специалисты
+
+> Услуги рядом, на удобном вам языке.
+
+Самостоятельное приложение с интерфейсом RU/EN, локальными примерами и офлайн-поддержкой. Это демонстрация, а не работающий с живыми данными сервис.
+
+- Инструкция
+- Формат данных
+- Участие
+- История изменений
+
+Лицензия приложения — MIT © Canada One. Настройки и сохранённое остаются в этом браузере. Для публичного хостинга нужен HTTPS.
+
+
+Русский · English
+
+# Canada One · Компании и специалисты
+
+Русский · English
+
+Найдите услугу по городу, языку RU/UK/EN и часам работы. Откройте карточку с адресом и выдуманным телефоном 555-01xx. Сохраните специалиста в избранное. 12 выдуманных организаций.
+
+**Демо-данные.** Приложение работает на локальных файлах. Все события, организации, цены, телефоны и адреса выдуманы. Не используйте карточки для реального бронирования или звонка.
+
+
+
+## Первый запуск
+
+Распакуйте приложение в пустую папку. Откройте папку с `index.html`. Нужен Python 3.9 или новее. Установка пакетов и сборка не нужны.
+
+**Windows:** в адресной строке папки напишите `powershell`. Проверьте `py -3 --version`, затем выполните:
+
+```powershell
+py -3 -m http.server 18794 --bind localhost
+```
+
+**macOS:** откройте «Терминал», напишите `cd `, перетащите папку приложения в окно и нажмите Enter. Проверьте `python3 --version`.
+
+**Linux:** откройте терминал в папке приложения и проверьте `python3 --version`. Если Python отсутствует, установите Python 3 пакетным менеджером своей системы.
+
+На macOS и Linux выполните:
+
+```sh
+python3 -m http.server 18794 --bind localhost
+```
+
+Откройте localhost:18794. Кнопки RU/EN переключают язык. Не закрывайте терминал. Ctrl+C останавливает сервер.
+
+## Docker
+
+Установите и запустите Docker Desktop либо Docker Engine с Compose v2. Откройте терминал в папке приложения. На Windows замените `python3` на `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Откройте localhost:18795. При первой сборке Docker может скачать образ nginx с закреплённой версией. Порт доступен только на этом компьютере. После изменения файлов повторите запуск. Остановка и удаление контейнера:
+
+```sh
+python3 docker.py down
+```
+
+## Свои данные
+
+Отредактируйте `data/content.json`: описание формата. Сохраняйте оба перевода. Приложение намеренно принимает только локальный JSON. Государственные адреса — обычные ссылки, запросов к ним из кода нет. При изменении кэшируемых файлов увеличьте версию кэша в `sw.js` и обновите страницу онлайн.
+
+## Офлайн и установка на телефон
+
+После первой загрузки дождитесь активации service worker и обновите страницу один раз. Затем можно отключить сеть и открыть тот же адрес в том же браузере. Государственные сайты требуют интернета. Для установки на телефон разместите папку на HTTPS и выберите «Установить приложение» или «На экран Домой». Localhost работает как безопасный адрес только на устройстве, где запущен сервер. Перед установкой выберите язык: название в manifest следует RU/EN. Для смены уже установленного названия может потребоваться переустановка.
+
+## Тесты
+
+Node.js 22 или новее. Без зависимостей и сети.
+
+```sh
+node --test
+```
+
+## Частые вопросы
+
+**Пустая страница после двойного щелчка?** Запустите HTTP-сервер: модули не работают через адрес файла.
+
+**Где избранное или прогресс?** Только в локальном хранилище этого браузера, отдельно для приложения. Другой браузер или порт имеет отдельное хранилище. Если сохранение запрещено, появится предупреждение; состояние останется в памяти до закрытия страницы.
+
+**Как сбросить?** Для фильтров и отметок есть кнопки сброса. Удаление данных сайта в браузере очищает все настройки.
+
+**Отправляются ли мои данные?** Нет аналитики, аккаунтов, API-запросов, внешних картинок и шрифтов. Загружаются только файлы приложения. Официальный сайт открывается лишь при нажатии ссылки.
+
+**«Открыто сейчас» учитывает праздники?** Нет, это выдуманное недельное расписание. Оно учитывает часовой пояс города, обновляется каждую минуту, включает минуту открытия и не включает минуту закрытия.
+
+Лицензия: MIT, © Canada One.
+
+
+## Кадры экрана
+
+Компании и специалисты · 390
+
+Компании и специалисты · 1440
+
+
+Русский · English
+
+# Формат данных
+
+Меняйте локальный UTF-8 файл `data/content.json`. Все переводы имеют вид `{ "ru": "…", "en": "…" }`. Идентификаторы стабильные и уникальные. Не вставляйте HTML. `strings.json` содержит переводы интерфейса.
+
+`items`: `id`, `title`, `description`, `kind`, `city`, `languages` (RU/UK/EN), `phone`, `address`, `hours`, `art`. `hours` — объект: 0 воскресенье … 6 суббота; значение — `["09:00","18:00"]`. Отсутствующий день — выходной; ночные смены не поддерживаются. `cities` содержит IANA `timezone`.
+
+Стабильные ID сохраняют связи с избранным и отметками. После правок увеличьте версию кэша в `sw.js`. Поле `type` не меняйте. Удалённый JSON приложение не загружает, даже если вписать его адрес в файл.
+

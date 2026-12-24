@@ -1,0 +1,265 @@
+{
+  "type": "newcomer",
+  "title": {
+    "ru": "Первые шаги в Канаде",
+    "en": "Newcomer checklist"
+  },
+  "heading": {
+    "ru": "Устройтесь на новом месте",
+    "en": "Make yourself at home"
+  },
+  "intro": {
+    "ru": "Небольшие шаги — от первого дня до третьего месяца.",
+    "en": "Small steps, from arrival day to month three."
+  },
+  "cities": [
+    {
+      "id": "toronto",
+      "name": {
+        "ru": "Торонто",
+        "en": "Toronto"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "vancouver",
+      "name": {
+        "ru": "Ванкувер",
+        "en": "Vancouver"
+      },
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "calgary",
+      "name": {
+        "ru": "Калгари",
+        "en": "Calgary"
+      },
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "montreal",
+      "name": {
+        "ru": "Монреаль",
+        "en": "Montreal"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "ottawa",
+      "name": {
+        "ru": "Оттава",
+        "en": "Ottawa"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "edmonton",
+      "name": {
+        "ru": "Эдмонтон",
+        "en": "Edmonton"
+      },
+      "timezone": "America/Edmonton"
+    }
+  ],
+  "kinds": [],
+  "provinces": [
+    {
+      "id": "ON",
+      "name": {
+        "ru": "Онтарио",
+        "en": "Ontario"
+      },
+      "insurance": "OHIP",
+      "healthURL": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "driveURL": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
+      "helpURL": "https://www.ontario.ca/page/your-health",
+      "line": "811",
+      "option": {
+        "ru": "Медицинская консультация и помощь в выборе службы.",
+        "en": "Health advice and service navigation."
+      }
+    },
+    {
+      "id": "BC",
+      "name": {
+        "ru": "Британская Колумбия",
+        "en": "British Columbia"
+      },
+      "insurance": "MSP",
+      "healthURL": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/apply-for-msp",
+      "driveURL": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/licensing-and-insurance",
+      "helpURL": "https://helpstartshere.gov.bc.ca/resource/healthlink-bc-8-1-1",
+      "line": "811",
+      "option": {
+        "ru": "Медицинская консультация и помощь в выборе службы.",
+        "en": "Health advice and service navigation."
+      }
+    },
+    {
+      "id": "AB",
+      "name": {
+        "ru": "Альберта",
+        "en": "Alberta"
+      },
+      "insurance": "AHCIP",
+      "healthURL": "https://www.alberta.ca/ahcip-how-to-apply",
+      "driveURL": "https://www.alberta.ca/exchange-non-alberta-licences",
+      "helpURL": "https://www.alberta.ca/emergency-numbers",
+      "line": "811",
+      "option": {
+        "ru": "Медицинская консультация и помощь в выборе службы.",
+        "en": "Health advice and service navigation."
+      }
+    },
+    {
+      "id": "QC",
+      "name": {
+        "ru": "Квебек",
+        "en": "Quebec"
+      },
+      "insurance": "RAMQ",
+      "healthURL": "https://www.quebec.ca/en/immigration/settle-and-integrate-in-quebec",
+      "driveURL": "https://www.quebec.ca/en/immigration/settle-and-integrate-in-quebec",
+      "helpURL": "https://www.quebec.ca/en/health/finding-a-resource/info-sante-811",
+      "line": "811",
+      "option": {
+        "ru": "Выберите опцию 1.",
+        "en": "Choose option 1."
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "phone",
+      "stage": "day",
+      "title": {
+        "ru": "Подключить телефон",
+        "en": "Set up a phone"
+      },
+      "description": {
+        "ru": "Сравните тарифы и документы, которые запросит оператор.",
+        "en": "Compare plans and the documents a provider may request."
+      },
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/communications.html"
+    },
+    {
+      "id": "housing",
+      "stage": "day",
+      "title": {
+        "ru": "Устроиться во временном жилье",
+        "en": "Arrange temporary housing"
+      },
+      "description": {
+        "ru": "Проверьте условия проживания, адрес и способ оплаты.",
+        "en": "Check accommodation terms, the address and payment method."
+      },
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/housing.html"
+    },
+    {
+      "id": "sin",
+      "stage": "week",
+      "title": {
+        "ru": "Подать заявление на SIN",
+        "en": "Apply for a SIN"
+      },
+      "description": {
+        "ru": "Проверьте право на номер и список документов. Не передавайте SIN посторонним.",
+        "en": "Check eligibility and the required documents. Keep your SIN private."
+      },
+      "url": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html"
+    },
+    {
+      "id": "bank",
+      "stage": "week",
+      "title": {
+        "ru": "Открыть банковский счёт",
+        "en": "Open a bank account"
+      },
+      "description": {
+        "ru": "Сравните комиссии и уточните документы для открытия счёта.",
+        "en": "Compare fees and confirm the identification needed to open an account."
+      },
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/money/banking.html"
+    },
+    {
+      "id": "health",
+      "stage": "week",
+      "title": {
+        "ru": "Проверить регистрацию в {insurance}",
+        "en": "Check registration for {insurance}"
+      },
+      "description": {
+        "ru": "Уточните право на покрытие, дату начала и документы в своей провинции.",
+        "en": "Confirm eligibility, the coverage start date and documents in your province."
+      },
+      "url": null
+    },
+    {
+      "id": "rent",
+      "stage": "month",
+      "title": {
+        "ru": "Изучить долгосрочную аренду",
+        "en": "Explore longer-term renting"
+      },
+      "description": {
+        "ru": "Прочитайте договор и правила провинции до передачи денег.",
+        "en": "Read the lease and provincial rules before paying."
+      },
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/housing.html"
+    },
+    {
+      "id": "language",
+      "stage": "month",
+      "title": {
+        "ru": "Подобрать языковые занятия",
+        "en": "Find language classes"
+      },
+      "description": {
+        "ru": "Проверьте доступность программ и условия участия.",
+        "en": "Check available programmes and eligibility."
+      },
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/language-skills.html"
+    },
+    {
+      "id": "drive",
+      "stage": "month",
+      "title": {
+        "ru": "Разобраться с водительскими правами",
+        "en": "Review driver licensing"
+      },
+      "description": {
+        "ru": "Правила обмена и сроки зависят от провинции и выданных вам прав.",
+        "en": "Exchange rules and deadlines depend on your province and existing licence."
+      },
+      "url": null
+    },
+    {
+      "id": "work",
+      "stage": "quarter",
+      "title": {
+        "ru": "Составить план поиска работы",
+        "en": "Plan your job search"
+      },
+      "description": {
+        "ru": "Подготовьте резюме и проверьте признание квалификации.",
+        "en": "Prepare your résumé and check credential recognition."
+      },
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/job-search.html"
+    },
+    {
+      "id": "benefits",
+      "stage": "quarter",
+      "title": {
+        "ru": "Проверить налоги и пособия",
+        "en": "Review taxes and benefits"
+      },
+      "description": {
+        "ru": "Уточните обязанности и доступные выплаты с учётом статуса семьи.",
+        "en": "Check filing obligations and available benefits for your household."
+      },
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html"
+    }
+  ],
+  "health": null
+}

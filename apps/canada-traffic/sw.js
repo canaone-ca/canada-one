@@ -1,7 +1,7 @@
 const prefix = 'canada-traffic-' + self.registration.scope + '-'
-const cacheName = prefix + '2'
+const cacheName = prefix + 'parity-20261224-1'
 const files = ['./','index.html','app.js','model.js','strings.js','style.css',
-  'manifest.webmanifest','icon.svg','map.js','icon-192.png','icon-512.png','data/network.json','data/fares.json','data/roads.json','data/rentals.json']
+  'manifest.webmanifest','manifest.ru.webmanifest','language.js','icon.svg','map.js','icon-192.png','icon-512.png','data/network.json','data/fares.json','data/roads.json','data/rentals.json']
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(cacheName)
   await cache.addAll(files)
@@ -22,7 +22,7 @@ self.addEventListener('fetch', event => {
       if (response.ok && response.type !== 'opaque') await cache.put(event.request, response.clone())
       return response
     } catch {
-      return await cache.match(event.request) || Response.error()
+      return await cache.match(event.request, {ignoreSearch:true}) || Response.error()
     }
   })())
 })

@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Find support
 
 [Русский](README.md) · [Canada One](https://canaone.ca/) · [All screens](docs/screenshots/)
@@ -8,7 +10,7 @@ A family needs a rental near school. What should they prepare before speaking to
 
 Switch languages or use A+ for larger text. Press Tab to move, Enter to choose and Space to tick an item. Your browser saves language, text size and checkmarks. Answers reset on reload. On a shared device, clear your marks or site data when finished.
 
-![Start matching](docs/screenshots/en-1440-now.png)
+
 
 [Profile](docs/screenshots/en-390-person.png) · [Urgency](docs/screenshots/en-390-time.png) · [Matches](docs/screenshots/en-390-results.png) · [Directory](docs/screenshots/en-390-catalog.png) · [Checklist](docs/screenshots/en-390-detail.png)
 
@@ -64,3 +66,10 @@ Edit `data/programs.json` or change `url` in `config.json` to point to your own 
 **How do I check changes?** Run `node --test` in the project folder with Node.js 22 or later. Tests require no network connection or extra packages.
 
 License: [MIT](LICENSE), © Canada One.
+
+
+## Screenshots
+
+![Support · 390](art/en-390.png)
+
+![Support · 1440](art/en-1440.png)

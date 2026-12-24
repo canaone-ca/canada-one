@@ -1,0 +1,267 @@
+Русский · English
+
+# Canada One · Classifieds
+
+> Fictional listings and a local posting form.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- User guide
+- Data format
+- Contributor guide
+- Changelog
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.
+
+
+Русский · English
+
+# Canada One · Classifieds
+
+Русский · [Canada One](https://canaone.ca/) · Screenshots
+
+Explore a small neighborhood marketplace: vehicles, housing, electronics, appliances, jobs and services. Narrow the list by city, price and category specifications. Save favorites, read a listing and try posting your own with a schema-driven form and a preview.
+
+**Demo data.** All 36 listings are fictional. Illustrations are original SVG drawings. No real sellers, contacts or transactions. The message button only displays a sample message. New listings and favorites stay in your browser and are never published. Prices: CAD per item, month for housing, hour for jobs and session for services.
+
+
+
+List · Details · Favorites · Post · Preview · Offline
+
+## Start with Python
+
+1. Download and unpack this application folder. Open the folder containing `index.html`. You need Python 3.9 or later; there are no packages to install.
+2. Open a terminal in this folder and leave the server running.
+
+Windows: type `powershell` in the folder address bar. Check `py -3 --version`; install Python 3 if unavailable, then reopen PowerShell.
+
+```powershell
+py -3 -m http.server 18774 --bind localhost
+```
+
+macOS: open Terminal, type `cd `, drag this folder into it and press Enter. Check `python3 --version`; install Python 3 if needed.
+
+Linux: right-click the folder and choose Open in Terminal. Check `python3 --version`; install Python 3 through your package manager if needed.
+
+Run on macOS and Linux:
+
+```sh
+python3 -m http.server 18774 --bind localhost
+```
+
+3. Open localhost:18774. Use RU/EN in the header. Stop the server with Ctrl+C.
+
+## Docker
+
+Install and start Docker Desktop or Docker Engine with Compose v2. In this application folder run:
+
+```sh
+python3 docker.py up
+```
+
+On Windows use `py -3 docker.py up`. Open localhost:18775. The first build may download the pinned nginx image. Only the local computer can reach this port. After edits repeat the launch command. Stop and remove the container with:
+
+```sh
+python3 docker.py down
+```
+
+On Windows use `py -3 docker.py down`.
+
+## Customize
+
+Edit `data/categories.json` for field schemas and `data/listings.json` for records. Read DATA_FORMAT.md for all fields and steps to add a category. Everything runs locally without a backend, analytics or CDN. Imported code dependencies: none.
+
+## Tests
+
+With Node.js 22 or later, in this folder run:
+
+```sh
+node --test
+```
+
+## FAQ
+
+**Install on a phone?** Host the folder on your own HTTPS site and choose Install app / Add to Home Screen in the browser menu. Localhost is available only on the device running the server.
+
+**Offline?** Open once while online and wait for the service worker to activate. Reopen the same URL in the same browser offline; all screens and sample data are cached. Favorites and local listings remain available. No external service is needed.
+
+**My changes are not visible?** Change the version in `sw.js` when distributing updates. To refresh during development, unregister the service worker in browser developer tools and reload.
+
+**Where are my listings?** Only in localStorage for this exact origin and browser. Another port, private mode, another browser or clearing site data will not retain them. There is no account, sync, moderation or real publication. Do not enter personal information. If storage is full or disabled, an error is shown and the listing is not reported as saved.
+
+**Why not double-click HTML?** Data and modules require an HTTP server. Follow the Python or Docker steps.
+
+License: MIT, © Canada One.
+
+
+## Screenshots
+
+Classifieds · 390
+
+Classifieds · 1440
+
+
+Русский · English
+
+# Classifieds data format
+
+All files are UTF-8 JSON and all sample records are fictional. Text is escaped; HTML is not accepted. Do not add contacts or personal details.
+
+## categories.json
+
+Array of categories: `id`, `name: {ru,en}`, `fields`. IDs use unique lowercase ASCII letters, digits and hyphens. Each field has an ID unique within its category, bilingual `label`, `type` (`number` or `select`) and `required: true`. Numeric `min` and `max` are inclusive. Select `options` have `value` and bilingual `label`; selected values must match an option.
+
+Characteristic filters are automatic: numbers use exact values present in listings and options use the schema. Price uses a range. Every supplied form field is required; keep `required: true` for new fields.
+
+## listings.json
+
+Array of listings: unique `id`, schema `category`, `title: {ru,en}`, `city`, nonnegative `price` in CAD up to 100000000, `date` as YYYY-MM-DD, schema-matching `attributes`, `description: {ru:[],en:[]}`, `bullets: {ru:[],en:[]}`. Titles contain 1–120 characters and descriptions 1–5000. Reserve `local-` for browser-created records. All attribute keys must match the category schema. See the category and listing samples.
+
+## Add a category
+
+1. Add a category with RU/EN names and field labels.
+2. Supply `art/<listing-id>.svg` per listing. The first listing in each category also illustrates the category and local posts.
+3. Add fictional records matching the schema.
+4. Bump the cache version in `sw.js`; SVG filenames derive automatically from IDs.
+5. Run `node --test` and check filters and forms in RU/EN.
+
+Add new cities to the `cities` map in `format.js`. The city filter discovers values from records automatically. User-entered text remains in the language entered and is shown unchanged in both interface languages; bundled demo records have both translations.
+
+## Storage
+
+`classifieds-favorites` is an array of saved IDs; `classifieds-listings` contains local records with `own: true`; `classifieds-language` is `ru` or `en`. Form drafts live in memory until saved and are lost on closing the page. There is no upload or real publication. Clearing site data removes local records. The form never changes files on disk.
+
+
+Русский · English
+
+# Canada One · Объявления
+
+> Вымышленные объявления и локальная форма подачи.
+
+Самостоятельное приложение с интерфейсом RU/EN, локальными примерами и офлайн-поддержкой. Это демонстрация, а не работающий с живыми данными сервис.
+
+- Инструкция
+- Формат данных
+- Участие
+- История изменений
+
+Лицензия приложения — MIT © Canada One. Настройки и сохранённое остаются в этом браузере. Для публичного хостинга нужен HTTPS.
+
+
+Русский · English
+
+# Canada One · Объявления
+
+English · [Canada One](https://canaone.ca/) · Все экраны
+
+Небольшая доска объявлений для знакомства с районом и разработки собственного приложения: авто, жильё, электроника, бытовая техника, работа и услуги. Выберите город, цену и характеристики, сравните карточки, сохраните избранное. Форма подачи меняет поля по категории и показывает предпросмотр перед сохранением.
+
+**Демо-данные.** Все 36 объявлений выдуманы. SVG-иллюстрации нарисованы специально для приложения. Реальных продавцов, контактов и сделок нет. Кнопка «Написать» показывает пример сообщения. Новое объявление остаётся только в этом браузере и получает соответствующую пометку. Цены в CAD: за предмет, для жилья — за месяц, работы — за час, услуг — за сеанс.
+
+
+
+Список · Карточка · Избранное · Подача · Предпросмотр · Офлайн
+
+## Первый запуск с Python
+
+1. Скачайте и распакуйте папку приложения. Откройте папку с `index.html`. Нужен Python 3.9 или новее. Установка пакетов и сборка не нужны.
+2. Откройте терминал в этой папке. Оставьте сервер работающим.
+
+**Windows:** в адресной строке папки наберите `powershell`. Проверьте `py -3 --version`; если Python отсутствует, установите Python 3 и заново откройте PowerShell.
+
+```powershell
+py -3 -m http.server 18774 --bind localhost
+```
+
+**macOS:** откройте Terminal, введите `cd `, перетащите папку в окно и нажмите Enter. Проверьте `python3 --version`; при необходимости установите Python 3.
+
+**Linux:** откройте терминал из папки. Проверьте `python3 --version`; при необходимости установите Python 3 через менеджер пакетов.
+
+На macOS и Linux запустите:
+
+```sh
+python3 -m http.server 18774 --bind localhost
+```
+
+3. Откройте localhost:18774. Переключение RU/EN — в шапке. Остановка сервера: Ctrl+C.
+
+## Docker
+
+Установите и запустите Docker Desktop либо Docker Engine с Compose v2. В папке приложения выполните:
+
+```sh
+python3 docker.py up
+```
+
+На Windows — `py -3 docker.py up`. Откройте localhost:18775. При первой сборке Docker может скачать закреплённый образ nginx. Порт доступен только на этом компьютере. После изменения файлов повторите запуск. Остановка и удаление контейнера:
+
+```sh
+python3 docker.py down
+```
+
+На Windows — `py -3 docker.py down`.
+
+## Свои данные
+
+Категории и схемы полей лежат в `data/categories.json`, объявления — в `data/listings.json`. Описание формата и добавления категории. Серверная часть, внешние сервисы, аналитика и CDN не используются. Сторонних зависимостей кода нет.
+
+## Тесты
+
+Нужен Node.js 22 или новее. В папке приложения:
+
+```sh
+node --test
+```
+
+## Частые вопросы
+
+**Как установить на телефон?** Разместите статику на своём HTTPS-сайте. В браузере выберите «Установить приложение» или «На экран Домой». Localhost доступен только на устройстве с сервером.
+
+**Как работать офлайн?** Откройте приложение онлайн и дождитесь активации service worker. Затем откройте тот же адрес в том же браузере без сети: экраны, иллюстрации и данные закэшированы. Избранное и ваши объявления доступны локально.
+
+**Почему не видны изменения файлов?** При выпуске новой версии измените версию кэша в `sw.js`. При разработке удалите регистрацию service worker через инструменты разработчика и обновите страницу.
+
+**Где мои объявления?** В localStorage конкретного браузера и адреса. Другой порт, приватное окно, очистка данных или другой браузер их не сохраняют. Аккаунтов, синхронизации, модерации и реальной публикации нет. Не вводите персональные данные. При переполнении или запрете хранилища приложение показывает ошибку и не сообщает об успешном сохранении.
+
+**Почему нельзя открыть HTML двойным щелчком?** Модули и JSON требуют HTTP. Запустите Python или Docker по инструкции.
+
+Лицензия: MIT, © Canada One.
+
+
+## Кадры экрана
+
+Объявления · 390
+
+Объявления · 1440
+
+
+Русский · English
+
+# Формат объявлений
+
+Все файлы — UTF-8 JSON, все записи вымышлены. Текст экранируется, HTML не принимается. Контакты и личные данные не добавляйте.
+
+## categories.json
+
+Массив категорий: `id`, `name: {ru,en}`, `fields`. ID — уникальные латинские буквы нижнего регистра, цифры и дефис. У каждого поля уникальный внутри категории `id`, двуязычный `label`, `type` (`number` или `select`), `required: true`. Числовые `min` и `max` включительны. Для `select` задайте `options` из объектов `value` и двуязычного `label`; значение должно совпасть с вариантом.
+
+Фильтры характеристик строятся автоматически: числа используют точные значения из объявлений, варианты — схему. Цена фильтруется диапазоном. Все предлагаемые поля формы обязательны; у новых сохраняйте `required: true`.
+
+## listings.json
+
+Массив объявлений: уникальный `id`, `category` из схемы, `title: {ru,en}`, `city`, неотрицательная `price` в CAD до 100000000, `date` в виде YYYY-MM-DD, `attributes` по схеме категории, `description: {ru:[],en:[]}`, `bullets: {ru:[],en:[]}`. Заголовок — 1–120 символов, описание — 1–5000. Префикс `local-` зарезервирован для записей браузера. Все ключи характеристик должны совпадать со схемой. Примеры — категории и объявления.
+
+## Добавление категории
+
+1. Добавьте категорию с названиями и полями RU/EN.
+2. Для каждого объявления создайте `art/<listing-id>.svg`. Первое объявление категории даёт обложку категории и локальных записей.
+3. Добавьте вымышленные записи по новой схеме.
+4. Увеличьте версию кэша `sw.js`: SVG определяются автоматически по ID.
+5. Запустите `node --test`, проверьте фильтр и форму RU/EN.
+
+Новый город добавляйте в карту `cities` файла `format.js`. Фильтр города получает значения из записей автоматически. Тексты пользователя сохраняются на языке ввода и показываются без изменений при любом языке интерфейса; встроенные демо-данные имеют оба перевода.
+
+## Хранение
+
+`classifieds-favorites` — массив ID избранного; `classifieds-listings` — локальные записи с `own: true`; `classifieds-language` — `ru` или `en`. Черновик формы живёт в памяти до сохранения, закрытие страницы его удаляет. Отправки на сервер и настоящей публикации нет. Очистка данных сайта удаляет локальные записи. Файлы на диске форма не меняет.
+

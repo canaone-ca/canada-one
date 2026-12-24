@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Classifieds
 
 [Русский](README.md) · [Canada One](https://canaone.ca/) · [Screenshots](docs/screenshots/)
@@ -6,7 +8,7 @@ Explore a small neighborhood marketplace: vehicles, housing, electronics, applia
 
 **Demo data.** All 36 listings are fictional. Illustrations are original SVG drawings. No real sellers, contacts or transactions. The message button only displays a sample message. New listings and favorites stay in your browser and are never published. Prices: CAD per item, month for housing, hour for jobs and session for services.
 
-![Categories](docs/screenshots/en-1440-home.png)
+
 
 [List](docs/screenshots/en-390-list.png) · [Details](docs/screenshots/en-390-detail.png) · [Favorites](docs/screenshots/en-390-favorites.png) · [Post](docs/screenshots/en-390-post.png) · [Preview](docs/screenshots/en-390-preview.png) · [Offline](docs/screenshots/en-390-offline.png)
 
@@ -74,3 +76,10 @@ node --test
 **Why not double-click HTML?** Data and modules require an HTTP server. Follow the Python or Docker steps.
 
 License: [MIT](LICENSE), © Canada One.
+
+
+## Screenshots
+
+![Classifieds · 390](art/en-390.png)
+
+![Classifieds · 1440](art/en-1440.png)

@@ -1,0 +1,214 @@
+{
+  "all": {
+    "ru": "Все",
+    "en": "All"
+  },
+  "city": {
+    "ru": "Город",
+    "en": "City"
+  },
+  "kind": {
+    "ru": "Вид",
+    "en": "Type"
+  },
+  "when": {
+    "ru": "Когда",
+    "en": "When"
+  },
+  "today": {
+    "ru": "Сегодня",
+    "en": "Today"
+  },
+  "weekend": {
+    "ru": "Ближайшие выходные",
+    "en": "This weekend"
+  },
+  "month": {
+    "ru": "Этот месяц",
+    "en": "This month"
+  },
+  "list": {
+    "ru": "Обзор",
+    "en": "Explore"
+  },
+  "favorites": {
+    "ru": "Избранное",
+    "en": "Saved"
+  },
+  "save": {
+    "ru": "В избранное",
+    "en": "Save"
+  },
+  "unsave": {
+    "ru": "Убрать из избранного",
+    "en": "Unsave"
+  },
+  "details": {
+    "ru": "Подробнее",
+    "en": "Details"
+  },
+  "back": {
+    "ru": "К списку",
+    "en": "Back to list"
+  },
+  "empty": {
+    "ru": "Ничего не найдено. Измените фильтры.",
+    "en": "No matches. Try different filters."
+  },
+  "emptyFav": {
+    "ru": "Пока ничего не сохранено. Выберите карточку и нажмите «В избранное».",
+    "en": "Nothing saved yet. Choose a card and press Save."
+  },
+  "reset": {
+    "ru": "Сбросить фильтры",
+    "en": "Reset filters"
+  },
+  "demo": {
+    "ru": "Демо-данные",
+    "en": "Demo data"
+  },
+  "offline": {
+    "ru": "Офлайн",
+    "en": "Offline"
+  },
+  "search": {
+    "ru": "Поиск услуги или названия",
+    "en": "Search service or name"
+  },
+  "languages": {
+    "ru": "Язык обслуживания",
+    "en": "Service language"
+  },
+  "open": {
+    "ru": "Открыто сейчас",
+    "en": "Open now"
+  },
+  "closed": {
+    "ru": "Сейчас закрыто",
+    "en": "Closed now"
+  },
+  "hours": {
+    "ru": "Часы работы",
+    "en": "Opening hours"
+  },
+  "address": {
+    "ru": "Адрес",
+    "en": "Address"
+  },
+  "phone": {
+    "ru": "Телефон",
+    "en": "Phone"
+  },
+  "venue": {
+    "ru": "Площадка",
+    "en": "Venue"
+  },
+  "price": {
+    "ru": "Цена",
+    "en": "Price"
+  },
+  "free": {
+    "ru": "Бесплатно",
+    "en": "Free"
+  },
+  "calendar": {
+    "ru": "Добавить в календарь (.ics)",
+    "en": "Add to calendar (.ics)"
+  },
+  "found": {
+    "ru": "Найдено",
+    "en": "Results"
+  },
+  "province": {
+    "ru": "Провинция",
+    "en": "Province"
+  },
+  "checklist": {
+    "ru": "Чек-лист",
+    "en": "Checklist"
+  },
+  "progress": {
+    "ru": "Мой прогресс",
+    "en": "My progress"
+  },
+  "done": {
+    "ru": "Выполнено",
+    "en": "Completed"
+  },
+  "where": {
+    "ru": "Где это делается",
+    "en": "Where to do it"
+  },
+  "official": {
+    "ru": "Официальная информация ↗",
+    "en": "Official information ↗"
+  },
+  "resetProgress": {
+    "ru": "Сбросить отметки этой провинции",
+    "en": "Reset this province’s checks"
+  },
+  "confirm": {
+    "ru": "Подтвердить сброс",
+    "en": "Confirm reset"
+  },
+  "cancel": {
+    "ru": "Отмена",
+    "en": "Cancel"
+  },
+  "guide": {
+    "ru": "Куда идти",
+    "en": "Where to go"
+  },
+  "contacts": {
+    "ru": "Номера помощи",
+    "en": "Help numbers"
+  },
+  "phrases": {
+    "ru": "Фразы для звонка",
+    "en": "Call phrases"
+  },
+  "restart": {
+    "ru": "Начать заново",
+    "en": "Start again"
+  },
+  "disclaimer": {
+    "ru": "Не заменяет врача. При угрозе жизни — 911",
+    "en": "Does not replace a doctor. If life is at risk — call 911"
+  },
+  "storage": {
+    "ru": "Браузер не разрешает сохранение. Изменения останутся до закрытия страницы.",
+    "en": "Browser storage is unavailable. Changes last only until this page is closed."
+  },
+  "error": {
+    "ru": "Не удалось загрузить локальные данные. Перезапустите сервер и обновите страницу.",
+    "en": "Local data could not be loaded. Restart the server and reload."
+  },
+  "fiction": {
+    "ru": "Все события, организации, адреса и цены выдуманы.",
+    "en": "All events, businesses, addresses and prices are fictional."
+  },
+  "reference": {
+    "ru": "Демонстрационное приложение. Ссылки и номера — официальная справка, проверены 24.12.2026. Сроки и право на услуги уточняйте в ведомстве.",
+    "en": "Demonstration app. Links and numbers are official references, checked 24 Dec 2026. Confirm eligibility and deadlines with the agency."
+  },
+  "local": {
+    "ru": "Сохраняется только в этом браузере. Без регистрации.",
+    "en": "Saved only in this browser. No account needed."
+  },
+  "dateNote": {
+    "ru": "Даты демо-событий отсчитываются от сегодняшнего дня на устройстве. Время — местное для города события.",
+    "en": "Demo event dates are relative to today on your device. Times are local to the event city."
+  },
+  "hourNote": {
+    "ru": "Обычная демонстрационная неделя; праздники не учитываются. Статус рассчитан по времени города.",
+    "en": "Sample weekly schedule; holidays excluded. Open status uses the city’s time zone."
+  },
+  "stagesNote": {
+    "ru": "Это удобный порядок действий, а не юридические сроки. Если услуга не нужна — оставьте пункт без отметки.",
+    "en": "These are suggested planning stages, not legal deadlines. Leave a step unchecked if it does not apply."
+  },
+  "network": {
+    "ru": "Официальные сайты открываются отдельно и требуют интернета.",
+    "en": "Official websites open separately and need internet."
+  }
+}

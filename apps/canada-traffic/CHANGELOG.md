@@ -1,7 +1,13 @@
-# Changelog
+[Русский](CHANGELOG.md) · [English](CHANGELOG_EN.md)
+
+# История изменений
+
+## 2026-12-24 — полная пара RU/EN
+
+- Парные документы и кадры экрана, manifest и установленное имя по языку, проверка переводов и офлайн-старта с параметром языка.
 
 ## 1.0.0
 
-- Added an offline bilingual map with 22 fictional stations, three metro lines and hourly road conditions.
-- Added departure and arrival planning, zone fares, transfers and a driving estimate.
-- Added monthly rent and transit comparisons for five homes, with four sort orders.
+- Офлайн-карта RU/EN с 22 вымышленными станциями, тремя линиями метро и почасовым состоянием дорог.
+- Планирование отправления и прибытия, зональные тарифы, пересадки и оценка поездки автомобилем.
+- Сравнение аренды за месяц и проезда для пяти квартир с четырьмя сортировками.

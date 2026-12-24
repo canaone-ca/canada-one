@@ -1,15 +1,21 @@
-# Changelog
+[Русский](CHANGELOG.md) · [English](CHANGELOG_EN.md)
+
+# История изменений
+
+## 2026-12-24 — полная пара RU/EN
+
+- Парные документы и кадры экрана, manifest и установленное имя по языку, проверка переводов и офлайн-старта с параметром языка.
 
 ## 1.0.1 — 2026-12-24
 
-- Explain how to save a listing when Favorites is empty in either language.
-- Improve line breaks in narrow listing titles and refresh the offline cache.
+- В пустом избранном объяснено, как сохранить объявление, на обоих языках.
+- Улучшены переносы узких заголовков, обновлён офлайн-кэш.
 
 ## 1.0.0 — 2026-12-24
 
-- Six schema-driven categories, 36 fictional bilingual listings and original SVG illustrations.
-- City, price and characteristic filters; three sort orders.
-- Listing details, demo messages, persistent favorites.
-- Validated dynamic posting form, preview and local-only saved listings.
-- RU/EN, responsive keyboard-accessible UI, installable offline PWA.
-- Python and Docker launch, schema documentation and dependency-free tests.
+- Шесть категорий по схеме, 36 вымышленных двуязычных объявлений и собственные рисунки SVG.
+- Фильтры города, цены и характеристик; три порядка сортировки.
+- Подробности объявления, демонстрационные сообщения и сохранённое избранное.
+- Динамическая форма подачи с проверкой, предварительным просмотром и локальным сохранением.
+- RU/EN, адаптивное управление клавиатурой, устанавливаемая офлайн-PWA.
+- Запуск Python/Docker, описание схемы и тесты без зависимостей.

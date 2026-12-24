@@ -51,3 +51,11 @@ Email privacy@canaone.ca. To help us find an ad, send its link. Don't send your 
 ### "Canada One support" is asking me for a code or a payment.
 
 That's a scam. Regular ads are free, and we never ask for passwords or codes.
+
+### How do I plan a trip in Toronto?
+
+Open the [Toronto road map](15-toronto-road-map.md) and choose **Plan my trip**. Pick both stations from the suggestions. If you have a deadline, select **Arrive by** and set the time. Look below the form for your departure time and fare.
+
+### Where can I check subway elevators?
+
+Select **Subway** on the [Toronto road map](15-toronto-road-map.md). Turn on the lift outage filter and select a highlighted station to see which equipment is out of service.

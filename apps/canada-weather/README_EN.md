@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Weather
 
 [Русский](README.md) · [Canada One](https://canaone.ca/) · [All screens](docs/screenshots/)
@@ -6,7 +8,7 @@ What should you wear for a Toronto morning? When will the rain let up in Vancouv
 
 **Demo data.** All weather for Toronto, Calgary, Vancouver, Montreal, Ottawa and Edmonton is fictional. Use the project to explore progressive web apps or build your own forecast viewer. Check official forecasts for real trips.
 
-![Toronto now](docs/screenshots/en-1440-now.png)
+
 
 [Hourly](docs/screenshots/en-390-hourly.png) · [Week](docs/screenshots/en-390-week.png) · [Alerts](docs/screenshots/en-390-alerts.png) · [What to wear](docs/screenshots/en-390-wear.png)
 
@@ -62,3 +64,10 @@ Edit `data/weather.json` or set `url` in `config.json` to your own JSON address.
 **How do I check changes?** Run `node --test` in the project folder with Node.js 22 or later. Tests require no network connection or extra packages.
 
 License: [MIT](LICENSE), © Canada One.
+
+
+## Screenshots
+
+![Weather · 390](art/en-390.png)
+
+![Weather · 1440](art/en-1440.png)

@@ -1,3 +1,4 @@
+import {initialLanguage, applyLanguage} from './language.js';
 import {topics, people, timing, match, progress} from './model.js'
 import * as strings from './strings.js'
 
@@ -8,7 +9,7 @@ let saved = {}, persistent = true
 try {
   saved = JSON.parse(localStorage.getItem(key)) || {}
 } catch { persistent = false }
-let lang = saved.lang === 'en' ? 'en' : 'ru'
+let lang = initialLanguage(saved.lang === 'en' ? 'en' : 'ru')
 let font = saved.font === 'large' ? 'large' : 'normal'
 let checked = new Set(Array.isArray(saved.checked) ? saved.checked : [])
 let t, programs, view = 'now', filter = 'all', selected, origin, answers = {}
@@ -160,8 +161,7 @@ function detail() {
 
 function render() {
   t = strings[lang]
-  document.documentElement.lang = lang
-  document.documentElement.className = font
+  applyLanguage(lang);document.documentElement.className = font
   document.title = t.title+' · Canada One'
   $('h1').textContent = t.title
   $('#skip').textContent = t.skip

@@ -1,0 +1,336 @@
+{
+  "type": "health",
+  "title": {
+    "ru": "Врач и аптека",
+    "en": "Health navigator"
+  },
+  "heading": {
+    "ru": "Разберитесь, куда обратиться",
+    "en": "Find the right place for care"
+  },
+  "intro": {
+    "ru": "Навигация по помощи и фразы для звонка. Без диагнозов.",
+    "en": "Care navigation and useful call phrases. No diagnoses."
+  },
+  "cities": [
+    {
+      "id": "toronto",
+      "name": {
+        "ru": "Торонто",
+        "en": "Toronto"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "vancouver",
+      "name": {
+        "ru": "Ванкувер",
+        "en": "Vancouver"
+      },
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "calgary",
+      "name": {
+        "ru": "Калгари",
+        "en": "Calgary"
+      },
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "montreal",
+      "name": {
+        "ru": "Монреаль",
+        "en": "Montreal"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "ottawa",
+      "name": {
+        "ru": "Оттава",
+        "en": "Ottawa"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "edmonton",
+      "name": {
+        "ru": "Эдмонтон",
+        "en": "Edmonton"
+      },
+      "timezone": "America/Edmonton"
+    }
+  ],
+  "kinds": [],
+  "provinces": [
+    {
+      "id": "ON",
+      "name": {
+        "ru": "Онтарио",
+        "en": "Ontario"
+      },
+      "insurance": "OHIP",
+      "healthURL": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "driveURL": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
+      "helpURL": "https://www.ontario.ca/page/your-health",
+      "line": "811",
+      "option": {
+        "ru": "Медицинская консультация и помощь в выборе службы.",
+        "en": "Health advice and service navigation."
+      }
+    },
+    {
+      "id": "BC",
+      "name": {
+        "ru": "Британская Колумбия",
+        "en": "British Columbia"
+      },
+      "insurance": "MSP",
+      "healthURL": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/apply-for-msp",
+      "driveURL": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/licensing-and-insurance",
+      "helpURL": "https://helpstartshere.gov.bc.ca/resource/healthlink-bc-8-1-1",
+      "line": "811",
+      "option": {
+        "ru": "Медицинская консультация и помощь в выборе службы.",
+        "en": "Health advice and service navigation."
+      }
+    },
+    {
+      "id": "AB",
+      "name": {
+        "ru": "Альберта",
+        "en": "Alberta"
+      },
+      "insurance": "AHCIP",
+      "healthURL": "https://www.alberta.ca/ahcip-how-to-apply",
+      "driveURL": "https://www.alberta.ca/exchange-non-alberta-licences",
+      "helpURL": "https://www.alberta.ca/emergency-numbers",
+      "line": "811",
+      "option": {
+        "ru": "Медицинская консультация и помощь в выборе службы.",
+        "en": "Health advice and service navigation."
+      }
+    },
+    {
+      "id": "QC",
+      "name": {
+        "ru": "Квебек",
+        "en": "Quebec"
+      },
+      "insurance": "RAMQ",
+      "healthURL": "https://www.quebec.ca/en/immigration/settle-and-integrate-in-quebec",
+      "driveURL": "https://www.quebec.ca/en/immigration/settle-and-integrate-in-quebec",
+      "helpURL": "https://www.quebec.ca/en/health/finding-a-resource/info-sante-811",
+      "line": "811",
+      "option": {
+        "ru": "Выберите опцию 1.",
+        "en": "Choose option 1."
+      }
+    }
+  ],
+  "items": [],
+  "health": {
+    "questions": [
+      {
+        "id": "emergency",
+        "title": {
+          "ru": "Есть угроза жизни или вы считаете ситуацию экстренной?",
+          "en": "Is life at risk, or do you believe this is an emergency?"
+        },
+        "hint": {
+          "ru": "При серьёзном затруднении дыхания, потере сознания или другой опасной ситуации звоните 911. Если не уверены в безопасности — не откладывайте экстренную помощь.",
+          "en": "For severe trouble breathing, loss of consciousness or another dangerous situation, call 911. If safety is in doubt, do not delay emergency help."
+        },
+        "answers": [
+          {
+            "label": {
+              "ru": "Да / опасаюсь угрозы жизни",
+              "en": "Yes / concerned about life-threatening danger"
+            },
+            "result": "emergency"
+          },
+          {
+            "label": {
+              "ru": "Нет",
+              "en": "No"
+            },
+            "next": "purpose"
+          }
+        ]
+      },
+      {
+        "id": "purpose",
+        "title": {
+          "ru": "Какая помощь вам нужна?",
+          "en": "What help are you looking for?"
+        },
+        "hint": {
+          "ru": "Это выбор службы, а не оценка симптомов.",
+          "en": "This selects a service; it does not assess symptoms."
+        },
+        "answers": [
+          {
+            "label": {
+              "ru": "Не знаю, нужна консультация о следующем шаге",
+              "en": "Unsure; I need advice about the next step"
+            },
+            "result": "telehealth"
+          },
+          {
+            "label": {
+              "ru": "Вопрос о лекарстве или рецепте",
+              "en": "A medicine or prescription question"
+            },
+            "result": "pharmacy"
+          },
+          {
+            "label": {
+              "ru": "Плановый приём или наблюдение",
+              "en": "Routine appointment or follow-up"
+            },
+            "next": "doctor"
+          },
+          {
+            "label": {
+              "ru": "Нужен очный приём, ситуация не экстренная",
+              "en": "I need in-person care; it is not an emergency"
+            },
+            "result": "walkin"
+          }
+        ]
+      },
+      {
+        "id": "doctor",
+        "title": {
+          "ru": "У вас есть семейный врач?",
+          "en": "Do you have a family doctor?"
+        },
+        "hint": {
+          "ru": "Если состояние стало опасным, звоните 911.",
+          "en": "If the situation becomes dangerous, call 911."
+        },
+        "answers": [
+          {
+            "label": {
+              "ru": "Да",
+              "en": "Yes"
+            },
+            "result": "family"
+          },
+          {
+            "label": {
+              "ru": "Нет / врач недоступен",
+              "en": "No / my doctor is unavailable"
+            },
+            "result": "telehealth"
+          }
+        ]
+      }
+    ],
+    "results": {
+      "emergency": {
+        "title": {
+          "ru": "Экстренная помощь — 911",
+          "en": "Emergency help — 911"
+        },
+        "text": {
+          "ru": "Позвоните 911 сейчас. Сообщите местоположение и следуйте указаниям диспетчера.",
+          "en": "Call 911 now. Give your location and follow the dispatcher’s instructions."
+        },
+        "phone": "911"
+      },
+      "telehealth": {
+        "title": {
+          "ru": "Позвоните в службу провинции",
+          "en": "Call your provincial advice line"
+        },
+        "text": {
+          "ru": "Медицинская служба поможет выбрать следующий шаг и найти доступную помощь. Звонок не гарантирует видеоприём.",
+          "en": "The health advice service can help you choose a next step and find available care. A call does not guarantee a video appointment."
+        },
+        "phone": "811"
+      },
+      "pharmacy": {
+        "title": {
+          "ru": "Обратитесь в аптеку",
+          "en": "Contact a pharmacy"
+        },
+        "text": {
+          "ru": "Спросите фармацевта о лекарстве, рецепте и доступных услугах. Полномочия и оплата зависят от провинции; заранее уточните условия.",
+          "en": "Ask the pharmacist about medicines, prescriptions and available services. Scope and fees vary by province; confirm the details first."
+        }
+      },
+      "family": {
+        "title": {
+          "ru": "Свяжитесь с семейным врачом",
+          "en": "Contact your family doctor"
+        },
+        "text": {
+          "ru": "Запросите запись для планового приёма или наблюдения. Уточните доступность, документы и покрытие.",
+          "en": "Request an appointment for routine care or follow-up. Confirm availability, documents and coverage."
+        }
+      },
+      "walkin": {
+        "title": {
+          "ru": "Уточните приём в walk-in клинике",
+          "en": "Check a walk-in clinic"
+        },
+        "text": {
+          "ru": "Перед поездкой уточните часы, наличие приёма, стоимость без страховки и документы. Если не знаете, где искать, позвоните в службу провинции.",
+          "en": "Before travelling, check hours, availability, uninsured fees and documents. If you need help finding care, call your provincial advice line."
+        }
+      }
+    },
+    "phrases": [
+      {
+        "title": {
+          "ru": "Записаться",
+          "en": "Book an appointment"
+        },
+        "ru": "Здравствуйте. Можно записаться на ближайший доступный приём?",
+        "en": "Hello. Could I book the next available appointment?"
+      },
+      {
+        "title": {
+          "ru": "Описать симптом",
+          "en": "Describe a symptom"
+        },
+        "ru": "У меня [симптом] с [время]. Мне нужна помощь, чтобы понять, куда обратиться.",
+        "en": "I have had [symptom] since [time]. I need help deciding where to get care."
+      },
+      {
+        "title": {
+          "ru": "Спросить про страховку",
+          "en": "Ask about coverage"
+        },
+        "ru": "Принимаете ли вы мою провинциальную медицинскую карту? Есть ли платные услуги?",
+        "en": "Do you accept my provincial health card? Are there any fees?"
+      },
+      {
+        "title": {
+          "ru": "Попросить переводчика",
+          "en": "Ask for an interpreter"
+        },
+        "ru": "Я говорю по-русски. Можно ли подключить переводчика?",
+        "en": "I speak Russian. Could an interpreter be arranged?"
+      },
+      {
+        "title": {
+          "ru": "Уточнить место",
+          "en": "Confirm the location"
+        },
+        "ru": "Подскажите адрес, вход и время, к которому нужно прийти.",
+        "en": "Could you confirm the address, entrance and arrival time?"
+      },
+      {
+        "title": {
+          "ru": "Обсудить рецепт",
+          "en": "Discuss a prescription"
+        },
+        "ru": "У меня вопрос об этом рецепте. Могу я поговорить с фармацевтом?",
+        "en": "I have a question about this prescription. May I speak to the pharmacist?"
+      }
+    ]
+  }
+}

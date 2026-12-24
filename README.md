@@ -4,7 +4,7 @@
 
 Здесь собраны простые инструкции: что это за сайт, чем он поможет и что нажимать. Технические знания не нужны.
 
-🇬🇧 [Read this in English](README_EN.md)
+[Read this in English](README_EN.md)
 
 ## Скачать всё одним файлом
 
@@ -26,6 +26,7 @@
 | Разобраться после переезда | [Первые недели в Канаде](ru/08-pervye-nedeli.md) |
 | Найти врача, аптеку, больницу в Торонто | [Врач и аптека](ru/09-vrach-i-apteka.md) |
 | Узнать про метро, лифты, аэропорт | [Транспорт](ru/10-transport.md) |
+| Рассчитать поездку и проверить дорогу перед выходом | [Карта дорог Торонто](ru/15-karta-dorog-toronto.md) |
 | Следить за новостями и событиями | [Новости, афиша, погода](ru/11-novosti-afisha-pogoda.md) |
 | Рассказать о своём деле | [Бизнесу и специалистам](ru/12-biznesu.md) |
 | Быстро найти нужный раздел | [Карта портала](ru/13-karta-portala.md) |
@@ -67,22 +68,28 @@
 
 ## Об этом репозитории
 
-Здесь инструкции для людей и пять небольших приложений-примеров. Программного кода самого сайта здесь нет, вопросы и заявки через GitHub не принимаются: пишите на почту или звоните.
+Здесь инструкции для людей и девять небольших приложений-примеров. Программного кода самого сайта здесь нет, вопросы и заявки через GitHub не принимаются: пишите на почту или звоните.
 
 Инструкции сверены с сайтом **23 декабря 2026 года**. Если кнопка на сайте называется иначе, верьте сайту.
 
 Тексты можно копировать, печатать и переводить по [лицензии CC BY 4.0](LICENSE): укажите Canada One и canaone.ca как источник, дайте ссылку на лицензию и отметьте, если что-то изменили. Название, логотип и картинки в лицензию не входят, но PDF целиком можно пересылать и печатать без изменений: [подробнее](TRADEMARK.md).
 
-## Приложения
+## Мини-приложения
 
-| Приложение | Что делает | Картинка | Как запустить |
+Откройте терминал в папке приложения и выполните команду из таблицы. [Как скачать одно приложение и проверить его без интернета](apps/README.md).
+
+| Экран | Папка приложения | Что можно сделать | Запуск с Python 3 |
 | --- | --- | --- | --- |
-| Объявления | Фильтрует объявления по городу и цене и сохраняет избранное. | ![Объявления](apps/canada-classifieds/docs/screenshots/ru-1440-home.png) | [Инструкция](apps/canada-classifieds/README.md) |
-| Новости | Показывает новости по городу и теме и сохраняет статьи для чтения без сети. | ![Новости](apps/canada-news/docs/screenshots/ru-1440-feed.png) | [Инструкция](apps/canada-news/README.md) |
-| Подбор помощи | Подбирает программы помощи и составляет список документов для печати. | ![Подбор помощи](apps/canada-social/docs/screenshots/ru-1440-now.png) | [Инструкция](apps/canada-social/README.md) |
-| Транспорт | Сравнивает время в пути на метро и машине, рассчитывает расходы на аренду и проезд. | ![Транспорт](apps/canada-traffic/docs/screenshots/ru-1440-now.png) | [Инструкция](apps/canada-traffic/README.md) |
-| Погода | Показывает прогноз на сутки и неделю и подсказывает, что надеть. | ![Погода](apps/canada-weather/docs/screenshots/ru-1440-now.png) | [Инструкция](apps/canada-weather/README.md) |
+| [<img src="apps/canada-traffic/docs/screenshots/ru-390-now.png" width="64" alt="Дороги сейчас">](apps/canada-traffic/docs/screenshots/ru-390-now.png) | [Транспорт](apps/canada-traffic/) | Сравните поездки на машине и метро. | `python3 -m http.server 18744 --bind localhost` |
+| [<img src="apps/canada-classifieds/docs/screenshots/ru-390-home.png" width="64" alt="Поиск объявлений">](apps/canada-classifieds/docs/screenshots/ru-390-home.png) | [Объявления](apps/canada-classifieds/) | Отберите объявления по городу и цене. | `python3 -m http.server 18774 --bind localhost` |
+| [<img src="apps/canada-news/docs/screenshots/ru-390-saved.png" width="64" alt="Сохранённые статьи">](apps/canada-news/docs/screenshots/ru-390-saved.png) | [Новости](apps/canada-news/) | Сохраните статьи для чтения без интернета. | `python3 -m http.server 18754 --bind localhost` |
+| [<img src="apps/canada-events/docs/screenshots/ru-390-detail.png" width="64" alt="Карточка события">](apps/canada-events/docs/screenshots/ru-390-detail.png) | [Афиша](apps/canada-events/) | Выберите событие и добавьте его в календарь. | `python3 -m http.server 18784 --bind localhost` |
+| [<img src="apps/canada-weather/docs/screenshots/ru-390-week.png" width="64" alt="Прогноз на неделю">](apps/canada-weather/docs/screenshots/ru-390-week.png) | [Погода](apps/canada-weather/) | Посмотрите прогноз на неделю и решите, что надеть. | `python3 -m http.server 18734 --bind localhost` |
+| [<img src="apps/canada-social/docs/screenshots/ru-390-now.png" width="64" alt="Подбор программы">](apps/canada-social/docs/screenshots/ru-390-now.png) | [Подбор помощи](apps/canada-social/) | Подберите программу помощи и распечатайте список документов. | `python3 -m http.server 18764 --bind localhost` |
+| [<img src="apps/canada-directory/docs/screenshots/ru-390-favorites.png" width="64" alt="Избранные компании">](apps/canada-directory/docs/screenshots/ru-390-favorites.png) | [Компании и специалисты](apps/canada-directory/) | Найдите услугу на своём языке и сохраните контакт. | `python3 -m http.server 18794 --bind localhost` |
+| [<img src="apps/canada-newcomer/docs/screenshots/ru-390-progress.png" width="64" alt="Выполненные шаги">](apps/canada-newcomer/docs/screenshots/ru-390-progress.png) | [Первые шаги в Канаде](apps/canada-newcomer/) | Выберите провинцию и отмечайте выполненные шаги. | `python3 -m http.server 18804 --bind localhost` |
+| [<img src="apps/canada-health/docs/screenshots/ru-390-guide.png" width="64" alt="Выбор помощи">](apps/canada-health/docs/screenshots/ru-390-guide.png) | [Врач и аптека](apps/canada-health/) | Выберите, куда обратиться, и подготовьте фразы для звонка. | `python3 -m http.server 18814 --bind localhost` |
 
-Все пять приложений используют вымышленные данные.
+В приложениях есть демонстрационные данные. Разделы здоровья и первых шагов также содержат официальные публичные справочные сведения.
 
 Справка распространяется по [CC BY 4.0](LICENSE), код в [apps/](apps/) — по лицензии MIT. Файл `LICENSE` есть в папке каждого приложения.

@@ -1,3 +1,4 @@
+import {initialLanguage, applyLanguage} from './language.js';
 import {
   cities,
   cityLabel,
@@ -27,9 +28,9 @@ try {
     },
   };
 }
-let lang = 'ru';
+let lang = initialLanguage('ru');
 try {
-  lang = storage.getItem('classifieds-language') === 'en' ? 'en' : 'ru';
+  lang = initialLanguage(storage.getItem('classifieds-language') === 'en' ? 'en' : 'ru');
 } catch {}
 let cats = [],
   rows = [],
@@ -108,7 +109,7 @@ window.addEventListener('online', showConnection);
 window.addEventListener('offline', showConnection);
 function shell() {
   showConnection();
-  document.documentElement.lang = lang;
+  applyLanguage(lang);
   $('#demo-label').textContent = t('demo');
   $('#app-title').textContent = t('appTitle');
   document.title = t('appTitle') + ' · Canada One';

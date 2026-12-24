@@ -1,0 +1,14 @@
+[Русский](llms_ru.txt) · [English](llms.txt)
+
+# Canada One · Health
+
+> Find care and phrases for a phone call. No diagnoses.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- [User guide](README_EN.md)
+- [Data format](docs/DATA_FORMAT_EN.md)
+- [Contributor guide](AGENTS_EN.md)
+- [Changelog](CHANGELOG_EN.md)
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.

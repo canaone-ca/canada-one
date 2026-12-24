@@ -1,58 +1,29 @@
-# Формат данных / Data format
+[Русский](DATA_FORMAT.md) · [English](DATA_FORMAT_EN.md)
 
-UTF-8 JSON. Все данные демонстрационные / All data is fictional.
+# Формат объявлений
+
+Все файлы — UTF-8 JSON, все записи вымышлены. Текст экранируется, HTML не принимается. Контакты и личные данные не добавляйте.
 
 ## categories.json
 
-Массив категорий / Array of categories:
+Массив категорий: `id`, `name: {ru,en}`, `fields`. ID — уникальные латинские буквы нижнего регистра, цифры и дефис. У каждого поля уникальный внутри категории `id`, двуязычный `label`, `type` (`number` или `select`), `required: true`. Числовые `min` и `max` включительны. Для `select` задайте `options` из объектов `value` и двуязычного `label`; значение должно совпасть с вариантом.
 
-```json
-{
-  "id": "electronics",
-  "name": {"ru": "Электроника", "en": "Electronics"},
-  "fields": [
-    {"id": "diagonal", "label": {"ru": "Диагональ, дюймы", "en": "Screen size, inches"}, "type": "number", "required": true, "min": 1, "max": 100},
-    {"id": "resolution", "label": {"ru": "Разрешение", "en": "Resolution"}, "type": "select", "required": true, "options": [
-      {"value": "fhd", "label": {"ru": "Full HD", "en": "Full HD"}}
-    ]}
-  ]
-}
-```
-
-`id`: уникальная строка из латинских букв, цифр и дефиса / unique lowercase ASCII letters, digits and hyphens. Field IDs are unique inside a category. `type`: `number` or `select`. Numeric min/max are inclusive. Select values must match an option. Every provided form field is required; set `required: true` for new fields to keep the same UX.
-
-Фильтры характеристик строятся автоматически: числа — список точных значений из объявлений, варианты — из схемы. Цена фильтруется диапазоном. / Characteristic filters are generated automatically: numbers use exact values present in listings, select fields use schema options. Price uses a range.
+Фильтры характеристик строятся автоматически: числа используют точные значения из объявлений, варианты — схему. Цена фильтруется диапазоном. Все предлагаемые поля формы обязательны; у новых сохраняйте `required: true`.
 
 ## listings.json
 
-Массив / Array of:
+Массив объявлений: уникальный `id`, `category` из схемы, `title: {ru,en}`, `city`, неотрицательная `price` в CAD до 100000000, `date` в виде YYYY-MM-DD, `attributes` по схеме категории, `description: {ru:[],en:[]}`, `bullets: {ru:[],en:[]}`. Заголовок — 1–120 символов, описание — 1–5000. Префикс `local-` зарезервирован для записей браузера. Все ключи характеристик должны совпадать со схемой. Примеры — [категории](../data/categories.json) и [объявления](../data/listings.json).
 
-```json
-{
-  "id": "demo-monitor",
-  "category": "electronics",
-  "title": {"ru": "Монитор", "en": "Monitor"},
-  "city": "Toronto",
-  "price": 150,
-  "date": "2026-12-15",
-  "attributes": {"diagonal": 24, "resolution": "fhd"},
-  "description": {"ru": ["Первый абзац.", "Второй абзац."], "en": ["First paragraph.", "Second paragraph."]},
-  "bullets": {"ru": ["Характеристика"], "en": ["A feature"]}
-}
-```
+## Добавление категории
 
-Prices: non-negative CAD numbers, up to 100000000. Dates: ISO YYYY-MM-DD. ID unique across all records; reserve `local-` for browser-created records. All attribute keys must match the category schema. Titles: 1–120 characters; descriptions: 1–5000 characters. Text is escaped on display; HTML is not accepted. No contacts or personal data.
+1. Добавьте категорию с названиями и полями RU/EN.
+2. Для каждого объявления создайте `art/<listing-id>.svg`. Первое объявление категории даёт обложку категории и локальных записей.
+3. Добавьте вымышленные записи по новой схеме.
+4. Увеличьте версию кэша `sw.js`: SVG определяются автоматически по ID.
+5. Запустите `node --test`, проверьте фильтр и форму RU/EN.
 
-## Добавить категорию / Add a category
+Новый город добавляйте в карту `cities` файла `format.js`. Фильтр города получает значения из записей автоматически. Тексты пользователя сохраняются на языке ввода и показываются без изменений при любом языке интерфейса; встроенные демо-данные имеют оба перевода.
 
-1. Добавьте объект в categories.json с RU/EN и полями / Add a category object with bilingual names and field labels.
-2. Для каждого объявления подготовьте рисунок `art/<listing-id>.svg`. Первое объявление категории даёт обложку категории и локальных записей. / Supply an illustration per listing. The first in each category also illustrates the category and local posts.
-3. Добавьте выдуманные объявления по новой схеме / Add fictional records matching the schema.
-4. Смените версию кеша в sw.js. Файлы SVG определяются по ID объявлений автоматически. / Bump the cache version in sw.js. Illustration filenames are derived from listing IDs.
-5. Запустите `node --test`, проверьте фильтр и форму RU/EN / Run tests and inspect filters and form in both languages.
+## Хранение
 
-For a new city, add it to the cities map in format.js. The listing filter discovers cities from records automatically. Browser-created descriptions/titles remain in the language entered and are shown unchanged in both UI languages.
-
-## Хранение / Storage
-
-`classifieds-favorites`: array of listing IDs. `classifieds-listings`: array of local listing records with `own: true`. `classifieds-language`: `ru` or `en`. The form is held in memory until saved; closing the page loses an unsaved draft. There is no upload or real publication. Clearing site data removes local records. Files on disk are never changed by posting.
+`classifieds-favorites` — массив ID избранного; `classifieds-listings` — локальные записи с `own: true`; `classifieds-language` — `ru` или `en`. Черновик формы живёт в памяти до сохранения, закрытие страницы его удаляет. Отправки на сервер и настоящей публикации нет. Очистка данных сайта удаляет локальные записи. Файлы на диске форма не меняет.

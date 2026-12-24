@@ -1,12 +1,24 @@
 {
-  "name":"Canada One · Support",
-  "short_name":"Support",
-  "start_url":"./",
-  "display":"standalone",
-  "theme_color":"#C8102E",
-  "background_color":"#f5f7fa",
-  "icons":[
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
-  ]
+  "name": "Support · Canada One",
+  "short_name": "Support",
+  "start_url": "./?lang=en",
+  "display": "standalone",
+  "theme_color": "#C8102E",
+  "background_color": "#f5f7fa",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "lang": "en",
+  "description": "Find demonstration support programs."
 }

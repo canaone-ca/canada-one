@@ -1,0 +1,1436 @@
+# Canada One · EN
+
+# Canada One — how to use the portal
+
+**Canada One** ([canaone.ca](https://canaone.ca/en/)) is a free portal about life in Canada for Russian speakers: classifieds, jobs, housing, news, events, city guides and step-by-step help for newcomers.
+
+This page explains what the site is for, what it can do and which buttons to press. You don't need any technical knowledge.
+
+Читать по-русски
+
+## Download everything in one file
+
+**Download the guide (PDF, English)** — opens on a phone or computer; print it or send it to someone who needs it.
+
+Инструкция на русском (PDF) · All files at once: the green **Code** button at the top of the page → **Download ZIP**. No GitHub account needed.
+
+## What do you need to do?
+
+| Task | Guide |
+|---|---|
+| Get to know the site | Start in 5 minutes |
+| Rent an apartment, room or basement | Find a place to live |
+| Find work or say you're looking | Find a job |
+| Buy something or hire someone | Buy or find a service |
+| Sell, rent out or offer a service | Post an ad |
+| Fix or take down your ad | Edit or remove an ad |
+| Keep your money safe | Protect yourself from scams |
+| Settle in after moving | Your first weeks in Canada |
+| Find a doctor, pharmacy or hospital in Toronto | Doctors and pharmacies |
+| Check the subway, elevators or airport | Getting around |
+| Find out when to leave and check traffic | Toronto road map |
+| Follow news and events | News, events, weather |
+| Tell people about your business | For businesses |
+| Jump to a section | Site map |
+| Get a quick answer | Questions and answers |
+
+## Who it is for
+
+- **People who have just arrived or plan to move.** Documents, health care, housing, work and first steps, in order and in plain language.
+- **People who have lived in Canada for years.** Ads, trades, events in Russian and local news.
+- **Anyone helping parents, friends or clients.** Download the PDF and go through a section together.
+- **Businesses and landlords.** Posting an ad is free.
+
+## What Canada One can do
+
+- **Classifieds:** jobs, housing, cars, items and services. Search in Russian or English; filter by city and price. Filters depend on the category.
+- **Free ads** with up to 6 photos. Every ad is reviewed before it goes live.
+- **A directory** of Russian-speaking businesses and specialists.
+- **City guides** for Toronto, Vancouver, Montreal, Calgary, Edmonton, Ottawa, Winnipeg and Halifax.
+- **A guide to Canada:** immigration, taxes, renting, health care, schools, driver's licences, banks.
+- **Toronto doctors, pharmacies and hospitals** with phone numbers and a short script for your call.
+- **Toronto subway:** stations, line status, elevators and what is nearby.
+- **Scam protection:** how to spot a scam and what to do if the money is already gone.
+- **News, events in Russian, weather, holidays and consulates.**
+- **Just for fun:** horoscopes, tarot and numerology, in Russian.
+
+Not everything is in English yet. Some ads and articles are only in Russian.
+
+## Official contacts
+
+| | |
+|---|---|
+| Website | [canaone.ca/en](https://canaone.ca/en/) |
+| Help | [canaone.ca/en/pomosh](https://canaone.ca/en/pomosh/) |
+| Phone | +1 416 876-7544 |
+| Email | privacy@canaone.ca |
+| Social | [Instagram](https://www.instagram.com/canada__one/) · [Facebook](https://www.facebook.com/canaone.ca) · [YouTube](https://www.youtube.com/@canaone_ca) |
+
+> **Watch out for copies.** Never share your password, SMS codes or card details, even with someone who says they are Canada One support. Anyone can copy this repository, so check addresses and phone numbers on [canaone.ca](https://canaone.ca/en/o-proekte/) itself.
+
+## About this repository
+
+It holds guides for people and nine small demo apps. The website's own source code is not here, and we don't take questions through GitHub: please email or call.
+
+The guides were checked against the site on **December 23, 2026**. If a button on the site has a different name, trust the site.
+
+You may copy, print and translate the text under the CC BY 4.0 licence: credit Canada One and canaone.ca, link to the licence and say if you changed anything. The name, logo and pictures are not included, but you may share and print the whole PDF unchanged: details.
+
+## Apps
+
+| App | What it does | Screenshot | How to run |
+| --- | --- | --- | --- |
+| Classifieds | Filter listings by city and price and save your favourites. | Classifieds | Setup guide |
+| News | Browse local news by topic and save articles to read offline. | News | Setup guide |
+| Find support | Find support programs and print a document checklist. | Find support | Setup guide |
+| Traffic | Compare driving and subway travel times and estimate rent and transit costs. | Traffic | Setup guide |
+| Weather | Check the hourly and weekly forecasts and get tips on what to wear. | Weather | Setup guide |
+| Events | Events, filters, calendar downloads and favourites. | Events | Setup guide |
+| Business directory | Services, languages, opening hours and favourites. | Business directory | Setup guide |
+| New to Canada | Province-specific checklists and local progress. | New to Canada | Setup guide |
+| Health | Care navigation and phrases for a phone call. | Health | Setup guide |
+
+The apps include demonstration data; health and newcomer also include official public references.
+
+The guides are licensed under CC BY 4.0. The code in apps/ is licensed under MIT. Each app folder includes its own `LICENSE` file.
+
+
+## All nine applications
+
+Directory, descriptions and ports.
+
+
+# Start in 5 minutes
+
+You can read, search and browse ads without an account. You only need one to post your own.
+
+## 1. Open the site
+
+Type **canaone.ca/en** in your browser. There is no app to install; the site works on phones and computers.
+
+## 2. Choose your city
+
+1. Select the city name at the top, beside the logo.
+2. Pick your city from the **Your city** list.
+3. Not there? Choose **All of Canada**.
+
+The site remembers your choice in this browser.
+
+## 3. Find what you need
+
+- **Know what you want?** Type it in the search: "sofa", "basement", "electrician". On a phone, open search with the magnifying glass.
+- **Want to look around?** Open a section in the menu or use the site map.
+
+You can search in English and Russian.
+
+## 4. Save what you like
+
+Select the heart on an ad. To open the list, go to **My account** in the same browser: use the heart at the top right on a computer or the button at the bottom on a phone. Sign in if you are asked to. Without signing in, you can bookmark the ad in your browser.
+
+Favourites are stored in your browser and don't appear on other devices.
+
+## 5. Contact the person
+
+Open the ad and choose **Show phone** on a computer or **Call** on a phone. If there is no phone number, look for other contacts in the ad. There is no chat on the site yet.
+
+Before you agree to anything, read how to avoid scams.
+
+## Handy on a phone
+
+Add the site to your home screen:
+
+- **iPhone (Safari):** Share → Add to Home Screen.
+- **Android (Chrome):** three-dot menu → Add to Home screen.
+
+
+# Find a place to live
+
+## How to search
+
+1. Open [Housing](https://canaone.ca/en/zhilyo/).
+2. Choose [Rent](https://canaone.ca/en/zhilyo/arenda/), [Room](https://canaone.ca/en/zhilyo/komnata/) or [Sale](https://canaone.ca/en/zhilyo/prodazha/).
+3. Set the city and price in Canadian dollars, then select **Show**.
+4. Save five to ten options with the heart and compare them.
+
+Few results? Choose **All of Canada**. Or open the search at the top of the site and try "room", "basement" or "1 bedroom".
+
+## Renting: ask before you visit
+
+- What does the price include: power, water, heating, internet, parking?
+- How long is the lease and when can you move in?
+- What deposit and documents are required? Where Ontario's rental law applies, a deposit can't be more than one month's rent, or one week's if you pay weekly. It covers the last rental period, not damage. Other provinces have different rules.
+- Is there a separate entrance? Where is the laundry? What are the rules on pets?
+- How far is the nearest stop or station?
+
+## At the viewing
+
+- Check the water, heating, windows, locks and signs of moisture or mould.
+- Ask for the owner's name and check it against the lease. If someone else is renting it out, ask for a document that allows it. No answer? Don't pay.
+- Ask for a written lease and read it before you pay.
+- Take photos of the condition on the day you move in.
+
+> **Don't send a deposit before you've seen the place.** A low price, an owner who is "abroad" and "keys after payment" are signs of a common scam. Asked to pay a deposit by gift card or cryptocurrency? Stop and don't pay. [How to recognize it](https://canaone.ca/en/kanada/moshenniki/depozit-bez-pokaza/).
+
+## Your rights
+
+Each province has its own rental rules. [Renting in Canada](https://canaone.ca/en/kanada/arenda-zhilya/) covers leases, deposits, rent increases and evictions, with typical prices.
+
+
+# Find a job
+
+## How to search
+
+1. Open [Jobs](https://canaone.ca/en/rabota/).
+2. Choose [Vacancies](https://canaone.ca/en/rabota/vakansii/).
+3. Set the city and type of work. These options are still in Russian: **Полная занятость** is full-time, **Подработка** is part-time, **Удалённо** is remote. Tick **Зарплата указана** to see only jobs with pay listed.
+4. Select **Show**.
+
+## Say you're looking
+
+Post an ad in Jobs as someone looking for work. Say what you can do, your experience, the area you can work in, your work authorization and your level of English or French.
+
+Don't publish your SIN, passport details or home address: everyone can see the ad. Give your SIN to a verified employer once you're hired, not when you apply or at an interview.
+
+## Before you say yes
+
+- Get the exact company name, address, hourly rate and pay schedule.
+- Ask for a written contract and pay stubs.
+- Check that your status allows this kind of work.
+
+> **You don't pay to get a job.** If someone asks for money for paperwork, training or a uniform, or sends you a cheque and wants part of it back, stop. See [the cheque scam](https://canaone.ca/en/kanada/moshenniki/vakansiya-s-chekom/) and [job offers for sale](https://canaone.ca/en/kanada/moshenniki/prodazha-job-offer/).
+
+More: [Social Insurance Number (SIN)](https://canaone.ca/en/kanada/sin/).
+
+
+# Buy something or find a service
+
+## Items and cars
+
+1. Open the [classifieds](https://canaone.ca/en/kanada/) and choose a category, for example [Cars](https://canaone.ca/en/obyavleniya/avto/).
+2. Enter keywords and a price range, or tick **With photos only**. Choose the order: newest, cheapest or most expensive first.
+3. Select **Show**.
+
+Active ads appear by default. The **Archive** label means the item is no longer available and contacts are hidden. Archived ads can help you see what people asked for similar things.
+
+## Trades and specialists
+
+- [Services](https://canaone.ca/en/uslugi/) — ads from the specialists themselves: repairs, moving, accounting, beauty.
+- [Directory](https://canaone.ca/en/katalog/) — Russian-speaking businesses with phone numbers and addresses.
+
+Ask about price and timing, look at examples of past work and get the terms in writing, even in a message. For electrical, gas, legal and medical services, check the licence.
+
+## Buy safely
+
+- See the item before you pay and meet in a public place.
+- Have an independent mechanic look at a car and check its papers.
+- Don't pay to "reserve" or "ship" something through a stranger's link.
+
+More on staying safe
+
+
+# Post an ad
+
+It's free. You'll need a phone number and an email address. Photos help your ad stand out.
+
+## Step 1. Sign in
+
+1. Select **Post an ad** at the top of the page. On a phone, tap the green **+** at the bottom.
+2. Choose how to sign in:
+   - **Google** — the easiest way if you use Gmail;
+   - **Email and password** — if you already have an account;
+   - **Register** — create a new account with your email and a password you choose: at least 12 characters, entered twice.
+
+No email from the site? Check your spam folder.
+
+Sign-in page before posting a listing
+
+## Step 2. Fill in the form
+
+1. **Category, type and city.** Choose the closest category, then the type, such as "For rent". Required fields have an asterisk.
+2. **Details.** For cars, housing, electronics and other items the form may show extra fields. The more you fill in, the easier your ad is to find.
+3. **Title,** 5–70 characters. Start with the main thing: "One-bedroom for rent in North York".
+4. **Description,** 10 to 4,000 characters. Condition, size, neighbourhood, pickup, best time to call.
+5. **Price** in Canadian dollars, digits only. Leave it blank or enter 0 for "Price negotiable".
+6. **Photos,** up to 6: JPG, PNG, WebP or HEIC, 15 MB each and 38 MB in total. The first one is the cover.
+7. **Name and phone number** with the area code. Everyone can see them. Your email is not shown on the site.
+
+## Step 3. Submit for review
+
+Check everything and select **Submit for review**. Your ad goes live after approval. If it's rejected, you'll get an email with the reason and can fix it and send it again.
+
+## Get more calls
+
+- Take photos in daylight without flash: the whole item first, then details and flaws.
+- For housing, show every room, the kitchen, the bathroom and the entrance.
+- Give an exact price.
+- One item or service per ad.
+
+## What to leave out
+
+- ID and bank details, SIN, door codes.
+- Anything the [rules (in Russian)](https://canaone.ca/pravila/) forbid: weapons, drugs, prescription medicine, forged documents, adult services, "jobs" that require payment up front.
+
+One phone number can submit up to 3 new ads in 10 minutes and 30 in 24 hours.
+
+
+# Edit or remove an ad
+
+## Where your ads are
+
+Open **My account**: the profile icon at the top right on a computer, or the button at the bottom on a phone. Sign in the same way you did when you posted.
+
+**My ads** shows the status of each ad:
+
+| Status | What it means |
+|---|---|
+| Waiting for email confirmation | Open the email from the site and confirm your address |
+| Email confirmation expired | The address wasn't confirmed in time; you can't edit or remove this ad |
+| Under review | It's being checked, nothing to do |
+| Active | Everyone can see it |
+| Rejected | The reason is in your email; fix it and send it again |
+| Removed | You took it down |
+
+## Edit
+
+1. Choose **Edit** and make your changes.
+2. Select **Save and submit for review**.
+
+The old version is hidden while the new one is being reviewed. New photos replace the old ones. If you don't choose any, the old photos stay.
+
+## Remove
+
+Choose **Remove** and confirm. The ad leaves the site and shows as **Removed** in your account. Sold it or rented it out? Remove it right away so people don't call for nothing.
+
+## Forgot your password
+
+On the sign-in page open **Sign in with email**, select [Forgot your password?](https://canaone.ca/en/kabinet/zabyl-parol/) and enter your email.
+
+
+# Protect yourself from scams
+
+## Five rules
+
+1. **Don't pay in advance** for something you haven't seen: a home, a car or an item. Never pay to get a job.
+2. **Never share** SMS codes or passwords. Don't give card details or your SIN to anyone who contacts you first.
+3. **Don't open** "payment" or "delivery" links from strangers.
+4. **Check for money in your banking app,** not in an email or a screenshot.
+5. **Being rushed or scared? Hang up.** Then call the organization yourself, using the number on its official website.
+
+## If the money is already gone
+
+Is someone threatening you right now? Call **911** first. If you are safe, start with the bank.
+
+1. Sent money or shared card details? Call your bank right away using the number on the back of your card.
+2. Don't pay anything more, even if someone promises to get your money back.
+3. Keep receipts, phone numbers and messages.
+4. Report it to local police on the non-emergency line and write down the file number.
+5. Report it to the Canadian Anti-Fraud Centre (CAFC): **1-888-495-8501**.
+6. If your identity was stolen, change your passwords and ask the credit bureaus Equifax and TransUnion for a fraud alert.
+
+It can happen to anyone. The sooner you call the bank, the better the chance of stopping the payment. It isn't always possible to get it back.
+
+## What scams look like
+
+The [scams section](https://canaone.ca/en/kanada/moshenniki/) explains common schemes: the warning signs, what they say and what to do. Choose your situation: newcomer, student, renter, jobseeker, senior, buyer or seller. There is also a one-page checklist to print.
+
+Scams section: what to do first
+
+## Report a suspicious ad
+
+1. Open the ad and find the section asking whether something is wrong with it.
+2. Select **Report** and choose a reason.
+3. Add a comment if you like, complete the check and select **Send to moderator**.
+
+If the violation is confirmed, a moderator removes the ad.
+
+
+# Your first weeks in Canada
+
+Start with [New to Canada](https://canaone.ca/en/novichkam/):
+
+- **First month** — a checklist you can tick off;
+- **Local support** — settlement services and food banks;
+- **Benefits calculator** — an estimate based on income and children's ages;
+- **Compare cities** — rent, transit and child care;
+- **Product and drug recalls** — see if a product or medicine has been recalled, by name or code.
+
+The newcomers section
+
+## Documents and health
+
+- [Social Insurance Number (SIN)](https://canaone.ca/en/kanada/sin/)
+- [Health card](https://canaone.ca/en/kanada/karta-zdorovya/)
+- [Finding a family doctor](https://canaone.ca/en/kanada/semeynyj-vrach/)
+- [Driver's licence](https://canaone.ca/en/kanada/voditelskie-prava/)
+- [Banks](https://canaone.ca/en/kanada/banki/)
+- [Schools](https://canaone.ca/en/kanada/shkoly/)
+
+## Status
+
+- [Express Entry](https://canaone.ca/en/kanada/express-entry/)
+- [Permanent residence](https://canaone.ca/en/kanada/pmzh/)
+- [Choosing an immigration consultant](https://canaone.ca/en/kanada/immigratsionnyy-konsultant/)
+
+> Rules and amounts change. Pages show the date they were updated. Check the official government website before you apply. The portal does not replace a lawyer.
+
+## Who to call
+
+| Number | When |
+|---|---|
+| **911** | Danger to life, fire, a crime in progress |
+| **811** | Health advice, in most provinces |
+| **211** | Finding help with food, housing and support. Hours depend on the region |
+
+City services: see the [Toronto city guide](https://canaone.ca/en/toronto/spravochnik/).
+
+
+# Doctors, pharmacies, hospitals
+
+> **Danger to life — call 911.** Chest pain, trouble breathing, heavy bleeding, loss of consciousness: don't search the site, call.
+
+## Toronto
+
+Open [Toronto health care](https://canaone.ca/en/toronto/medicina/) and choose what you need:
+
+| Situation | Where |
+|---|---|
+| You need a doctor today, but it isn't life-threatening | [Walk-in clinics](https://canaone.ca/en/toronto/medicina/bez-zapisi/) |
+| You need a regular doctor | [Family doctors](https://canaone.ca/en/toronto/medicina/semejnye-vrachi/) |
+| Medication | [Pharmacies](https://canaone.ca/en/toronto/medicina/apteki/) |
+| Urgent, but not 911 | [Urgent care centres](https://canaone.ca/en/toronto/medicina/neotlozhnaya-pomoshch/) |
+| Serious condition, but safe to travel; otherwise 911 | [Emergency departments](https://canaone.ca/en/toronto/medicina/priemnyj-pokoj/) |
+| Dental care | [Dental clinics](https://canaone.ca/en/toronto/medicina/stomatologii/) |
+
+Each listing has a phone number and a short text to say when you call. For routine visits, call ahead to check the hours and whether new patients are accepted.
+
+Not urgent? In Ontario, call **811** to talk to a registered nurse for free. If you need an ambulance, call **911** right away, not the hospital.
+
+## More
+
+- [How to get a health card](https://canaone.ca/en/kanada/karta-zdorovya/)
+- [How to find a family doctor](https://canaone.ca/en/kanada/semeynyj-vrach/)
+
+The portal helps you find where to go. It does not diagnose.
+
+
+# Subway, trains, airport
+
+Use the Toronto road map to find your departure time and fare. Compare commutes from two rentals, check road closures and subway elevators, look up a bus by route number or see a recent photo of an intersection.
+
+## Toronto subway
+
+- [Toronto subway](https://canaone.ca/en/kanada/metro-toronto/) — map, hours, fares and transfers.
+- **Station pages** show line closure notices and when they were updated, which elevators and escalators are out of service now, and what is within walking distance. Example: [Bathurst Station](https://canaone.ca/en/toronto/metro/bathurst/).
+
+Travelling with a stroller, a suitcase or a wheelchair? Open your station page before you leave and check **Elevators and escalators now**.
+
+## Farther away
+
+- [Trains and buses between cities](https://canaone.ca/en/kanada/poezda-avtobusy/)
+- [Airports](https://canaone.ca/en/kanada/aeroporty/): terminals and how to get to the city
+
+Check the schedule with the carrier before you travel.
+
+
+# News, events, weather
+
+## News
+
+1. Open [News](https://canaone.ca/en/novosti/).
+2. Choose a topic: [immigration](https://canaone.ca/en/novosti/rubrika/immigratsiya/), [money and taxes](https://canaone.ca/en/novosti/rubrika/dengi-nalogi/), [real estate](https://canaone.ca/en/novosti/rubrika/nedvizhimost/), [jobs](https://canaone.ca/en/novosti/rubrika/rabota/).
+
+## Events
+
+[Events](https://canaone.ca/en/afisha/) lists concerts, plays, stand-up and children's shows in Russian. Choose a city and a date. Check the time and tickets with the organizer before you go.
+
+## Weather and holidays
+
+- [Weather by city](https://canaone.ca/pogoda/) (in Russian)
+- [Holidays](https://canaone.ca/en/kanada/prazdniki/): they differ by province
+
+## Just for fun
+
+Horoscopes, tarot and numerology are available [in Russian](https://canaone.ca/goroskop/). They are entertainment: don't base decisions about health, money or immigration papers on them.
+
+
+# For businesses
+
+For trades, salons, clinics, lawyers, accountants, schools, shops, movers, realtors and anyone whose customers in Canada speak Russian.
+
+## Free: a service ad
+
+Post an ad in Services. Say:
+
+- what you do and for whom;
+- the area or city, and whether you travel to clients;
+- the price or what it depends on;
+- your experience, and your licence if your profession needs one;
+- the languages you speak.
+
+Add photos of your own work. If someone else took them, get their permission first.
+
+## Check your listing
+
+Look for your business in the [directory](https://canaone.ca/en/katalog/). If the phone number or address is out of date, email privacy@canaone.ca with a link to the listing.
+
+## Advertising
+
+The [advertising page](https://canaone.ca/reklama/) (in Russian) describes the formats: a banner in a section or city, and a news article marked as advertising. Send a request with what you offer, your city and your goal.
+
+Advertising goes through the same review as ads.
+
+
+# Site map
+
+| Section | What it is for |
+|---|---|
+| [Classifieds](https://canaone.ca/en/kanada/) | All ads by category |
+| [Jobs](https://canaone.ca/en/rabota/) | Vacancies and people looking for work |
+| [Housing](https://canaone.ca/en/zhilyo/) | Rentals, rooms, sales |
+| [Services](https://canaone.ca/en/uslugi/) | Trades and specialists |
+| [Directory](https://canaone.ca/en/katalog/) | Russian-speaking businesses |
+| [Post an ad](https://canaone.ca/en/podat/) | Free, after you sign in |
+| [My account](https://canaone.ca/en/kabinet/) | Your ads and favourites |
+| [News](https://canaone.ca/en/novosti/) | By topic and city |
+| [Events](https://canaone.ca/en/afisha/) | Events in Russian |
+| [New to Canada](https://canaone.ca/en/novichkam/) | First steps, benefits, city comparison |
+| [Toronto city guide](https://canaone.ca/en/toronto/spravochnik/) | City services and phone numbers |
+| [Toronto health care](https://canaone.ca/en/toronto/medicina/) | Doctors, pharmacies, hospitals |
+| [Toronto subway](https://canaone.ca/en/kanada/metro-toronto/) | Map, hours, fares, stations |
+| [Toronto road map](https://canaone.ca/en/toronto/probki/) | How to plan a trip, find a bus and check closures |
+| [Scams](https://canaone.ca/en/kanada/moshenniki/) | Common schemes and what to do |
+| [Holidays](https://canaone.ca/en/kanada/prazdniki/) | By province |
+| [Help](https://canaone.ca/en/pomosh/) | Guides on the site |
+| [About](https://canaone.ca/en/o-proekte/) | Who we are and how to reach us |
+
+Only in Russian for now: [community questions](https://canaone.ca/soobshchestvo/), [weather](https://canaone.ca/pogoda/), [consulates](https://canaone.ca/konsulstva/), [horoscopes](https://canaone.ca/goroskop/).
+
+
+# Questions and answers
+
+### Is it free?
+
+Yes. Searching, reading, favourites and regular ads are free.
+
+### Do I need an account?
+
+Not to read or search. To post an ad, yes: with Google, or with an email and password.
+
+### Is there an app?
+
+You don't need one. You can add the site to your phone's home screen.
+
+### When will my ad appear?
+
+After review. If it's rejected, you'll get an email with the reason.
+
+### My city isn't on the list.
+
+Choose **All of Canada** and type your city in the search.
+
+### Why are some ads in Russian?
+
+The site has an English version, but some ads and articles are only in Russian.
+
+### Where did my favourites go?
+
+They are stored in your browser, and the list opens in **My account**. If you change devices or clear browser data, they disappear.
+
+### Can I message the person on the site?
+
+There is no chat yet. Use the phone number or other contacts in the ad.
+
+### What does "Archive" mean?
+
+The item is no longer available and contacts are hidden. Similar active ads may be shown below.
+
+### I've been scammed. What now?
+
+If someone is threatening you, call 911. If you are safe, call your bank right away, then the police. Then follow the steps.
+
+### Can I rely on the rules and amounts in the articles?
+
+Check the date of the article. Rules change, so check the official website before an important step.
+
+### How do I delete my data?
+
+Email privacy@canaone.ca. To help us find an ad, send its link. Don't send your password or copies of documents. See the [privacy policy (in Russian)](https://canaone.ca/politika/).
+
+### "Canada One support" is asking me for a code or a payment.
+
+That's a scam. Regular ads are free, and we never ask for passwords or codes.
+
+### How do I plan a trip in Toronto?
+
+Open the Toronto road map and choose **Plan my trip**. Pick both stations from the suggestions. If you have a deadline, select **Arrive by** and set the time. Look below the form for your departure time and fare.
+
+### Where can I check subway elevators?
+
+Select **Subway** on the Toronto road map. Turn on the lift outage filter and select a highlighted station to see which equipment is out of service.
+
+
+# Toronto road map
+
+Open the [Toronto road map](https://canaone.ca/en/toronto/probki/) to see when to leave home, how much the trip costs and what is happening along your route. The screenshots show examples. Check the times, fares and alerts again before you go.
+
+Video guide: coming soon
+
+## 1. Choose what you need
+
+Select **Plan my trip** for a journey or **Where to rent** to compare two homes. Below these buttons you’ll find **Roads**, **Subway**, **Buses and streetcars** and **Cameras**. Choose a section and scroll below the map to find its search fields and results.
+
+Trip planning, rental comparison, roads, subway, buses and camera buttons at the top of the Toronto map
+
+Phone view
+
+## 2. Find your departure time and fare
+
+Select **Plan my trip**. Enter a station such as Union in **From** and Oakville in **To**. Choose each station from the suggestions as you type.
+
+Leave **Now** selected if you’re ready to go. To reach Oakville by five in the afternoon, choose **Arrive by** and set the time to 5:00 pm. Use the minus and plus buttons to set your walking time to the station and the number of people travelling in each age group.
+
+Union and Oakville selected with a 5 pm arrival deadline and a ten-minute walk to the station
+
+Phone view
+
+The large time tells you when to leave home. In this example you leave at 15:59, board the train at 16:12 and reach Oakville at 16:54. The gap before the train leaves covers your walk and a few extra minutes. Scroll to **Price** to compare **One way** and **Return**.
+
+Time to leave home, departure and arrival times for Oakville, other trains and ticket prices
+
+Times on a phone · Fares on a phone
+
+## 3. Compare rentals near two stations
+
+Select **Where to rent**. Choose the station nearest your workplace and enter the start and end of your shift. For each home, select the nearest station and enter the monthly rent.
+
+Try Union for work, then Finch and Oakville for the two homes. Check whether you can reach work on time and when you’ll get home. Compare **On the way per day** and **Rent and commute**. In the example, the Oakville home has lower rent but costs more once you add the commute. The calculation covers the subway and trains. Allow separately for any bus trips.
+
+Homes near Finch and Oakville compared by shift times, travel costs and monthly rent
+
+Phone view
+
+## 4. Check for road closures
+
+Select **Roads**. In **Closures and roadworks**, type a street name such as Abner Pl. Choose **Closed** for full closures or **Closed and reduced** to include lane restrictions.
+
+The list shows restrictions in effect now. Select an entry to see its location on the map. The screenshot shows a restriction on Abner Pl. Check the coloured lines on the map separately for congestion.
+
+A search for Abner Pl with the filter set to include closures and lane restrictions
+
+Phone view
+
+## 5. Check subway disruptions, elevators and escalators
+
+Select **Subway**. Check the service message beside each line name. The summary above the lines shows how many elevators and escalators are out of service. Affected stations appear in red.
+
+Elevator and escalator outage summary, service messages for subway lines and highlighted stations
+
+Phone view
+
+Turn on **Broken lifts only** and select a highlighted station. Read the notice below the next train times. The Sheppard-Yonge example shows an elevator outage. Check which equipment is affected before choosing a transfer.
+
+Sheppard-Yonge station details with upcoming trains and a notice about an elevator outage
+
+Phone view
+
+## 6. Find a bus by route number
+
+Select **Buses and streetcars**, enter **29** and choose **29 Dufferin**. The map will show just that route. The route card shows how many buses are moving, how many are stationary and when their positions were updated. A bus waiting at a red light counts as stationary.
+
+A search for bus 29 and the Dufferin route card showing how many buses are moving
+
+Phone view
+
+## 7. Look at an intersection on camera
+
+Select **Cameras** and enter a street name such as Bloor. Look for your intersection in the captions beneath the photos.
+
+Cameras along Bloor with intersection names and the age of each photo
+
+Phone view
+
+Select a photo, for example **Bay St / Bloor St W**. Check how many minutes ago the enlarged picture was taken. The next image will load automatically.
+
+Enlarged photo of Bay and Bloor showing how recently the camera took the picture
+
+Phone view
+
+## 8. View the roads in 3D
+
+Go back to **Roads** and select **Downtown** at the bottom of the map. On supported devices you’ll see buildings and streets in perspective. Use the plus and minus buttons on the right to zoom. On a phone, move the map with two fingers.
+
+Turn on **Traffic flow** and check the legend at the bottom. Green means traffic is moving freely and red indicates congestion. If the 3D map doesn’t open, scroll down to use the list below it.
+
+Downtown Toronto in 3D with coloured traffic lines, zoom controls and a legend below the map
+
+Phone view
+
+
+Русский · English
+
+# Nine Canada One applications
+
+Standalone demos with local data, RU/EN switching and PWA installation. Start with each application’s README.
+
+| Application | Purpose | Python / Docker |
+|---|---|---|
+| Weather | Forecasts, alerts and clothing for the weather. | 18734 / 18735 |
+| Traffic | Trip planning, road conditions and housing comparisons. | 18744 / 18745 |
+| News | Fictional city stories for offline reading. | 18754 / 18755 |
+| Support | Find demonstration support programs. | 18764 / 18765 |
+| Classifieds | Fictional listings and a local posting form. | 18774 / 18775 |
+| Events | Concerts, theatre, art and family weekends. | 18784 / 18785 |
+| Business directory | Local services, in a language you speak. | 18794 / 18795 |
+| New to Canada | Small steps, from your first day to your third month. | 18804 / 18805 |
+| Health | Find care and phrases for a phone call. No diagnoses. | 18814 / 18815 |
+
+Each application uses MIT © Canada One. The data is not a live portal feed. Each folder documents launch, offline mode, Docker, tests and limitations.
+
+
+# Canada One · RU
+
+# Canada One — как пользоваться порталом
+
+**Canada One** ([canaone.ca](https://canaone.ca/)) — бесплатный портал о жизни в Канаде на русском языке: объявления, работа, жильё, новости, афиша, справочники и пошаговые инструкции для новичков.
+
+Здесь собраны простые инструкции: что это за сайт, чем он поможет и что нажимать. Технические знания не нужны.
+
+Read this in English
+
+## Скачать всё одним файлом
+
+**Скачать инструкцию (PDF, русский)** — откроется на телефоне и компьютере, можно распечатать или переслать близким.
+
+Guide in English (PDF) · Все файлы сразу: зелёная кнопка **Code** вверху страницы → **Download ZIP**. Регистрация на GitHub для этого не нужна.
+
+## Что вам нужно сделать?
+
+| Задача | Инструкция |
+|---|---|
+| Понять, что это за сайт, и освоиться | Начать за 5 минут |
+| Снять квартиру, комнату или бейсмент | Найти жильё |
+| Найти работу или разместить резюме | Найти работу |
+| Купить вещь или машину, найти мастера | Купить или найти услугу |
+| Продать, сдать, предложить услугу | Подать объявление |
+| Исправить или убрать своё объявление | Изменить или снять объявление |
+| Не потерять деньги | Защититься от мошенников |
+| Разобраться после переезда | Первые недели в Канаде |
+| Найти врача, аптеку, больницу в Торонто | Врач и аптека |
+| Узнать про метро, лифты, аэропорт | Транспорт |
+| Рассчитать поездку и проверить дорогу перед выходом | Карта дорог Торонто |
+| Следить за новостями и событиями | Новости, афиша, погода |
+| Рассказать о своём деле | Бизнесу и специалистам |
+| Быстро найти нужный раздел | Карта портала |
+| Получить короткий ответ | Частые вопросы |
+
+## Для кого портал
+
+- **Недавно приехали или собираетесь.** Документы, медицина, жильё, работа и первые шаги — по порядку и на понятном языке.
+- **Давно живёте в Канаде.** Объявления, мастера, события на русском, новости своего города.
+- **Помогаете родителям, друзьям или подопечным.** Скачайте PDF и пройдите нужный раздел вместе.
+- **Ведёте дело или сдаёте жильё.** Объявление размещается бесплатно.
+
+## Что умеет Canada One
+
+- **Объявления:** работа, жильё, авто, вещи, услуги. Можно искать по-русски и по-английски, выбирать город и цену. Фильтры зависят от раздела.
+- **Своё объявление бесплатно,** до 6 фото. Перед публикацией оно проходит проверку.
+- **Каталог** русскоязычных компаний и специалистов.
+- **Справочники** по восьми городам: Торонто, Ванкувер, Монреаль, Калгари, Эдмонтон, Оттава, Виннипег, Галифакс.
+- **Гид по Канаде:** иммиграция, налоги, аренда, медицина, школы, водительские права, банки.
+- **Врачи, аптеки и больницы Торонто** с телефонами и фразой для звонка на английском с переводом.
+- **Метро Торонто:** станции, состояние линий, работа лифтов и что рядом.
+- **Защита от мошенников:** как распознать обман и что делать, если деньги уже ушли.
+- **Новости, афиша на русском, погода, праздники, консульства.**
+- **Для настроения:** гороскопы, таро, нумерология и разбор «Предназначение».
+
+Сайт есть и на [английском](https://canaone.ca/en/). Часть объявлений и статей там остаётся на русском.
+
+## Официальные адреса
+
+| | |
+|---|---|
+| Сайт | [canaone.ca](https://canaone.ca/) |
+| Помощь | [canaone.ca/pomosh](https://canaone.ca/pomosh/) |
+| Телефон | +1 416 876-7544 |
+| Почта | privacy@canaone.ca |
+| Соцсети | [Instagram](https://www.instagram.com/canada__one/) · [Facebook](https://www.facebook.com/canaone.ca) · [YouTube](https://www.youtube.com/@canaone_ca) |
+
+> **Осторожно, подделки.** Никому не сообщайте пароль, код из SMS и данные карты, даже если человек представился поддержкой Canada One. Копию этого репозитория может сделать кто угодно, поэтому сверяйте адреса и телефон на самом сайте [canaone.ca](https://canaone.ca/o-proekte/).
+
+## Об этом репозитории
+
+Здесь инструкции для людей и девять небольших приложений-примеров. Программного кода самого сайта здесь нет, вопросы и заявки через GitHub не принимаются: пишите на почту или звоните.
+
+Инструкции сверены с сайтом **23 декабря 2026 года**. Если кнопка на сайте называется иначе, верьте сайту.
+
+Тексты можно копировать, печатать и переводить по лицензии CC BY 4.0: укажите Canada One и canaone.ca как источник, дайте ссылку на лицензию и отметьте, если что-то изменили. Название, логотип и картинки в лицензию не входят, но PDF целиком можно пересылать и печатать без изменений: подробнее.
+
+## Приложения
+
+| Приложение | Что делает | Картинка | Как запустить |
+| --- | --- | --- | --- |
+| Объявления | Фильтрует объявления по городу и цене и сохраняет избранное. | Объявления | Инструкция |
+| Новости | Показывает новости по городу и теме и сохраняет статьи для чтения без сети. | Новости | Инструкция |
+| Подбор помощи | Подбирает программы помощи и составляет список документов для печати. | Подбор помощи | Инструкция |
+| Транспорт | Сравнивает время в пути на метро и машине, рассчитывает расходы на аренду и проезд. | Транспорт | Инструкция |
+| Погода | Показывает прогноз на сутки и неделю и подсказывает, что надеть. | Погода | Инструкция |
+| Афиша | События, фильтры, календарь и избранное. | Афиша | Инструкция |
+| Компании и специалисты | Услуги, языки, часы работы и избранное. | Компании и специалисты | Инструкция |
+| Первые шаги | Чек-листы по провинции и локальные отметки. | Первые шаги | Инструкция |
+| Врач и аптека | Навигация по помощи и фразы для звонка. | Врач и аптека | Инструкция |
+
+В приложениях есть демонстрационные данные; разделы здоровья и первых шагов также содержат официальные публичные справочные сведения.
+
+Справка распространяется по CC BY 4.0, код в apps/ — по лицензии MIT. Файл `LICENSE` есть в папке каждого приложения.
+
+
+## Все девять приложений
+
+Указатель, описание и порты.
+
+
+# Начать за 5 минут
+
+Читать, искать и смотреть объявления можно без регистрации. Она нужна только тем, кто хочет подать своё.
+
+## 1. Откройте сайт
+
+Наберите в браузере **canaone.ca**. Приложение ставить не нужно, сайт работает на телефоне и на компьютере.
+
+## 2. Выберите город
+
+1. Нажмите на название города вверху, рядом с логотипом.
+2. В списке «Ваш город» выберите свой.
+3. Вашего города нет? Выберите **«Вся Канада»**.
+
+Сайт запомнит выбор в этом браузере.
+
+## 3. Найдите нужное
+
+- **Знаете, что ищете?** Напишите это в поиске: «диван», «бейсмент», «электрик». На телефоне поиск открывается значком лупы.
+- **Хотите посмотреть, что есть?** Откройте раздел в меню или карту портала.
+
+Искать можно по-русски и по-английски.
+
+## 4. Сохраните понравившееся
+
+Нажмите на сердечко на карточке объявления. Чтобы открыть список, перейдите в «Кабинет» в том же браузере: на компьютере по сердечку вверху справа, на телефоне внизу экрана. Если появится страница входа, войдите. Без входа ссылку на объявление можно сохранить в закладках браузера.
+
+Избранное хранится в вашем браузере. На другом устройстве его не будет.
+
+## 5. Свяжитесь с автором
+
+Откройте объявление и нажмите **«Показать телефон»** на компьютере или **«Звонок»** на телефоне. Если телефона нет, посмотрите другие контакты в карточке. Переписки внутри сайта пока нет.
+
+Перед сделкой прочитайте, как не попасться мошенникам.
+
+## Удобно на телефоне
+
+Добавьте сайт на главный экран, и он будет открываться одним касанием:
+
+- **iPhone (Safari):** «Поделиться» → «На экран “Домой”».
+- **Android (Chrome):** меню из трёх точек → «Добавить на главный экран».
+
+
+# Найти жильё
+
+## Как искать
+
+1. Откройте раздел [«Жильё»](https://canaone.ca/zhilyo/).
+2. Выберите, что нужно: [аренда](https://canaone.ca/zhilyo/arenda/), [комната](https://canaone.ca/zhilyo/komnata/) или [продажа](https://canaone.ca/zhilyo/prodazha/).
+3. Укажите город и цену в канадских долларах, нажмите **«Показать»**.
+4. Сердечком отметьте 5–10 вариантов и сравните их.
+
+Для Торонто есть готовые подборки: [вся аренда](https://canaone.ca/toronto/arenda/), [комнаты](https://canaone.ca/toronto/arenda/komnaty/), [бейсменты](https://canaone.ca/toronto/arenda/bejsment/).
+
+Если вариантов мало, выберите «Вся Канада». Или откройте поиск вверху сайта и попробуйте слова «комната», «basement», «1 bedroom».
+
+## Если снимаете: что спросить до просмотра
+
+- Что входит в цену: свет, вода, отопление, интернет, парковка?
+- На какой срок договор и с какого числа можно въехать?
+- Какой депозит и какие документы нужны? Если на жильё действует закон Онтарио об аренде, депозит не больше платы за один месяц, а при оплате по неделям — за одну неделю. Он идёт в счёт последнего периода аренды, а не на ущерб. В других провинциях правила другие.
+- Отдельный ли вход, где можно стирать вещи? Какие правила о животных?
+- Сколько идти до остановки или станции?
+
+## На просмотре
+
+- Проверьте воду, отопление, окна, замки и следы сырости.
+- Попросите имя хозяина и сверьте его с договором. Если сдаёт не хозяин, спросите документ, который это разрешает. Нет ответа — не платите.
+- Попросите письменный договор и прочитайте его до оплаты.
+- Сфотографируйте состояние жилья в день заезда.
+
+> **Не переводите депозит до просмотра.** Низкая цена, «хозяин за границей» и «ключи пришлю после оплаты» — частая схема обмана. Просят депозит подарочной картой или криптовалютой? Остановитесь и не платите. [Как её распознать](https://canaone.ca/kanada/moshenniki/depozit-bez-pokaza/).
+
+## Ваши права
+
+Правила аренды у каждой провинции свои. На странице [«Аренда жилья в Канаде»](https://canaone.ca/kanada/arenda-zhilya/) описаны договор, депозит, повышение платы и выселение, а также ориентиры по ценам.
+
+## Полезно рядом
+
+- [Коммунальные услуги](https://canaone.ca/kanada/kommunalnye-uslugi/)
+- [Районы Торонто](https://canaone.ca/kanada/rayony-toronto/) и [карта районов](https://canaone.ca/toronto/karta/)
+- [Социальное жильё](https://canaone.ca/kanada/sotsialnoe-zhile/)
+- [Покупка жилья](https://canaone.ca/kanada/pokupka-zhilya/)
+
+
+# Найти работу
+
+## Как искать
+
+1. Откройте раздел [«Работа»](https://canaone.ca/rabota/).
+2. Нажмите [«Вакансии»](https://canaone.ca/rabota/vakansii/).
+3. Выберите город и занятость: полная, подработка или удалённо.
+4. Отметьте «Зарплата указана», если хотите видеть только такие объявления.
+5. Нажмите **«Показать»**.
+
+Есть отдельная подборка [«Работа для украинцев»](https://canaone.ca/rabota-dlya-ukraincev/).
+
+## Рассказать о себе
+
+Подайте объявление в разделе «Работа» с типом «Ищу работу»: как подать объявление. Напишите, что умеете, какой опыт, в каком районе готовы работать, есть ли у вас право на такую работу и какой у вас английский или французский.
+
+Не публикуйте номер SIN, паспортные данные и домашний адрес: объявление видят все. SIN (номер социального страхования) дают проверенному работодателю, когда вас уже приняли, а не в отклике или на собеседовании.
+
+## Перед тем как согласиться
+
+- Узнайте точное название компании, адрес, ставку в час и как часто платят.
+- Спросите, будет ли письменный договор и расчётный листок.
+- Проверьте, разрешает ли ваш статус такую работу.
+
+> **За трудоустройство не платят.** Если просят деньги за оформление, обучение или форму либо присылают чек и просят вернуть часть суммы, остановитесь. [Вакансия с чеком](https://canaone.ca/kanada/moshenniki/vakansiya-s-chekom/) и [продажа job offer](https://canaone.ca/kanada/moshenniki/prodazha-job-offer/) — известные схемы.
+
+## Полезно рядом
+
+- [Как искать работу в Канаде](https://canaone.ca/kanada/rabota-poisk/)
+- [Работа без английского](https://canaone.ca/kanada/rabota-bez-angliyskogo/)
+- [Трудовые права](https://canaone.ca/kanada/trudovye-prava/)
+- [Номер SIN](https://canaone.ca/kanada/sin/)
+- [Подтверждение диплома](https://canaone.ca/kanada/podtverzhdenie-diploma/)
+- [Страхование по безработице](https://canaone.ca/kanada/strahovanie-po-bezrabotitse/)
+
+
+# Купить вещь или найти услугу
+
+## Вещи и машины
+
+1. Откройте [«Объявления»](https://canaone.ca/obyavleniya/) и выберите рубрику, например [«Авто»](https://canaone.ca/obyavleniya/avto/) или [«Дом и сад»](https://canaone.ca/obyavleniya/dom-i-sad/).
+2. Укажите слова, цену «от» и «до», отметьте **«Только с фото»**. Выберите порядок: сначала новые, дешёвые или дорогие.
+3. Нажмите **«Показать»**.
+
+По умолчанию показаны действующие объявления. Отметка **«Архив»** означает, что предложение уже неактуально и контакты скрыты. Архив помогает понять, сколько просили за похожую вещь.
+
+## Мастера и специалисты
+
+- [«Услуги»](https://canaone.ca/uslugi/) — объявления самих мастеров: ремонт, перевозки, бухгалтерия, красота.
+- [«Каталог»](https://canaone.ca/katalog/) — русскоязычные компании и специалисты с телефонами и адресами.
+
+Перед заказом спросите о цене и сроках, попросите примеры работ, договоритесь письменно хотя бы в сообщении. Для электрики, газа, юридических и медицинских услуг проверьте лицензию.
+
+## Покупайте безопасно
+
+- Посмотрите вещь до оплаты, встречайтесь в людном месте.
+- Машину покажите независимому механику и проверьте документы.
+- Не платите «за бронь» или «за доставку» по ссылке от незнакомца.
+
+Подробнее о безопасности
+
+Полезно: [покупка и вывоз авто](https://canaone.ca/kanada/avto-pokupka-vyvoz/), [автострахование](https://canaone.ca/kanada/avtostrahovka/), [ремонт и мастера](https://canaone.ca/kanada/remont-i-mastera/).
+
+
+# Подать объявление
+
+Это бесплатно. Понадобятся телефон и почта. С фото объявление заметнее.
+
+## Шаг 1. Войдите
+
+1. Нажмите **«Подать объявление»** вверху страницы. На телефоне это зелёный «+» внизу экрана.
+2. Выберите удобный способ:
+   - **«Войти через Google»** — проще всего, если есть почта Gmail;
+   - **«Войти по почте»** — если вы уже зарегистрированы;
+   - **«Зарегистрироваться»** — почта и пароль, который вы придумаете: от 12 символов, ввести дважды.
+
+Письмо от сайта не пришло? Проверьте папку «Спам».
+
+Страница входа перед подачей объявления
+
+## Шаг 2. Заполните форму
+
+1. **Раздел, тип и город.** Выберите самый близкий раздел, затем тип, например «Сдам». Обязательные поля отмечены звёздочкой.
+2. **Характеристики.** Для машины, жилья, техники и других вещей форма может предложить свои поля. Чем больше заполните, тем легче вас найти.
+3. **Заголовок,** 5–70 символов. Сначала главное: «Сдам 1 bedroom в North York», «Продаю диван, почти новый».
+4. **Описание,** от 10 до 4000 символов. Состояние, размеры, район, как забрать, когда звонить.
+5. **Цена** в канадских долларах, только цифры. Пустое поле или 0 — «Цена договорная».
+6. **Фото,** до 6 штук: JPG, PNG, WebP или HEIC, до 15 МБ каждое и до 38 МБ вместе. Первое станет обложкой.
+7. **Имя и телефон** с кодом города. Их увидят все. Почта на сайте не показывается.
+
+## Шаг 3. Отправьте на проверку
+
+Проверьте всё ещё раз и нажмите **«Отправить на проверку»**. После одобрения объявление появится на сайте. Если его отклонят, на почту придёт письмо с причиной, и его можно исправить и отправить снова.
+
+## Как получить больше звонков
+
+- Снимайте днём, без вспышки. Сначала вещь целиком, потом детали и дефекты.
+- Для жилья покажите каждую комнату, кухню, санузел и вход.
+- Ставьте точную цену: с ней звонят охотнее, чем на «договорную».
+- Одно объявление — одна вещь или одна услуга.
+
+## Чего не писать
+
+- Номера документов, банковские данные, SIN, код от двери.
+- То, что запрещено [правилами](https://canaone.ca/pravila/): оружие, наркотики, рецептурные лекарства, поддельные документы, интимные услуги, предложения с оплатой вперёд за «работу».
+
+С одного номера телефона можно отправить до 3 новых объявлений за 10 минут и до 30 за сутки.
+
+
+# Изменить или снять объявление
+
+## Где мои объявления
+
+Откройте **«Кабинет»**: на компьютере это значок профиля вверху справа, на телефоне — кнопка внизу экрана. Войдите тем же способом, которым входили при подаче.
+
+В «Моих объявлениях» у каждого есть статус:
+
+| Статус | Что это значит |
+|---|---|
+| Ждёт подтверждения e-mail | Откройте письмо от сайта и подтвердите адрес |
+| Подтверждение истекло | Адрес не подтвердили вовремя, изменить или снять нельзя |
+| На проверке | Его проверяют, делать ничего не нужно |
+| Активно | Его видят все |
+| Отклонено | Причина в письме, можно исправить и отправить снова |
+| Снято | Вы убрали его сами |
+
+## Изменить
+
+1. Нажмите **«Изменить»** и внесите правки.
+2. Нажмите **«Сохранить и отправить на проверку»**.
+
+Пока идёт проверка, прежняя версия в ленте не видна. Новые фото заменят старые. Если фото не выбирать, останутся прежние.
+
+## Снять
+
+Нажмите **«Снять»** и подтвердите. Объявление исчезнет из ленты, а в кабинете появится статус «Снято». Продали вещь или сдали квартиру? Снимите сразу, чтобы люди не звонили зря.
+
+## Забыли пароль
+
+На странице входа откройте «Войти по почте», нажмите [«Забыли пароль?»](https://canaone.ca/kabinet/zabyl-parol/) и укажите свою почту.
+
+
+# Защититься от мошенников
+
+## Пять правил
+
+1. **Не платите вперёд** за то, чего не видели: жильё, машину, вещь. За трудоустройство не платите никогда.
+2. **Никому не говорите** код из SMS и пароль. Данные карты и SIN не сообщайте тем, кто сам вам позвонил или написал.
+3. **Не открывайте ссылки** «для оплаты» и «доставки» от незнакомых.
+4. **Проверяйте деньги в приложении банка,** а не по письму или скриншоту.
+5. **Вас торопят и пугают? Положите трубку.** Потом сами позвоните в организацию по номеру с её официального сайта.
+
+## Если деньги уже ушли
+
+Вам угрожают прямо сейчас? Сначала звоните **911**. Если опасности нет, начните с банка.
+
+1. Отправили деньги или раскрыли данные карты? Сразу позвоните в банк по номеру на обороте карты.
+2. Больше ничего не платите, даже если обещают вернуть деньги.
+3. Сохраните чеки, номера и переписку.
+4. Сообщите в местную полицию по неэкстренному номеру и запишите номер обращения.
+5. Сообщите в Канадский центр по борьбе с мошенничеством (CAFC): **1-888-495-8501**.
+6. Если украли личные данные, смените пароли и попросите кредитные бюро Equifax и TransUnion поставить предупреждение о мошенничестве (fraud alert).
+
+Обмануть могут любого. Чем раньше вы позвоните в банк, тем больше шансов остановить платёж. Вернуть его удаётся не всегда.
+
+## Как это выглядит
+
+В разделе [«Мошенники»](https://canaone.ca/kanada/moshenniki/) разобраны известные схемы: признаки, что говорят и что делать. Можно выбрать свою ситуацию: новичок, студент, снимаю жильё, ищу работу, пожилой человек, покупаю или продаю. Там же есть памятка на одну страницу для печати.
+
+- [Звонок «из налоговой»](https://canaone.ca/kanada/moshenniki/zvonok-iz-cra/)
+- [Угроза депортации](https://canaone.ca/kanada/moshenniki/ugroza-deportatsii/)
+- [Депозит без показа жилья](https://canaone.ca/kanada/moshenniki/depozit-bez-pokaza/)
+- [«Родственник в беде»](https://canaone.ca/kanada/moshenniki/rodstvennik-v-bede/)
+- [SMS о посылке](https://canaone.ca/kanada/moshenniki/sms-o-posylke/)
+
+Раздел о мошенниках: что делать сразу
+
+## Увидели подозрительное объявление
+
+1. Откройте его и найдите блок «Что-то не так с объявлением?».
+2. Нажмите **«Пожаловаться»** и выберите причину.
+3. При желании добавьте комментарий пройдите проверку и нажмите **«Отправить модератору»**.
+
+Если нарушение подтвердится, модератор снимет объявление.
+
+
+# Первые недели в Канаде
+
+Начните с раздела [«Новичкам»](https://canaone.ca/novichkam/). В нём:
+
+- **Первый месяц** — список дел, где можно отмечать сделанное;
+- **Помощь рядом** — центры адаптации и продуктовые банки;
+- **Калькулятор пособий** — оценка выплат по доходу и возрасту детей;
+- **Сравни города** — аренда, проезд и детский сад;
+- **Отзывы товаров и лекарств** — не отозвали ли товар или лекарство, проверка по названию или коду.
+
+Раздел для новичков
+
+## Документы и деньги
+
+- [Номер SIN](https://canaone.ca/kanada/sin/)
+- [Карта здоровья](https://canaone.ca/kanada/karta-zdorovya/)
+- [Банки](https://canaone.ca/kanada/banki/) и [кредитная история](https://canaone.ca/kanada/kreditnaya-istoriya/)
+- [Водительские права](https://canaone.ca/kanada/voditelskie-prava/)
+- [Мобильная связь](https://canaone.ca/kanada/mobilnaya-svyaz/)
+- [Налоги](https://canaone.ca/kanada/nalogi/)
+
+## Семья
+
+- [Пособие на детей](https://canaone.ca/kanada/posobie-na-detey/)
+- [Детские сады](https://canaone.ca/kanada/detskie-sady/) и [школы](https://canaone.ca/kanada/shkoly/)
+- [Семейный врач](https://canaone.ca/kanada/semeynyj-vrach/)
+- [Языковые курсы](https://canaone.ca/kanada/yazykovye-kursy/)
+- [Пожилым людям](https://canaone.ca/kanada/pozhilye-lyudi/)
+
+## Статус
+
+- [Express Entry](https://canaone.ca/kanada/express-entry/) и [провинциальные программы](https://canaone.ca/kanada/provintsialnye-programmy/)
+- [Постоянное жительство](https://canaone.ca/kanada/pmzh/) и [гражданство](https://canaone.ca/kanada/grazhdanstvo/)
+- [CUAET](https://canaone.ca/kanada/cuaet/) — программа для украинцев. Новые заявления не принимают с июля 2023 года, на странице — кто может продлить разрешение на работу
+- [Спонсорство семьи](https://canaone.ca/kanada/sponsorstvo-semi/)
+- [Как выбрать иммиграционного консультанта](https://canaone.ca/kanada/immigratsionnyy-konsultant/)
+- [Консульства](https://canaone.ca/konsulstva/)
+
+> Правила и суммы меняются. На страницах указана дата обновления. Перед подачей документов сверьтесь с официальным сайтом ведомства. Портал не заменяет юриста.
+
+## Куда звонить
+
+| Номер | Когда |
+|---|---|
+| **911** | Угроза жизни, пожар, преступление происходит прямо сейчас |
+| **811** | Совет по здоровью, в большинстве провинций |
+| **211** | Где найти помощь с едой, жильём и поддержкой. Часы зависят от региона |
+
+Телефоны служб по провинциям: [справочник Канады](https://canaone.ca/kanada/spravochnik/). Городские службы: справочники [Торонто](https://canaone.ca/toronto/spravochnik/), [Ванкувера](https://canaone.ca/vancouver/spravochnik/), [Монреаля](https://canaone.ca/montreal/spravochnik/), [Калгари](https://canaone.ca/calgary/spravochnik/), [Эдмонтона](https://canaone.ca/edmonton/spravochnik/), [Оттавы](https://canaone.ca/ottawa/spravochnik/), [Виннипега](https://canaone.ca/winnipeg/spravochnik/), [Галифакса](https://canaone.ca/halifax/spravochnik/).
+
+
+# Врач, аптека, больница
+
+> **Угроза жизни — звоните 911.** Боль в груди, трудно дышать, сильное кровотечение, потеря сознания: не ищите на сайте, звоните.
+
+## Торонто
+
+Откройте [«Медицина в Торонто»](https://canaone.ca/toronto/medicina/) и выберите, что нужно:
+
+| Ситуация | Куда |
+|---|---|
+| Нужен врач сегодня, жизни ничего не угрожает | [Клиники без записи](https://canaone.ca/toronto/medicina/bez-zapisi/) |
+| Нужен постоянный врач | [Семейные врачи](https://canaone.ca/toronto/medicina/semejnye-vrachi/) |
+| Лекарства | [Аптеки](https://canaone.ca/toronto/medicina/apteki/) |
+| Срочно, но не 911 | [Неотложная помощь](https://canaone.ca/toronto/medicina/neotlozhnaya-pomoshch/) |
+| Тяжёлое состояние, но доехать можно; иначе 911 | [Приёмные отделения больниц](https://canaone.ca/toronto/medicina/priemnyj-pokoj/) |
+| Зубы | [Стоматологические клиники](https://canaone.ca/toronto/medicina/stomatologii/) |
+
+В карточке места есть телефон и готовая фраза для звонка на английском с переводом. Перед обычным визитом позвоните и уточните часы и приём новых пациентов.
+
+Вопрос не срочный? В Онтарио по номеру **811** можно бесплатно поговорить с медсестрой. Нужна скорая — сразу **911**, в больницу для этого не звоните.
+
+## Другие города
+
+Откройте справочник своего города, раздел о здоровье. Например, [Калгари](https://canaone.ca/calgary/spravochnik/zdorove/).
+
+## Общие темы
+
+- [Как получить карту здоровья](https://canaone.ca/kanada/karta-zdorovya/)
+- [Как найти семейного врача](https://canaone.ca/kanada/semeynyj-vrach/)
+- [Психологическая помощь](https://canaone.ca/kanada/psihologicheskaya-pomoshch/)
+- [Стоматология в Канаде](https://canaone.ca/kanada/stomatologiya/)
+
+Портал помогает найти, куда обратиться. Диагнозов он не ставит.
+
+
+# Метро, поезда, аэропорт
+
+Карта дорог Торонто подскажет, когда выйти и сколько стоит поездка. Там же можно сравнить дорогу от двух квартир, проверить перекрытия и лифты в метро, найти автобус по номеру и посмотреть снимок перекрёстка.
+
+## Метро Торонто
+
+- [«Метро Торонто»](https://canaone.ca/kanada/metro-toronto/) — схема, часы работы, стоимость проезда, пересадки.
+- **Страница станции** — сообщения о закрытиях линии и время обновления, какие лифты и эскалаторы сейчас не работают, что рядом пешком. Пример: [станция Bathurst](https://canaone.ca/toronto/metro/bathurst/).
+
+Едете с коляской, чемоданом или на инвалидной коляске? Откройте страницу своей станции перед выходом и проверьте строку «Лифты и эскалаторы сейчас».
+
+## Другие города
+
+- [Метро Монреаля](https://canaone.ca/kanada/metro-monreal/)
+- [Метро Ванкувера (SkyTrain)](https://canaone.ca/kanada/metro-vankuver/)
+- [Проездные](https://canaone.ca/kanada/proezdnye/)
+
+## Дальняя дорога
+
+- [Поезда и автобусы между городами](https://canaone.ca/kanada/poezda-avtobusy/)
+- [Аэропорты](https://canaone.ca/kanada/aeroporty/): терминалы и как доехать в город
+- [Расстояния между городами](https://canaone.ca/kanada/rasstoyaniya/)
+- [Время в разных провинциях](https://canaone.ca/kanada/vremya/)
+
+Расписание перед поездкой сверяйте с перевозчиком.
+
+
+# Новости, афиша, погода
+
+## Новости
+
+1. Откройте [«Новости»](https://canaone.ca/novosti/).
+2. Выберите тему: [иммиграция](https://canaone.ca/novosti/rubrika/immigratsiya/), [деньги и налоги](https://canaone.ca/novosti/rubrika/dengi-nalogi/), [недвижимость](https://canaone.ca/novosti/rubrika/nedvizhimost/), [работа](https://canaone.ca/novosti/rubrika/rabota/).
+3. Или выберите ленту своего города.
+
+Чтобы найти новость, переключите поиск на «Новости» и напишите слово: «налоги», «CUAET».
+
+## Афиша
+
+В [«Афише»](https://canaone.ca/afisha/) собраны события на русском: концерты, спектакли, стендап, детские представления. Выберите город и дату: сегодня, выходные или месяц. Перед поездкой проверьте время и билеты у организатора.
+
+## Погода и праздники
+
+- [Погода по городам](https://canaone.ca/pogoda/)
+- [Праздники и выходные](https://canaone.ca/kanada/prazdniki/): в каждой провинции свои
+
+## Для настроения
+
+[Гороскопы](https://canaone.ca/goroskop/), [таро](https://canaone.ca/taro/), [нумерология](https://canaone.ca/numerologiya/) и разбор [«Предназначение»](https://canaone.ca/prednaznachenie/) по дате рождения. Это развлечение и повод подумать о себе. Решения о здоровье, деньгах и документах на них не стройте.
+
+
+# Бизнесу и специалистам
+
+Для мастеров, салонов, клиник, юристов, бухгалтеров, школ, магазинов, перевозчиков, риелторов и всех, чьи клиенты в Канаде говорят по-русски.
+
+## Бесплатно: объявление об услуге
+
+Подайте объявление в разделе «Услуги». Напишите:
+
+- что вы делаете и для кого;
+- район или город, выезжаете ли;
+- цену или от чего она зависит;
+- опыт и лицензию, если она нужна в вашей профессии;
+- на каких языках говорите.
+
+Добавьте фото своих работ. Если снимал другой человек, получите его разрешение.
+
+## Проверьте себя в каталоге
+
+Найдите свою компанию в [каталоге](https://canaone.ca/katalog/). Если в карточке старый телефон или адрес, напишите на privacy@canaone.ca и дайте ссылку на неё.
+
+## Реклама
+
+На странице [«Реклама»](https://canaone.ca/reklama/) описаны форматы: баннер в разделе или по городу и материал в новостях с пометкой «Реклама». Оставьте заявку: что предлагаете, в каком городе и какую задачу хотите решить.
+
+Рекламные материалы проходят такую же проверку, как и объявления.
+
+
+# Карта портала
+
+| Раздел | Для чего |
+|---|---|
+| [Объявления](https://canaone.ca/obyavleniya/) | Все объявления по рубрикам |
+| [Работа](https://canaone.ca/rabota/) | Вакансии и «ищу работу» |
+| [Жильё](https://canaone.ca/zhilyo/) | Аренда, комнаты, продажа |
+| [Услуги](https://canaone.ca/uslugi/) | Мастера и специалисты |
+| [Каталог](https://canaone.ca/katalog/) | Русскоязычные компании |
+| [Подать объявление](https://canaone.ca/podat/) | Бесплатно, после входа |
+| [Кабинет](https://canaone.ca/kabinet/) | Ваши объявления и избранное |
+| [Новости](https://canaone.ca/novosti/) | По темам и городам |
+| [Афиша](https://canaone.ca/afisha/) | События на русском |
+| [Новичкам](https://canaone.ca/novichkam/) | Первые шаги, пособия, сравнение городов |
+| [Справочник Канады](https://canaone.ca/kanada/spravochnik/) | Телефоны служб по провинциям |
+| [Канада](https://canaone.ca/kanada/) | Гид по стране: документы, деньги, транспорт, отдых |
+| [Медицина в Торонто](https://canaone.ca/toronto/medicina/) | Врачи, аптеки, больницы |
+| [Метро Торонто](https://canaone.ca/kanada/metro-toronto/) | Схема, часы, проезд, станции |
+| [Карта дорог Торонто](https://canaone.ca/toronto/probki/) | Как рассчитать поездку, найти автобус и проверить перекрытия |
+| [Карта районов Торонто](https://canaone.ca/toronto/karta/) | Районы, библиотеки, центры |
+| [Мошенники](https://canaone.ca/kanada/moshenniki/) | Схемы обмана и что делать |
+| [Консульства](https://canaone.ca/konsulstva/) | Адреса, часы, запись |
+| [Сообщество](https://canaone.ca/soobshchestvo/) | О чём спрашивают люди и что им отвечают |
+| [Погода](https://canaone.ca/pogoda/) | По городам |
+| [Гороскопы](https://canaone.ca/goroskop/) | Гороскопы, таро, нумерология |
+| [Помощь](https://canaone.ca/pomosh/) | Инструкции на сайте, часть с видео |
+| [Правила](https://canaone.ca/pravila/) | Что можно размещать |
+| [О проекте](https://canaone.ca/o-proekte/) | Кто мы и как связаться |
+
+
+# Частые вопросы
+
+### Это бесплатно?
+
+Да. Поиск, чтение, избранное и обычные объявления бесплатны.
+
+### Нужна ли регистрация?
+
+Чтобы читать и искать — нет. Чтобы подать объявление — да: через Google либо с почтой и паролем, который вы придумаете.
+
+### Есть ли приложение?
+
+Отдельное приложение не нужно. Сайт можно добавить на главный экран телефона.
+
+### Когда появится моё объявление?
+
+После проверки. Если его отклонят, придёт письмо с причиной.
+
+### Моего города нет в списке.
+
+Выберите «Вся Канада» и напишите название своего города в поиске.
+
+### Почему объявление на английском?
+
+Такие тоже есть. На карточке стоит пометка EN. Если у объявления есть перевод, рядом будет переключатель языка.
+
+### Куда пропало моё избранное?
+
+Оно хранится в браузере, а список открывается в «Кабинете». Если вы сменили устройство или очистили данные браузера, его не будет.
+
+### Можно ли написать автору на сайте?
+
+Чата пока нет. Используйте телефон и другие контакты из объявления.
+
+### Что значит «Архив»?
+
+Предложение неактуально, контакты скрыты. Ниже могут быть похожие действующие.
+
+### Меня обманули. Что делать?
+
+Вам угрожают — звоните 911. Если опасности нет, сразу звоните в банк, затем в полицию. Дальше — по шагам.
+
+### Можно ли верить суммам и правилам в статьях?
+
+Посмотрите на дату статьи. Правила меняются, поэтому перед важным шагом сверьтесь с официальным сайтом.
+
+### Как удалить свои данные?
+
+Напишите на privacy@canaone.ca. Чтобы нашли объявление, пришлите ссылку на него. Пароль и копии документов не присылайте. Подробнее — в [политике конфиденциальности](https://canaone.ca/politika/).
+
+### Мне пишет «поддержка Canada One» и просит код или оплату.
+
+Это мошенники. Обычное объявление бесплатно, а пароли и коды мы не спрашиваем.
+
+### Как рассчитать поездку в Торонто?
+
+На карте дорог Торонто откройте «Рассчитать поездку». Выберите станции отправления и прибытия из подсказок. Если нужно успеть к определённому часу, нажмите «Приехать к» и задайте время. Под формой появятся время выхода и стоимость проезда.
+
+### Где проверить лифты в метро?
+
+Откройте «Метро» на карте дорог. Включите «Только сломанные лифты» и нажмите на выделенную станцию. В её карточке указано, что именно не работает.
+
+
+# Карта дорог Торонто
+
+Откройте [карту дорог Торонто](https://canaone.ca/toronto/probki/), чтобы узнать, во сколько выйти из дома, сколько стоит проезд и что происходит на вашем маршруте. Время, цены и сообщения на снимках относятся к показанным примерам. Перед выходом проверьте их ещё раз.
+
+Видео-инструкция: скоро
+
+## 1. Выберите задачу
+
+Для поездки нажмите **Рассчитать поездку**, для сравнения двух квартир — **Где снять жильё**. Ниже расположены кнопки **Дороги**, **Метро**, **Автобусы и трамваи** и **Камеры**. Нажмите нужную кнопку и прокрутите страницу под карту. Там появятся поля и список для выбранной задачи.
+
+Кнопки выбора поездки, жилья, дорог, метро, автобусов и камер в верхней части карты Торонто
+
+На телефоне
+
+## 2. Узнайте, когда выходить и сколько стоит проезд
+
+В разделе **Рассчитать поездку** введите в поле **Откуда** название станции, например Union, а в поле **Куда** — Oakville. Каждый раз выбирайте станцию из подсказок.
+
+Если вы уже готовы выйти, оставьте **Сейчас**. Если нужно быть в Oakville к пяти вечера, выберите **Приехать к** и установите 17:00. Кнопками «−» и «+» укажите, сколько минут идти до станции и сколько человек едет в каждой возрастной группе.
+
+В форме выбраны Union и Oakville, прибытие к пяти вечера и десять минут ходьбы до станции
+
+На телефоне
+
+Крупными цифрами показано, когда выйти из дома. В нашем примере это 15:59. Сам поезд отправляется в 16:12 и прибывает в 16:54. Разница между выходом и отправлением включает дорогу пешком и запас времени. Ниже найдите **Цена** и сравните **Туда** и **Туда и обратно**.
+
+Время выхода из дома, отправление поезда, прибытие в Oakville, другие рейсы и стоимость поездки
+
+Время на телефоне · Цена на телефоне
+
+## 3. Сравните жильё у двух станций
+
+В разделе **Где снять жильё** выберите станцию рядом с работой и укажите начало и конец смены. Для каждой квартиры выберите ближайшую станцию и введите месячную аренду.
+
+Попробуйте указать Union для работы, Finch и Oakville для квартир. Посмотрите, успеваете ли вы к началу смены и во сколько вернётесь. Сравните строки **В дороге за день** и **Аренда и дорога**. В нашем примере квартира у Oakville дешевле по аренде, но вместе с проездом выходит дороже. Расчёт учитывает метро и поезда. Автобусный участок придётся оценить отдельно.
+
+Сравнение квартир у Finch и Oakville с учётом времени смены, расходов на дорогу и аренды
+
+На телефоне
+
+## 4. Проверьте перекрытия на своей улице
+
+Нажмите **Дороги**. В разделе **Перекрытия и ремонты** введите название улицы латиницей, например Abner Pl. Выберите **Закрыто** для полных перекрытий или **Закрыто и сужено**, чтобы учесть сужения дороги.
+
+Список показывает действующие ограничения. Если есть запись, нажмите на неё, чтобы увидеть место на карте. На снимке видно ограничение на Abner Pl. Пробки проверяйте отдельно по цвету линий на карте.
+
+Поиск Abner Pl в разделе перекрытий с включённым фильтром закрытых и суженных дорог
+
+На телефоне
+
+## 5. Проверьте сбои в метро, лифты и эскалаторы
+
+В разделе **Метро** рядом с названием линии проверьте сообщения о сбоях. Над схемой перечислено, сколько лифтов и эскалаторов не работает. Станции с неисправностями отмечены красным.
+
+Сводка по лифтам и эскалаторам, сообщения о движении на линиях и выделенные станции метро
+
+На телефоне
+
+Включите **Только сломанные лифты** и нажмите на выделенную станцию. Прочитайте сообщение под временем ближайших поездов. Например, на снимке карточка Sheppard-Yonge сообщает о поломке лифта. Прежде чем выбирать пересадку, посмотрите, какое оборудование затронуто именно сейчас.
+
+Карточка станции Sheppard-Yonge с ближайшими поездами и предупреждением о неисправности лифта
+
+На телефоне
+
+## 6. Найдите автобус по номеру
+
+Выберите **Автобусы и трамваи**, введите **29** и нажмите **29 Dufferin**. На карте останется выбранный маршрут. В карточке видно, сколько автобусов движется, сколько стоит и когда обновились данные. Остановка у светофора тоже попадает в число стоящих машин.
+
+Поиск автобуса по номеру 29 и карточка маршрута Dufferin с данными о движении
+
+На телефоне
+
+## 7. Посмотрите перекрёсток через камеру
+
+Откройте **Камеры** и введите название улицы латиницей, например Bloor. Найдите нужный перекрёсток по подписи под снимком.
+
+Список камер на улице Bloor с названиями перекрёстков и временем съёмки
+
+На телефоне
+
+Нажмите на снимок, например **Bay St / Bloor St W**. Под увеличенным кадром написано, сколько минут назад его сделали. Следующий снимок появится автоматически.
+
+Увеличенный снимок перекрёстка Bay и Bloor с указанием давности кадра
+
+На телефоне
+
+## 8. Рассмотрите дорогу в 3D
+
+Вернитесь в **Дороги** и нажмите **Центр** внизу карты. Если устройство поддерживает объёмный вид, вы увидите здания и улицы в перспективе. Кнопки «+» и «−» справа меняют масштаб. На телефоне двигайте карту двумя пальцами.
+
+Включите **Скорость движения** и сверьтесь с легендой внизу. Зелёная линия означает свободное движение, красная — пробку. Если объёмная карта не открылась, прокрутите страницу к списку под ней.
+
+Объёмный вид центра Торонто, цветные линии движения, кнопки масштаба и легенда внизу карты
+
+На телефоне
+
+
+Русский · English
+
+# Девять приложений Canada One
+
+Независимые демонстрации с локальными данными, переключателем RU/EN и установкой PWA. Сначала откройте инструкцию приложения.
+
+| Приложение | Что умеет | Python / Docker |
+|---|---|---|
+| Погода | Прогноз, предупреждения и одежда по погоде. | 18734 / 18735 |
+| Транспорт | Поездки, дорожная обстановка и сравнение жилья. | 18744 / 18745 |
+| Новости | Вымышленные городские новости для чтения офлайн. | 18754 / 18755 |
+| Подбор помощи | Подбор демонстрационных программ поддержки. | 18764 / 18765 |
+| Объявления | Вымышленные объявления и локальная форма подачи. | 18774 / 18775 |
+| Афиша | Концерты, сцена, искусство и семейные выходные. | 18784 / 18785 |
+| Компании и специалисты | Услуги рядом, на удобном вам языке. | 18794 / 18795 |
+| Первые шаги в Канаде | Небольшие шаги — от первого дня до третьего месяца. | 18804 / 18805 |
+| Врач и аптека | Навигация по помощи и фразы для звонка. Без диагнозов. | 18814 / 18815 |
+
+Лицензия кода каждого приложения — MIT © Canada One. Данные не являются живой лентой портала. Запуск, офлайн, Docker, тесты и ограничения описаны внутри каждой папки.
+

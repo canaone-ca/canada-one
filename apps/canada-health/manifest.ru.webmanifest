@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Врач и аптека · Canada One",
+  "short_name": "Врач и аптека",
+  "lang": "ru",
+  "start_url": "./?lang=ru",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#C8102E",
+  "description": "Навигация по помощи и фразы для звонка. Без диагнозов.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -15,6 +15,7 @@
 | [Toronto city guide](https://canaone.ca/en/toronto/spravochnik/) | City services and phone numbers |
 | [Toronto health care](https://canaone.ca/en/toronto/medicina/) | Doctors, pharmacies, hospitals |
 | [Toronto subway](https://canaone.ca/en/kanada/metro-toronto/) | Map, hours, fares, stations |
+| [Toronto road map](https://canaone.ca/en/toronto/probki/) | [How to plan a trip, find a bus and check closures](15-toronto-road-map.md) |
 | [Scams](https://canaone.ca/en/kanada/moshenniki/) | Common schemes and what to do |
 | [Holidays](https://canaone.ca/en/kanada/prazdniki/) | By province |
 | [Help](https://canaone.ca/en/pomosh/) | Guides on the site |

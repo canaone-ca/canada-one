@@ -163,7 +163,9 @@
           "high": -5,
           "sky": "clear"
         }
-      ]
+      ],
+      "ru": "Торонто",
+      "en": "Toronto"
     },
     "Calgary": {
       "wind": 32,
@@ -326,7 +328,9 @@
           "high": -14,
           "sky": "clear"
         }
-      ]
+      ],
+      "ru": "Калгари",
+      "en": "Calgary"
     },
     "Vancouver": {
       "wind": 16,
@@ -489,7 +493,9 @@
           "high": 5,
           "sky": "clear"
         }
-      ]
+      ],
+      "ru": "Ванкувер",
+      "en": "Vancouver"
     },
     "Montreal": {
       "wind": 20,
@@ -652,7 +658,9 @@
           "high": -9,
           "sky": "clear"
         }
-      ]
+      ],
+      "ru": "Монреаль",
+      "en": "Montreal"
     },
     "Ottawa": {
       "wind": 15,
@@ -815,7 +823,9 @@
           "high": -11,
           "sky": "clear"
         }
-      ]
+      ],
+      "ru": "Оттава",
+      "en": "Ottawa"
     },
     "Edmonton": {
       "wind": 11,
@@ -978,7 +988,9 @@
           "high": -19,
           "sky": "clear"
         }
-      ]
+      ],
+      "ru": "Эдмонтон",
+      "en": "Edmonton"
     }
   }
 }

@@ -1,0 +1,411 @@
+{
+  "type": "events",
+  "title": {
+    "ru": "Афиша",
+    "en": "Events"
+  },
+  "heading": {
+    "ru": "Выберите вечер по настроению",
+    "en": "Find your next good evening"
+  },
+  "intro": {
+    "ru": "Концерты, сцена, искусство и семейные выходные.",
+    "en": "Music, theatre, art and family weekends."
+  },
+  "cities": [
+    {
+      "id": "toronto",
+      "name": {
+        "ru": "Торонто",
+        "en": "Toronto"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "vancouver",
+      "name": {
+        "ru": "Ванкувер",
+        "en": "Vancouver"
+      },
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "calgary",
+      "name": {
+        "ru": "Калгари",
+        "en": "Calgary"
+      },
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "montreal",
+      "name": {
+        "ru": "Монреаль",
+        "en": "Montreal"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "ottawa",
+      "name": {
+        "ru": "Оттава",
+        "en": "Ottawa"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "edmonton",
+      "name": {
+        "ru": "Эдмонтон",
+        "en": "Edmonton"
+      },
+      "timezone": "America/Edmonton"
+    }
+  ],
+  "kinds": [
+    {
+      "id": "concert",
+      "name": {
+        "ru": "Концерты",
+        "en": "Concerts"
+      }
+    },
+    {
+      "id": "theatre",
+      "name": {
+        "ru": "Спектакли",
+        "en": "Theatre"
+      }
+    },
+    {
+      "id": "art",
+      "name": {
+        "ru": "Выставки",
+        "en": "Exhibitions"
+      }
+    },
+    {
+      "id": "kids",
+      "name": {
+        "ru": "Детское",
+        "en": "Family"
+      }
+    }
+  ],
+  "provinces": [],
+  "items": [
+    {
+      "id": "e0",
+      "title": {
+        "ru": "Ночь медных духовых",
+        "en": "Brass after dark"
+      },
+      "kind": "concert",
+      "city": "toronto",
+      "offsetDays": 0,
+      "time": "19:30",
+      "durationMinutes": 90,
+      "price": 32,
+      "venue": {
+        "ru": "Зал «Северный свет»",
+        "en": "Northern Light Hall"
+      },
+      "address": {
+        "ru": "18, Мейпл-лейн",
+        "en": "18 Maple Lane"
+      },
+      "description": {
+        "ru": "Камерный джазовый ансамбль: вечер импровизаций для небольшого зала.",
+        "en": "An intimate brass ensemble explores jazz improvisation."
+      },
+      "art": "concert"
+    },
+    {
+      "id": "e1",
+      "title": {
+        "ru": "Керамика: форма тишины",
+        "en": "Ceramics: shapes of quiet"
+      },
+      "kind": "art",
+      "city": "vancouver",
+      "offsetDays": 2,
+      "time": "11:00",
+      "durationMinutes": 240,
+      "price": 0,
+      "venue": {
+        "ru": "Галерея «Прилив»",
+        "en": "Tide Gallery"
+      },
+      "address": {
+        "ru": "42, Харбор-уок",
+        "en": "42 Harbour Walk"
+      },
+      "description": {
+        "ru": "Небольшая выставка глины и глазури с открытой мастерской.",
+        "en": "A small exhibition of clay and glaze with an open studio."
+      },
+      "art": "art"
+    },
+    {
+      "id": "e2",
+      "title": {
+        "ru": "Лисёнок и снежная луна",
+        "en": "Little fox and the snow moon"
+      },
+      "kind": "kids",
+      "city": "calgary",
+      "offsetDays": 1,
+      "time": "14:00",
+      "durationMinutes": 90,
+      "price": 14,
+      "venue": {
+        "ru": "Детская сцена «Кедр»",
+        "en": "Cedar Children’s Stage"
+      },
+      "address": {
+        "ru": "9, Пайн-кресент",
+        "en": "9 Pine Crescent"
+      },
+      "description": {
+        "ru": "Кукольное приключение о дружбе для детей от четырёх лет.",
+        "en": "A puppet adventure about friendship for children aged four and up."
+      },
+      "art": "kids"
+    },
+    {
+      "id": "e3",
+      "title": {
+        "ru": "Письма из зимнего города",
+        "en": "Letters from a winter city"
+      },
+      "kind": "theatre",
+      "city": "montreal",
+      "offsetDays": 3,
+      "time": "18:00",
+      "durationMinutes": 90,
+      "price": 25,
+      "venue": {
+        "ru": "Студия «Окно»",
+        "en": "Window Studio"
+      },
+      "address": {
+        "ru": "36, Рю-де-Пен",
+        "en": "36 Rue des Pins"
+      },
+      "description": {
+        "ru": "Камерный спектакль о соседях, чьи истории встречаются в почтовом ящике.",
+        "en": "Neighbours’ stories meet in a shared mailbox in this intimate play."
+      },
+      "art": "theatre"
+    },
+    {
+      "id": "e4",
+      "title": {
+        "ru": "Струнные на закате",
+        "en": "Strings at sunset"
+      },
+      "kind": "concert",
+      "city": "ottawa",
+      "offsetDays": 4,
+      "time": "17:00",
+      "durationMinutes": 90,
+      "price": 22,
+      "venue": {
+        "ru": "Павильон «Берег»",
+        "en": "Shore Pavilion"
+      },
+      "address": {
+        "ru": "64, Ривер-лейн",
+        "en": "64 River Lane"
+      },
+      "description": {
+        "ru": "Струнное трио и мягкий свет: программа для спокойного вечера.",
+        "en": "A string trio and warm light make a gentle evening programme."
+      },
+      "art": "concert"
+    },
+    {
+      "id": "e5",
+      "title": {
+        "ru": "Семейная лаборатория цвета",
+        "en": "Family colour lab"
+      },
+      "kind": "kids",
+      "city": "edmonton",
+      "offsetDays": 5,
+      "time": "10:00",
+      "durationMinutes": 90,
+      "price": 8,
+      "venue": {
+        "ru": "Центр «Открытие»",
+        "en": "Discovery Centre"
+      },
+      "address": {
+        "ru": "27, Уиллоу-роуд",
+        "en": "27 Willow Road"
+      },
+      "description": {
+        "ru": "Смешиваем краски, печатаем листья и собираем общую картину. Материалы включены.",
+        "en": "Mix paints, print leaves and make a shared artwork. Materials included."
+      },
+      "art": "kids"
+    },
+    {
+      "id": "e6",
+      "title": {
+        "ru": "Город в отражениях",
+        "en": "City in reflections"
+      },
+      "kind": "art",
+      "city": "toronto",
+      "offsetDays": 6,
+      "time": "12:00",
+      "durationMinutes": 240,
+      "price": 12,
+      "venue": {
+        "ru": "Фотостудия «Ракурс»",
+        "en": "Angle Photo Space"
+      },
+      "address": {
+        "ru": "53, Бёрч-авеню",
+        "en": "53 Birch Avenue"
+      },
+      "description": {
+        "ru": "Фотографические прогулки по городу через окна, лужи и зеркала.",
+        "en": "Photographic city walks through windows, puddles and mirrors."
+      },
+      "art": "art"
+    },
+    {
+      "id": "e7",
+      "title": {
+        "ru": "Один чемодан на двоих",
+        "en": "One suitcase for two"
+      },
+      "kind": "theatre",
+      "city": "vancouver",
+      "offsetDays": 8,
+      "time": "19:00",
+      "durationMinutes": 90,
+      "price": 28,
+      "venue": {
+        "ru": "Малая сцена «Парус»",
+        "en": "Sail Small Stage"
+      },
+      "address": {
+        "ru": "71, Спрус-стрит",
+        "en": "71 Spruce Street"
+      },
+      "description": {
+        "ru": "Тёплая комедия о переезде и о том, что важнее всего взять с собой.",
+        "en": "A warm comedy about moving and choosing what matters most."
+      },
+      "art": "theatre"
+    },
+    {
+      "id": "e8",
+      "title": {
+        "ru": "Ритмы первого снега",
+        "en": "First snow rhythms"
+      },
+      "kind": "concert",
+      "city": "calgary",
+      "offsetDays": 10,
+      "time": "20:00",
+      "durationMinutes": 90,
+      "price": 18,
+      "venue": {
+        "ru": "Клуб «Сосна»",
+        "en": "Pine Club"
+      },
+      "address": {
+        "ru": "15, Медоу-лейн",
+        "en": "15 Meadow Lane"
+      },
+      "description": {
+        "ru": "Акустический фолк и перкуссия в небольшом клубном пространстве.",
+        "en": "Acoustic folk and percussion in a small club space."
+      },
+      "art": "concert"
+    },
+    {
+      "id": "e9",
+      "title": {
+        "ru": "Бумажные созвездия",
+        "en": "Paper constellations"
+      },
+      "kind": "kids",
+      "city": "montreal",
+      "offsetDays": 12,
+      "time": "13:00",
+      "durationMinutes": 90,
+      "price": 10,
+      "venue": {
+        "ru": "Мастерская «Искра»",
+        "en": "Spark Workshop"
+      },
+      "address": {
+        "ru": "88, Рю-дю-Жарден",
+        "en": "88 Rue du Jardin"
+      },
+      "description": {
+        "ru": "Семейная мастерская бумажных звёзд. Подходит детям от шести лет.",
+        "en": "Make paper stars together. Suitable for ages six and up."
+      },
+      "art": "kids"
+    },
+    {
+      "id": "e10",
+      "title": {
+        "ru": "Дерево помнит",
+        "en": "Wood remembers"
+      },
+      "kind": "art",
+      "city": "ottawa",
+      "offsetDays": 18,
+      "time": "11:30",
+      "durationMinutes": 240,
+      "price": 0,
+      "venue": {
+        "ru": "Ателье «Кольца»",
+        "en": "Tree Rings Atelier"
+      },
+      "address": {
+        "ru": "21, Ферн-стрит",
+        "en": "21 Fern Street"
+      },
+      "description": {
+        "ru": "Скульптура из дерева и истории ремесла в камерном пространстве.",
+        "en": "Wood sculpture and stories of craft in an intimate space."
+      },
+      "art": "art"
+    },
+    {
+      "id": "e11",
+      "title": {
+        "ru": "Три остановки до дома",
+        "en": "Three stops from home"
+      },
+      "kind": "theatre",
+      "city": "edmonton",
+      "offsetDays": 25,
+      "time": "18:30",
+      "durationMinutes": 90,
+      "price": 24,
+      "venue": {
+        "ru": "Сцена «Перекрёсток»",
+        "en": "Crossroads Stage"
+      },
+      "address": {
+        "ru": "47, Аспен-уэй",
+        "en": "47 Aspen Way"
+      },
+      "description": {
+        "ru": "Три короткие истории о случайных встречах в автобусе.",
+        "en": "Three short stories about chance encounters on a bus."
+      },
+      "art": "theatre"
+    }
+  ],
+  "health": null
+}

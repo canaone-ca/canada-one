@@ -16,6 +16,7 @@
 | [Канада](https://canaone.ca/kanada/) | Гид по стране: документы, деньги, транспорт, отдых |
 | [Медицина в Торонто](https://canaone.ca/toronto/medicina/) | Врачи, аптеки, больницы |
 | [Метро Торонто](https://canaone.ca/kanada/metro-toronto/) | Схема, часы, проезд, станции |
+| [Карта дорог Торонто](https://canaone.ca/toronto/probki/) | [Как рассчитать поездку, найти автобус и проверить перекрытия](15-karta-dorog-toronto.md) |
 | [Карта районов Торонто](https://canaone.ca/toronto/karta/) | Районы, библиотеки, центры |
 | [Мошенники](https://canaone.ca/kanada/moshenniki/) | Схемы обмана и что делать |
 | [Консульства](https://canaone.ca/konsulstva/) | Адреса, часы, запись |

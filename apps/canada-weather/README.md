@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Погода
 
 [English](README_EN.md) · [Canada One](https://canaone.ca/) · [Все экраны](docs/screenshots/)
@@ -6,7 +8,7 @@
 
 **Демо-данные.** Погода в Toronto, Calgary, Vancouver, Montreal, Ottawa и Edmonton выдумана. Пример подойдёт для знакомства с PWA и как основа собственного погодного справочника. Для реальных поездок сверяйтесь с официальным прогнозом.
 
-![Сейчас в Торонто](docs/screenshots/ru-1440-now.png)
+
 
 [По часам](docs/screenshots/ru-390-hourly.png) · [Неделя](docs/screenshots/ru-390-week.png) · [Предупреждения](docs/screenshots/ru-390-alerts.png) · [Что надеть](docs/screenshots/ru-390-wear.png)
 
@@ -62,3 +64,10 @@ python3 docker.py down
 **Как проверить изменения?** В корне проекта выполните `node --test` (Node.js 22 или новее). Тесты работают без сети и дополнительных пакетов.
 
 Лицензия: [MIT](LICENSE), © Canada One.
+
+
+## Кадры экрана
+
+![Погода · 390](art/ru-390.png)
+
+![Погода · 1440](art/ru-1440.png)

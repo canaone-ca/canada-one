@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Подбор помощи
 
 [English](README_EN.md) · [Canada One](https://canaone.ca/) · [Все экраны](docs/screenshots/)
@@ -8,7 +10,7 @@
 
 Переключите язык или увеличьте текст кнопкой A+. Используйте Tab для перехода, Enter для выбора и пробел для отметки. Язык, размер текста и отметки сохраняются в браузере. Ответы на вопросы сбрасываются при перезагрузке. На общем устройстве снимите отметки или очистите данные сайта после работы.
 
-![Начало подбора](docs/screenshots/ru-1440-now.png)
+
 
 [Профиль](docs/screenshots/ru-390-person.png) · [Срочность](docs/screenshots/ru-390-time.png) · [Подборка](docs/screenshots/ru-390-results.png) · [Каталог](docs/screenshots/ru-390-catalog.png) · [Чек-лист](docs/screenshots/ru-390-detail.png)
 
@@ -64,3 +66,10 @@ python3 docker.py down
 **Как проверить изменения?** В корне проекта выполните `node --test` (Node.js 22 или новее). Тесты работают без сети и дополнительных пакетов.
 
 Лицензия: [MIT](LICENSE), © Canada One.
+
+
+## Кадры экрана
+
+![Подбор помощи · 390](art/ru-390.png)
+
+![Подбор помощи · 1440](art/ru-1440.png)

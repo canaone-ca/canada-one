@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · News
 
 [Русский](README.md) · [Canada One](https://canaone.ca/) · [All screens](docs/screenshots/)
@@ -6,7 +8,7 @@ A small local reading companion. Choose a city and topic, search in Russian or E
 
 **Demo data.** All 24 stories across six Canadian cities are fictional. They cover transport, weather, events and services, with no real events, people, companies, quotes or media sources. Covers are original SVG illustrations. Use this app to explore PWA features or as a starting point for a local feed.
 
-![News feed](docs/screenshots/en-1440-feed.png)
+
 
 [Mobile feed](docs/screenshots/en-390-feed.png) · [Story](docs/screenshots/en-390-article.png) · [Read later](docs/screenshots/en-390-saved.png)
 
@@ -78,3 +80,10 @@ node --test
 No network or extra packages are required. Tests cover filters, RU/EN search, date sorting, save/remove, corrupt storage, translation completeness, JSON validation and related stories. Browser checks and clean installs are separate acceptance checks.
 
 License: [MIT](LICENSE), © Canada One.
+
+
+## Screenshots
+
+![News · 390](art/en-390.png)
+
+![News · 1440](art/en-1440.png)

@@ -1,0 +1,273 @@
+Русский · English
+
+# Canada One · News
+
+> Fictional city stories for offline reading.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- User guide
+- Data format
+- Contributor guide
+- Changelog
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.
+
+
+Русский · English
+
+# Canada One · News
+
+Русский · [Canada One](https://canaone.ca/) · All screens
+
+A small local reading companion. Choose a city and topic, search in Russian or English, open a full story and keep it on your reading shelf. Saved stories remain available offline on the same device.
+
+**Demo data.** All 24 stories across six Canadian cities are fictional. They cover transport, weather, events and services, with no real events, people, companies, quotes or media sources. Covers are original SVG illustrations. Use this app to explore PWA features or as a starting point for a local feed.
+
+
+
+Mobile feed · Story · Read later
+
+## First launch
+
+Download and extract the project archive. Open `apps/canada-news`, the folder containing `index.html`. Python 3.9 or newer is required. No package installation or build is needed. Run one command from this folder and leave the terminal open.
+
+**Windows.** Type `powershell` in the folder address bar and press Enter. Check `py -3 --version`. If unavailable, install Python 3 and reopen PowerShell.
+
+```powershell
+py -3 -m http.server 18754 --bind localhost
+```
+
+**macOS.** Open Terminal, type `cd `, drag the application folder into the window and press Enter. Check `python3 --version`; install Python 3 for macOS if it is missing.
+
+**Linux.** Choose “Open in Terminal” in the application folder. Check `python3 --version`; install Python 3 through your package manager if needed.
+
+For macOS and Linux:
+
+```sh
+python3 -m http.server 18754 --bind localhost
+```
+
+Open localhost:18754. Press Ctrl+C in the terminal to stop.
+
+## Docker
+
+Install and start Docker Desktop or Docker Engine with Compose v2. Open a terminal in the app folder. On Windows replace `python3` with `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Open localhost:18755. The first build may download the nginx image specified in the Dockerfile. The port is available only on this computer. Repeat the command after changing files. To stop and remove the container:
+
+```sh
+python3 docker.py down
+```
+
+## Reading
+
+- City and topic filters combine. Search ignores case and checks titles, summaries and full text in both languages. Every search word must appear in the story.
+- Sort newest or oldest first. Dates display in UTC for consistency between devices.
+- Choose “Read later” to update the menu count. Open or remove stories on the separate reading shelf. Your language choice survives reloads.
+- Wait for “Ready for offline reading”. The shell, covers and bundled feed can then reopen offline. Saved stories include both full translations in localStorage, even if removed from the source. The last downloaded feed is also kept.
+
+## Your own data
+
+Edit `data/news.json` or set `url` in `config.json`. See the format and custom JSON URL guide. The default app uses only local demo files, with no keys, analytics or external libraries.
+
+## FAQ
+
+**How do I install it on a phone?** Host the static files over HTTPS, including in a subdirectory. Open the page and use “Install app” or “Add to Home Screen”. `localhost` refers to the device running the server; the local instructions do not expose your computer to a phone.
+
+**Why does double-clicking HTML fail?** JavaScript modules and JSON need HTTP. Use the server command above.
+
+**Is the shelf permanent?** It belongs to this browser and origin, without an account or sync. Clearing site data removes it. Private browsing and storage limits may prevent saving; the app reports failure. Each port has its own shelf.
+
+**Can I keep an older version?** Yes: a saved story is a snapshot. To refresh it after source changes, remove it and save it again.
+
+**What happens when the source fails?** The last downloaded feed is tried first, then the bundled demo. A notice identifies the fallback. Do not use the app for urgent alerts.
+
+**How do I test changes?** Install Node.js 22 or newer and run:
+
+```sh
+node --test
+```
+
+No network or extra packages are required. Tests cover filters, RU/EN search, date sorting, save/remove, corrupt storage, translation completeness, JSON validation and related stories. Browser checks and clean installs are separate acceptance checks.
+
+License: MIT, © Canada One.
+
+
+## Screenshots
+
+News · 390
+
+News · 1440
+
+
+Русский · English
+
+# News data format
+
+`data/news.json` is a nonempty UTF-8 array with 24 fictional stories. Text is escaped; HTML is not executed.
+
+| Field | Requirement |
+|---|---|
+| `id` | Unique stable slug using `a-z`, `0-9`, `-` |
+| `city` | `toronto`, `vancouver`, `calgary`, `montreal`, `ottawa`, `edmonton` |
+| `topic` | `transport`, `weather`, `events`, `services` |
+| `date` | Valid UTC calendar date: `YYYY-MM-DDTHH:mm:ssZ` |
+| `readingMinutes` | Integer ≥ 1, supplied by the editor |
+| `ru`, `en` | Required objects with equivalent meaning |
+| `title`, `summary` | Nonempty strings in each language object |
+| `body` | Nonempty array of nonempty paragraphs in each language object |
+
+Add cities and topics to `strings.js`. A new topic requires six original `art/<topic>-0.svg` through `art/<topic>-5.svg` files and an entry in the `sw.js` topic list. Covers use the topic and stable ID, with no remote images. Equal dates sort by ID. Every search word must appear in at least one translation.
+
+## Custom source
+
+The default `config.json` is `{"url":"data/news.json"}`. Use a path relative to the page or your absolute HTTPS endpoint. Subdirectories work; `file` and other protocols are rejected. A cross-origin server must allow CORS for the app origin. Authentication and secrets are unsupported; never place them in URLs or files. No live-news adapter is included.
+
+An invalid record or incomplete translation rejects the entire response. Failures use the last valid browser feed, then the bundled sample, with a visible notice. Reload online after changing sources. The feed is stored in localStorage; saved stories are separate snapshots and never update automatically. Storage belongs to the app origin. Changing sources does not clear the old shelf; use new IDs for new content.
+
+## Offline
+
+The shell, covers and sample feed are precached; custom data is stored after a successful load. Visit online first and wait for offline readiness. Public hosting requires HTTPS. Browser eviction may remove local data. Bump the cache version in `sw.js` after static changes. Before real publication, review your data and publishing rights and edit the demo badge and disclaimers in `strings.js`.
+
+
+Русский · English
+
+# Canada One · Новости
+
+> Вымышленные городские новости для чтения офлайн.
+
+Самостоятельное приложение с интерфейсом RU/EN, локальными примерами и офлайн-поддержкой. Это демонстрация, а не работающий с живыми данными сервис.
+
+- Инструкция
+- Формат данных
+- Участие
+- История изменений
+
+Лицензия приложения — MIT © Canada One. Настройки и сохранённое остаются в этом браузере. Для публичного хостинга нужен HTTPS.
+
+
+Русский · English
+
+# Canada One · Новости
+
+English · [Canada One](https://canaone.ca/) · Все экраны
+
+Локальная лента, которую можно взять с собой. Выберите город и тему, найдите текст на русском или английском, откройте статью и сохраните её на свою полку. Полный текст сохранённого доступен без сети на том же устройстве.
+
+**Демо-данные.** Все 24 новости о транспорте, погоде, событиях и сервисах в шести канадских городах выдуманы. Реальных событий, людей, компаний, цитат и новостных источников здесь нет. Обложки — собственные SVG-иллюстрации. Приложение подойдёт для знакомства с PWA и как основа небольшой городской ленты.
+
+
+
+Лента на телефоне · Статья · Прочитать позже
+
+## Первый запуск
+
+Скачайте архив проекта, распакуйте и откройте папку `apps/canada-news`, где лежит `index.html`. Нужен Python 3.9 или новее. Установка пакетов и сборка не требуются. Из этой папки выполните одну команду, оставьте терминал открытым.
+
+**Windows.** В адресной строке папки наберите `powershell` и нажмите Enter. Проверьте `py -3 --version`. Если команды нет, установите Python 3 и заново откройте PowerShell.
+
+```powershell
+py -3 -m http.server 18754 --bind localhost
+```
+
+**macOS.** Откройте Терминал, введите `cd `, перетащите папку приложения в окно и нажмите Enter. Проверьте `python3 --version`; если Python отсутствует, установите Python 3 для macOS.
+
+**Linux.** Выберите «Открыть в терминале» в папке приложения. Проверьте `python3 --version`; при необходимости установите Python 3 через менеджер пакетов.
+
+Команда для macOS и Linux:
+
+```sh
+python3 -m http.server 18754 --bind localhost
+```
+
+Откройте localhost:18754. Для остановки нажмите Ctrl+C.
+
+## Docker
+
+Установите и запустите Docker Desktop или Docker Engine с Compose v2. Откройте терминал в папке приложения. В Windows замените `python3` на `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Откройте localhost:18755. При первой сборке Docker может скачать указанный в Dockerfile образ nginx. Порт доступен только на этом компьютере. После изменения файлов повторите запуск. Остановка и удаление контейнера:
+
+```sh
+python3 docker.py down
+```
+
+## Как пользоваться
+
+- Выберите город и тему; фильтры работают вместе. Поиск без учёта регистра проверяет заголовок, описание и полный текст сразу на обоих языках. Все слова запроса должны встретиться в статье.
+- Выберите сортировку по дате: сначала новые или старые. Даты отображаются в UTC, одинаково на всех устройствах.
+- Нажмите «Прочитать позже». Счётчик в меню обновится. На отдельной полке можно открыть или удалить статью. Язык сохраняется после перезагрузки.
+- Дождитесь пометки «Готово к чтению офлайн». После этого оболочка, SVG и встроенная лента работают без сети. Сохранённое хранится целиком в localStorage, включая обе языковые версии, даже если статья исчезнет из источника. Последняя загруженная лента также сохраняется.
+
+## Свои данные
+
+Измените `data/news.json` или поле `url` в `config.json`. Формат, пример и настройка собственного JSON-адреса. В комплекте только локальный пример; ключи, аналитика и внешние библиотеки не нужны.
+
+## Частые вопросы
+
+**Как установить на телефон?** Разместите содержимое приложения на HTTPS-хостинге в любой подпапке. Откройте в браузере и выберите «Установить приложение» или «На экран Домой». `localhost` относится к устройству, где запущен сервер; адрес из инструкции сам по себе не откроет ваш компьютер на телефоне.
+
+**Почему файл HTML не открывает ленту двойным щелчком?** Модули и JSON требуют HTTP. Запустите сервер командой выше.
+
+**Сохранённое навсегда?** Данные хранятся только в этом браузере для этого адреса, без аккаунта и синхронизации. Очистка данных сайта удалит полку. Приватный режим и нехватка места могут запретить сохранение — приложение покажет сообщение. Отдельные порты имеют разные полки.
+
+**Можно ли читать старую сохранённую версию?** Да. Сохранённое — снимок на момент нажатия кнопки. Чтобы обновить его после изменения источника, удалите статью с полки и сохраните заново.
+
+**Почему при сбое источника другая лента?** Сначала открывается последняя загруженная копия, затем встроенный пример. Пометка объясняет, какая версия показана. Не используйте приложение для срочных уведомлений.
+
+**Как проверить изменения?** Установите Node.js 22 или новее. В корне приложения выполните одну команду:
+
+```sh
+node --test
+```
+
+Тесты работают без сети и дополнительных пакетов. Проверяют фильтры, RU/EN поиск, порядок дат, сохранение/удаление, повреждённое хранилище, полноту переводов, проверку JSON и похожие статьи. Браузерная матрица и чистые установки проверяются отдельно при приёмке.
+
+Лицензия: MIT, © Canada One.
+
+
+## Кадры экрана
+
+Новости · 390
+
+Новости · 1440
+
+
+Русский · English
+
+# Формат новостей
+
+`data/news.json` — непустой массив UTF-8 из 24 вымышленных статей. Текст экранируется, HTML не исполняется.
+
+| Поле | Требование |
+|---|---|
+| `id` | Уникальный стабильный код из `a-z`, `0-9`, `-` |
+| `city` | `toronto`, `vancouver`, `calgary`, `montreal`, `ottawa`, `edmonton` |
+| `topic` | `transport`, `weather`, `events`, `services` |
+| `date` | Существующая дата UTC: `YYYY-MM-DDTHH:mm:ssZ` |
+| `readingMinutes` | Целое ≥ 1, задаёт редактор |
+| `ru`, `en` | Обязательные объекты одинакового смысла |
+| `title`, `summary` | Непустые строки внутри каждой языковой версии |
+| `body` | Непустой массив непустых абзацев внутри каждой версии |
+
+Города и темы добавляются в `strings.js`. Новая тема требует шести собственных `art/<topic>-0.svg` … `art/<topic>-5.svg` и записи в списке тем `sw.js`. Обложка выбирается по теме и стабильному ID, без внешних изображений. Совпадающие даты сортируются по ID. Каждое слово поиска должно встретиться хотя бы в одной языковой версии.
+
+## Свой источник
+
+По умолчанию `config.json` содержит `{"url":"data/news.json"}`. Замените путь относительно страницы или укажите свой абсолютный HTTPS-адрес. Подпапки поддерживаются; `file` и другие протоколы запрещены. Другой домен должен разрешать CORS для адреса приложения. Авторизация и секреты не поддерживаются; не помещайте их в URL или файлы. Живого адаптера новостей нет.
+
+Некорректная запись или неполный перевод отклоняют весь ответ. При сбое используется последняя правильная лента из браузера, затем встроенный пример; интерфейс сообщает о замене. После смены источника перезагрузите страницу с сетью. Лента сохраняется в localStorage; сохранённые статьи — отдельные снимки и автоматически не обновляются. Хранилища относятся к адресу приложения. Источник можно сменить без очистки старой полки; для нового содержания задавайте новые ID.
+
+## Офлайн
+
+Оболочка, обложки и встроенная лента кэшируются заранее, свои данные — после успешной загрузки. Сначала зайдите с сетью и дождитесь готовности офлайн. Для публичного хостинга нужен HTTPS. Политика браузера может удалить локальные данные. После изменения статики увеличьте версию кэша в `sw.js`. Перед настоящей публикацией проверьте данные, права и отредактируйте пометку демо и дисклеймеры в `strings.js`.
+

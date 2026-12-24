@@ -1,0 +1,269 @@
+Русский · English
+
+# Canada One · Support
+
+> Find demonstration support programs.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- User guide
+- Data format
+- Contributor guide
+- Changelog
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.
+
+
+Русский · English
+
+# Canada One · Find support
+
+Русский · [Canada One](https://canaone.ca/) · All screens
+
+A family needs a rental near school. What should they prepare before speaking to a counsellor? Choose Housing, Family with children and I need help urgently. Open the first match, tick off documents and print the next steps. Choose Save as PDF in the print dialog to keep a copy.
+
+**Demo data.** All 14 programs are fictional. This example is for residents exploring support options and developers building directories. Verify details with official services. This app does not accept applications.
+
+Switch languages or use A+ for larger text. Press Tab to move, Enter to choose and Space to tick an item. Your browser saves language, text size and checkmarks. Answers reset on reload. On a shared device, clear your marks or site data when finished.
+
+
+
+Profile · Urgency · Matches · Directory · Checklist
+
+## First launch
+
+1. Download and unpack the project. Open the folder containing `index.html`. You need Python 3.9 or later. No build or package installation is required.
+2. Run the command for your system and leave the terminal open.
+
+**Windows.** Type `powershell` in the folder address bar and press Enter. Check `py -3 --version`. If unavailable, install Python 3 from its official website and reopen PowerShell.
+
+```powershell
+py -3 -m http.server 18764 --bind localhost
+```
+
+**macOS.** Open Terminal, type `cd `, drag the folder into the window and press Enter. Check `python3 --version`. Install Python 3 for macOS if needed.
+
+**Linux.** Right-click inside the folder and choose Open in Terminal. Check `python3 --version`. Install Python 3 through your package manager if needed.
+
+Run this on macOS and Linux
+
+```sh
+python3 -m http.server 18764 --bind localhost
+```
+
+3. Visit localhost:18764. Choose EN in the header. Press Ctrl+C in the terminal to stop.
+
+## Docker
+
+Install and start Docker Desktop or Docker Engine with Compose v2. Open a terminal in the project folder as above. On Windows replace `python3` with `py -3` in both commands.
+
+```sh
+python3 docker.py up
+```
+
+Visit localhost:18765. Docker may download the nginx image on the first build. The script publishes the port on this computer only. Repeat the launch command after editing files. To remove the container, run
+
+```sh
+python3 docker.py down
+```
+
+## Bring your own data
+
+Edit `data/programs.json` or change `url` in `config.json` to point to your own file. See field definitions and matching rules.
+
+## FAQ
+
+**How do I use it offline?** Wait for the first page load and service worker activation. Disconnect and reopen the same address in the same browser. You can also stop the local server to test the cached version.
+
+**How do I install it on my phone?** Host the static files on your own HTTPS site. Open it on your phone and choose Install app or Add to Home Screen in the browser menu. Localhost works on the device running the server.
+
+**Why is the page empty when I double-click the HTML file?** Module and data loading require HTTP. Start the server as shown above.
+
+**How do I check changes?** Run `node --test` in the project folder with Node.js 22 or later. Tests require no network connection or extra packages.
+
+License: MIT, © Canada One.
+
+
+## Screenshots
+
+Support · 390
+
+Support · 1440
+
+
+Русский · English
+
+# data/programs.json
+
+The file contains an array of objects. Replace it or set `url` in `config.json` to a relative JSON path under `data/`. Reload online after editing. Rebuild if using Docker.
+
+```json
+[
+  {
+    "id": "move",
+    "topic": "housing",
+    "people": [],
+    "time": "plan",
+    "ru": {
+      "title": "Поиск жилья",
+      "description": "Подбор квартиры по району.",
+      "docs": ["Список расходов"],
+      "steps": ["Выбрать район", "Составить вопросы"]
+    },
+    "en": {
+      "title": "Home search",
+      "description": "Find a rental by neighbourhood.",
+      "docs": ["Expense list"],
+      "steps": ["Choose a neighbourhood", "Prepare questions"]
+    }
+  }
+]
+```
+
+| Field | Values |
+|---|---|
+| `id` | Unique slug, a–z and hyphens |
+| `topic` | housing, health, benefits, seniors, access |
+| `people` | Array of solo, family, older, new; empty means everyone |
+| `time` | soon (urgent), plan (planning) |
+| `ru`, `en` | `title`, `description`: strings; `docs`, `steps`: arrays of strings |
+
+Matching keeps the chosen topic and either a general or matching profile. Matching urgency scores two points and a specific matching profile scores one. Higher scores appear first, with ties in file order. The directory filters by topic alone.
+
+Keep list lengths and order identical across translations. Checkmarks use the program id and the item position across documents followed by steps. Assign a new id when changing item order or meaning.
+
+
+Русский · English
+
+# Canada One · Подбор помощи
+
+> Подбор демонстрационных программ поддержки.
+
+Самостоятельное приложение с интерфейсом RU/EN, локальными примерами и офлайн-поддержкой. Это демонстрация, а не работающий с живыми данными сервис.
+
+- Инструкция
+- Формат данных
+- Участие
+- История изменений
+
+Лицензия приложения — MIT © Canada One. Настройки и сохранённое остаются в этом браузере. Для публичного хостинга нужен HTTPS.
+
+
+Русский · English
+
+# Canada One · Подбор помощи
+
+English · [Canada One](https://canaone.ca/) · Все экраны
+
+Семья ищет жильё рядом со школой. С чего начать разговор с консультантом? Выберите «Жильё», «Семья с детьми» и «Помощь нужна срочно». Откройте первый вариант, отметьте подготовленные документы и распечатайте оставшиеся шаги. В диалоге печати можно выбрать сохранение в PDF.
+
+**Демо-данные.** Все 14 программ выдуманы. Это учебный пример для жителей и разработчиков справочников. Уточняйте условия в официальных службах. Заявки здесь не принимаются.
+
+Переключите язык или увеличьте текст кнопкой A+. Используйте Tab для перехода, Enter для выбора и пробел для отметки. Язык, размер текста и отметки сохраняются в браузере. Ответы на вопросы сбрасываются при перезагрузке. На общем устройстве снимите отметки или очистите данные сайта после работы.
+
+
+
+Профиль · Срочность · Подборка · Каталог · Чек-лист
+
+## Первый запуск
+
+1. Скачайте проект и распакуйте архив. Откройте папку, где лежит `index.html`. Нужен Python 3.9 или новее. Сборка и установка пакетов не требуются.
+2. Выполните команду для своей системы. Оставьте окно открытым.
+
+**Windows.** В адресной строке папки наберите `powershell`, нажмите Enter. Проверьте `py -3 --version`. Если команда недоступна, установите Python 3 с официального сайта и заново откройте PowerShell.
+
+```powershell
+py -3 -m http.server 18764 --bind localhost
+```
+
+**macOS.** Откройте Терминал, введите `cd `, перетащите папку проекта в окно и нажмите Enter. Проверьте `python3 --version`. Если Python отсутствует, установите Python 3 для macOS.
+
+**Linux.** Выберите «Открыть в терминале» в папке проекта. Проверьте `python3 --version`. При необходимости установите Python 3 через менеджер пакетов.
+
+Команда для macOS и Linux
+
+```sh
+python3 -m http.server 18764 --bind localhost
+```
+
+3. Откройте localhost:18764 в браузере. Для остановки нажмите Ctrl+C в терминале.
+
+## Docker
+
+Установите и запустите Docker Desktop или Docker Engine с Compose v2. Откройте терминал в папке проекта, как описано выше. Для этих команд в Windows замените `python3` на `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Откройте localhost:18765. При первой сборке Docker может скачать образ nginx. Скрипт публикует порт только на этом компьютере. После изменений повторите команду запуска. Чтобы убрать контейнер, выполните
+
+```sh
+python3 docker.py down
+```
+
+## Свои данные
+
+Измените `data/programs.json` или укажите путь к своему файлу в поле `url` в `config.json`. Формат и правила подбора.
+
+## Частые вопросы
+
+**Как открыть без сети?** Дождитесь первой полной загрузки и активации service worker. Отключите сеть и снова откройте тот же адрес в том же браузере. Для проверки локальной копии можно также остановить сервер. Сохранится последняя загруженная версия.
+
+**Как установить на телефон?** Разместите статические файлы на своём HTTPS-хостинге, откройте страницу на телефоне. В меню браузера выберите «Установить приложение» или «На экран Домой». Адрес localhost действует на том устройстве, где запущен сервер.
+
+**Почему пусто после двойного щелчка по HTML?** Загрузка модулей и данных требует HTTP. Используйте команду запуска выше.
+
+**Как проверить изменения?** В корне проекта выполните `node --test` (Node.js 22 или новее). Тесты работают без сети и дополнительных пакетов.
+
+Лицензия: MIT, © Canada One.
+
+
+## Кадры экрана
+
+Подбор помощи · 390
+
+Подбор помощи · 1440
+
+
+Русский · English
+
+# data/programs.json
+
+В файле находится массив объектов. Для своего каталога замените файл или задайте в `config.json` относительный путь к JSON в папке `data/`. После изменения обновите страницу с сетью. Для Docker повторите сборку.
+
+```json
+[
+  {
+    "id": "move",
+    "topic": "housing",
+    "people": [],
+    "time": "plan",
+    "ru": {
+      "title": "Поиск жилья",
+      "description": "Подбор квартиры по району.",
+      "docs": ["Список расходов"],
+      "steps": ["Выбрать район", "Составить вопросы"]
+    },
+    "en": {
+      "title": "Home search",
+      "description": "Find a rental by neighbourhood.",
+      "docs": ["Expense list"],
+      "steps": ["Choose a neighbourhood", "Prepare questions"]
+    }
+  }
+]
+```
+
+| Поле | Значения |
+| --- | --- |
+| id | Уникальное имя |
+| topic | housing, health, benefits, seniors, access |
+| people | Массив |
+| time | soon (срочно |
+| ru, en | title, description — строки |
+
+Подбор оставляет выбранную тему и общий либо совпадающий профиль. Совпадение срочности даёт два балла, конкретного профиля — один. Сначала идут варианты с большим числом баллов, при равенстве сохраняется порядок файла. В каталоге действует только фильтр темы.
+
+Сохраняйте одинаковые порядок и длину списков в переводах. Отметки привязаны к id и позиции пункта в общем списке документов и шагов. При изменении порядка или смысла пунктов задайте программе новый id.
+

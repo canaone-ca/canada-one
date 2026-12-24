@@ -1,10 +1,15 @@
-# Changelog
+[Русский](CHANGELOG.md) · [English](CHANGELOG_EN.md)
 
-## Unreleased
+# История изменений
 
-- Localized city names and the initial Russian page title. Language changes update the title and preserve the selected city.
-- Show Canadian wind chill on the current weather and clothing screens. Recommend layers at −10 °C or colder as felt, with wind protection in moving air.
-- Bumped the offline cache to version 2.
+## 2026-12-24 — полная пара RU/EN
 
-- Added six fictional December forecasts, hourly and weekly views, alerts and outfit suggestions.
-- Added Russian and English text, remembered preferences, offline support and local Docker launch.
+- Парные документы и кадры экрана, manifest и установленное имя по языку, проверка переводов и офлайн-старта с параметром языка.
+
+## Ещё не выпущено
+
+- Локализованы названия городов и начальный русский заголовок. Переключение языка обновляет заголовок и сохраняет город.
+- Канадский индекс охлаждения ветром показан на экранах текущей погоды и одежды. При ощущаемой температуре −10 °C и ниже предлагаются слои одежды, при ветре — защита от него.
+- Офлайн-кэш обновлён до версии 2.
+- Добавлены шесть вымышленных декабрьских прогнозов, почасовой и недельный обзор, предупреждения и советы по одежде.
+- Добавлены русский и английский языки, сохранение настроек, офлайн и локальный запуск Docker.

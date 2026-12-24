@@ -1,3 +1,4 @@
+import {initialLanguage, applyLanguage} from './language.js';
 import {cities, valid, degrees, feelsLike, tips, alerts} from './model.js'
 import {translate} from './strings.js'
 
@@ -27,6 +28,7 @@ for (const [k, allowed] of Object.entries({city:cities,lang:['ru','en'],unit:['c
   } catch {}
 }
 let page = 'now', data, error = false
+state.lang = initialLanguage(state.lang)
 const tr = key => translate(state.lang,key)
 const temp = t => String(degrees(t,state.unit)).replace('-', '−') + '°'
 const hour = i => (data.hour+i)%24
@@ -58,11 +60,10 @@ document.addEventListener('click', e => {
   if (button) navigate(button.dataset.page)
 })
 function render() {
-  document.documentElement.lang = state.lang
-  document.title = tr('weather') + ' · Canada One'
+  applyLanguage(state.lang);document.title = tr('weather') + ' · Canada One'
   $('h1').textContent = tr('weather')
   $('#demo').textContent = tr('demo')
-  for (const option of $('#city').options) option.text = tr(option.value)
+  for (const option of $('#city').options) option.text = data?.cities[option.value]?.[state.lang] || tr(option.value)
   $('#city').value = state.city
   for (const [id,label] of Object.entries({city:'city',units:'unit',languages:'language'}))
     $('#'+id).setAttribute('aria-label',tr(label))

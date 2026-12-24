@@ -1,0 +1,721 @@
+{
+  "type": "directory",
+  "title": {
+    "ru": "Компании и специалисты",
+    "en": "Business directory"
+  },
+  "heading": {
+    "ru": "Найдите своего специалиста",
+    "en": "Find the right local expert"
+  },
+  "intro": {
+    "ru": "Услуги рядом, на удобном вам языке.",
+    "en": "Local services, in a language you speak."
+  },
+  "cities": [
+    {
+      "id": "toronto",
+      "name": {
+        "ru": "Торонто",
+        "en": "Toronto"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "vancouver",
+      "name": {
+        "ru": "Ванкувер",
+        "en": "Vancouver"
+      },
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "calgary",
+      "name": {
+        "ru": "Калгари",
+        "en": "Calgary"
+      },
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "montreal",
+      "name": {
+        "ru": "Монреаль",
+        "en": "Montreal"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "ottawa",
+      "name": {
+        "ru": "Оттава",
+        "en": "Ottawa"
+      },
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "edmonton",
+      "name": {
+        "ru": "Эдмонтон",
+        "en": "Edmonton"
+      },
+      "timezone": "America/Edmonton"
+    }
+  ],
+  "kinds": [
+    {
+      "id": "legal",
+      "name": {
+        "ru": "Юридическая помощь",
+        "en": "Legal services"
+      }
+    },
+    {
+      "id": "home",
+      "name": {
+        "ru": "Дом и ремонт",
+        "en": "Home repairs"
+      }
+    },
+    {
+      "id": "learning",
+      "name": {
+        "ru": "Обучение",
+        "en": "Learning"
+      }
+    },
+    {
+      "id": "finance",
+      "name": {
+        "ru": "Бухгалтерия",
+        "en": "Accounting"
+      }
+    },
+    {
+      "id": "wellness",
+      "name": {
+        "ru": "Здоровье и уход",
+        "en": "Wellness"
+      }
+    },
+    {
+      "id": "auto",
+      "name": {
+        "ru": "Автосервис",
+        "en": "Auto service"
+      }
+    }
+  ],
+  "provinces": [],
+  "items": [
+    {
+      "id": "b0",
+      "title": {
+        "ru": "Кедровый договор",
+        "en": "Cedar Agreements"
+      },
+      "kind": "legal",
+      "city": "toronto",
+      "languages": [
+        "RU",
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 416 555-0100",
+      "address": {
+        "ru": "12, Кедровая улица, офис 2",
+        "en": "12 Cedar Street, Suite 2"
+      },
+      "description": {
+        "ru": "Договоры аренды и консультации по документам. Запись заранее.",
+        "en": "Lease reviews and document consultations. By appointment."
+      },
+      "hours": {
+        "1": [
+          "08:00",
+          "20:00"
+        ],
+        "2": [
+          "08:00",
+          "20:00"
+        ],
+        "3": [
+          "08:00",
+          "20:00"
+        ],
+        "4": [
+          "08:00",
+          "20:00"
+        ],
+        "5": [
+          "08:00",
+          "20:00"
+        ],
+        "6": [
+          "09:00",
+          "17:00"
+        ],
+        "0": [
+          "10:00",
+          "15:00"
+        ]
+      },
+      "art": "legal"
+    },
+    {
+      "id": "b1",
+      "title": {
+        "ru": "Мастерская «Тёплый дом»",
+        "en": "Warm Home Workshop"
+      },
+      "kind": "home",
+      "city": "vancouver",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "phone": "+1 604 555-0101",
+      "address": {
+        "ru": "19, Кедровая улица, офис 3",
+        "en": "19 Cedar Street, Suite 3"
+      },
+      "description": {
+        "ru": "Мелкий ремонт, сборка мебели и бережная установка полок.",
+        "en": "Small repairs, furniture assembly and careful shelf installation."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "home"
+    },
+    {
+      "id": "b2",
+      "title": {
+        "ru": "Языковой мост",
+        "en": "Language Bridge"
+      },
+      "kind": "learning",
+      "city": "calgary",
+      "languages": [
+        "RU",
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 403 555-0102",
+      "address": {
+        "ru": "26, Кедровая улица, офис 4",
+        "en": "26 Cedar Street, Suite 4"
+      },
+      "description": {
+        "ru": "Разговорный английский для взрослых в мини-группах.",
+        "en": "Small-group conversational English for adults."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "learning"
+    },
+    {
+      "id": "b3",
+      "title": {
+        "ru": "Баланс у озера",
+        "en": "Lakeside Balance"
+      },
+      "kind": "finance",
+      "city": "montreal",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "phone": "+1 514 555-0103",
+      "address": {
+        "ru": "33, Кедровая улица, офис 5",
+        "en": "33 Cedar Street, Suite 5"
+      },
+      "description": {
+        "ru": "Учёт расходов для самостоятельных специалистов и небольших команд.",
+        "en": "Expense bookkeeping for independent professionals and small teams."
+      },
+      "hours": {
+        "1": [
+          "08:00",
+          "20:00"
+        ],
+        "2": [
+          "08:00",
+          "20:00"
+        ],
+        "3": [
+          "08:00",
+          "20:00"
+        ],
+        "4": [
+          "08:00",
+          "20:00"
+        ],
+        "5": [
+          "08:00",
+          "20:00"
+        ],
+        "6": [
+          "09:00",
+          "17:00"
+        ],
+        "0": [
+          "10:00",
+          "15:00"
+        ]
+      },
+      "art": "finance"
+    },
+    {
+      "id": "b4",
+      "title": {
+        "ru": "Мягкий шаг",
+        "en": "Gentle Step"
+      },
+      "kind": "wellness",
+      "city": "ottawa",
+      "languages": [
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 613 555-0104",
+      "address": {
+        "ru": "40, Кедровая улица, офис 6",
+        "en": "40 Cedar Street, Suite 6"
+      },
+      "description": {
+        "ru": "Студия движения: спокойные занятия на гибкость и осанку.",
+        "en": "A movement studio with gentle flexibility and posture classes."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "wellness"
+    },
+    {
+      "id": "b5",
+      "title": {
+        "ru": "Гараж «Север»",
+        "en": "North Garage"
+      },
+      "kind": "auto",
+      "city": "edmonton",
+      "languages": [
+        "RU",
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 780 555-0105",
+      "address": {
+        "ru": "47, Кедровая улица, офис 7",
+        "en": "47 Cedar Street, Suite 7"
+      },
+      "description": {
+        "ru": "Сезонная смена шин и плановое обслуживание легковых машин.",
+        "en": "Seasonal tyre changes and routine passenger-car servicing."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "auto"
+    },
+    {
+      "id": "b6",
+      "title": {
+        "ru": "Дом без хлопот",
+        "en": "Easy Home Care"
+      },
+      "kind": "home",
+      "city": "toronto",
+      "languages": [
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 416 555-0106",
+      "address": {
+        "ru": "54, Кедровая улица, офис 8",
+        "en": "54 Cedar Street, Suite 8"
+      },
+      "description": {
+        "ru": "Уборка квартиры после переезда с собственными средствами.",
+        "en": "Post-move apartment cleaning with supplies included."
+      },
+      "hours": {
+        "1": [
+          "08:00",
+          "20:00"
+        ],
+        "2": [
+          "08:00",
+          "20:00"
+        ],
+        "3": [
+          "08:00",
+          "20:00"
+        ],
+        "4": [
+          "08:00",
+          "20:00"
+        ],
+        "5": [
+          "08:00",
+          "20:00"
+        ],
+        "6": [
+          "09:00",
+          "17:00"
+        ],
+        "0": [
+          "10:00",
+          "15:00"
+        ]
+      },
+      "art": "home"
+    },
+    {
+      "id": "b7",
+      "title": {
+        "ru": "Цифры и чай",
+        "en": "Numbers and Tea"
+      },
+      "kind": "finance",
+      "city": "vancouver",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "phone": "+1 604 555-0107",
+      "address": {
+        "ru": "61, Кедровая улица, офис 9",
+        "en": "61 Cedar Street, Suite 9"
+      },
+      "description": {
+        "ru": "Помощь с первичной бухгалтерией и организацией чеков.",
+        "en": "Bookkeeping setup and receipt organisation."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "finance"
+    },
+    {
+      "id": "b8",
+      "title": {
+        "ru": "Маленькая мастерская",
+        "en": "Little Makers Studio"
+      },
+      "kind": "learning",
+      "city": "montreal",
+      "languages": [
+        "RU",
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 514 555-0108",
+      "address": {
+        "ru": "68, Кедровая улица, офис 10",
+        "en": "68 Cedar Street, Suite 10"
+      },
+      "description": {
+        "ru": "Рисование и моделирование для детей школьного возраста.",
+        "en": "Drawing and model-making for school-age children."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "learning"
+    },
+    {
+      "id": "b9",
+      "title": {
+        "ru": "Право рядом",
+        "en": "Neighbourhood Legal"
+      },
+      "kind": "legal",
+      "city": "calgary",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "phone": "+1 403 555-0109",
+      "address": {
+        "ru": "75, Кедровая улица, офис 11",
+        "en": "75 Cedar Street, Suite 11"
+      },
+      "description": {
+        "ru": "Первичная консультация по бытовым договорам и доверенностям.",
+        "en": "Initial advice on everyday agreements and powers of attorney."
+      },
+      "hours": {
+        "1": [
+          "08:00",
+          "20:00"
+        ],
+        "2": [
+          "08:00",
+          "20:00"
+        ],
+        "3": [
+          "08:00",
+          "20:00"
+        ],
+        "4": [
+          "08:00",
+          "20:00"
+        ],
+        "5": [
+          "08:00",
+          "20:00"
+        ],
+        "6": [
+          "09:00",
+          "17:00"
+        ],
+        "0": [
+          "10:00",
+          "15:00"
+        ]
+      },
+      "art": "legal"
+    },
+    {
+      "id": "b10",
+      "title": {
+        "ru": "Колесо и ключ",
+        "en": "Wheel and Wrench"
+      },
+      "kind": "auto",
+      "city": "ottawa",
+      "languages": [
+        "RU",
+        "EN"
+      ],
+      "phone": "+1 613 555-0110",
+      "address": {
+        "ru": "82, Кедровая улица, офис 12",
+        "en": "82 Cedar Street, Suite 12"
+      },
+      "description": {
+        "ru": "Диагностика перед дальней поездкой и проверка аккумулятора.",
+        "en": "Pre-trip inspections and battery checks."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "auto"
+    },
+    {
+      "id": "b11",
+      "title": {
+        "ru": "Пространство покоя",
+        "en": "Quiet Space"
+      },
+      "kind": "wellness",
+      "city": "edmonton",
+      "languages": [
+        "UK",
+        "EN"
+      ],
+      "phone": "+1 780 555-0111",
+      "address": {
+        "ru": "89, Кедровая улица, офис 13",
+        "en": "89 Cedar Street, Suite 13"
+      },
+      "description": {
+        "ru": "Небольшая студия растяжки и спокойного движения.",
+        "en": "A small stretching and gentle movement studio."
+      },
+      "hours": {
+        "1": [
+          "09:00",
+          "18:00"
+        ],
+        "2": [
+          "09:00",
+          "18:00"
+        ],
+        "3": [
+          "10:00",
+          "19:00"
+        ],
+        "4": [
+          "09:00",
+          "18:00"
+        ],
+        "5": [
+          "09:00",
+          "17:00"
+        ],
+        "6": [
+          "10:00",
+          "14:00"
+        ]
+      },
+      "art": "wellness"
+    }
+  ],
+  "health": null
+}

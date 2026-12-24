@@ -1,5 +1,5 @@
 const prefix = 'canada-classifieds-' + self.registration.scope;
-const version = prefix + '-v3';
+const version = prefix + 'parity-20261224-1';
 const files = [
   './',
   'index.html',
@@ -8,7 +8,7 @@ const files = [
   'format.js',
   'strings.js',
   'style.css',
-  'manifest.webmanifest',
+  'manifest.webmanifest','manifest.ru.webmanifest','language.js',
   'icon.svg',
   'icon-192.png',
   'icon-512.png',
@@ -46,7 +46,7 @@ self.addEventListener('fetch', (e) => {
   e.respondWith(
     (async () => {
       const cache = await caches.open(version);
-      return (await cache.match(e.request)) || fetch(e.request);
+      return (await cache.match(e.request, {ignoreSearch:true})) || fetch(e.request);
     })(),
   );
 });

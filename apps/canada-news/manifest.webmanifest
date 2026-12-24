@@ -1,8 +1,8 @@
 {
-  "name": "Canada One \u00b7 News",
-  "short_name": "CO News",
-  "lang": "ru",
-  "start_url": "./",
+  "name": "News · Canada One",
+  "short_name": "News",
+  "lang": "en",
+  "start_url": "./?lang=en",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4f7fa",
@@ -20,5 +20,7 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "id": "./",
+  "description": "Fictional city stories for offline reading."
 }

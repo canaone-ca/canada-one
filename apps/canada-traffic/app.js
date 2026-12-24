@@ -1,3 +1,4 @@
+import {initialLanguage, applyLanguage} from './language.js';
 import {copy} from './strings.js'
 import {cityMap, escapeText as esc, trafficColors} from './map.js'
 import {route, drive, schedule, compareHomes, clock} from './model.js'
@@ -17,7 +18,9 @@ const [network, fares, roads, rentals] = await Promise.all(['network','fares','r
   if (!response.ok) throw new Error(name)
   return response.json()
 })).catch(() => {
-  main.textContent = 'Проверьте файлы данных. / Check the data files.'
+  const failedLanguage = initialLanguage('ru'); applyLanguage(failedLanguage);
+  document.title = failedLanguage === 'ru' ? 'Транспорт · Canada One' : 'Traffic · Canada One';
+  main.textContent = failedLanguage === 'ru' ? 'Проверьте файлы данных.' : 'Check the data files.'
   return []
 })
 const state = {lang:'ru', page:'now', station:'bc', hour:8, from:'bc', to:'ac', time:'08:15',
@@ -27,6 +30,7 @@ try {
 } catch {}
 let t
 const station = id => network.stations.find(s => s.id === id)
+state.lang = initialLanguage(state.lang)
 const name = item => esc(item[state.lang])
 const money = cents => (cents / 100).toLocaleString(state.lang === 'ru' ? 'ru-CA' : 'en-CA',
   {minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits:2}) + ' $'
@@ -134,8 +138,7 @@ function showPage(focus) {
 }
 function render() {
   t = copy[state.lang]
-  document.documentElement.lang = state.lang
-  document.title = t.title + ' · Canada One'
+  applyLanguage(state.lang);document.title = t.title + ' · Canada One'
   $('h1').textContent = t.title
   $('#demo').textContent = t.demo
   $('#offline').textContent = t.offline

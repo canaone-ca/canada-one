@@ -12,6 +12,8 @@ It's free. You'll need a phone number and an email address. Photos help your ad 
 
 No email from the site? Check your spam folder.
 
+![Sign-in page before posting a listing](../images/sign-in-en.png)
+
 ## Step 2. Fill in the form
 
 1. **Category, type and city.** Choose the closest category, then the type, such as "For rent". Required fields have an asterisk.

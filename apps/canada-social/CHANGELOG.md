@@ -1,7 +1,13 @@
-# Changelog
+[Русский](CHANGELOG.md) · [English](CHANGELOG_EN.md)
+
+# История изменений
+
+## 2026-12-24 — полная пара RU/EN
+
+- Парные документы и кадры экрана, manifest и установленное имя по языку, проверка переводов и офлайн-старта с параметром языка.
 
 ## 1.0.0
 
-- Three-question support finder and searchable-by-category directory of 14 fictional programs.
-- Russian and English interface, enlarged text, keyboard navigation, printable checklists and local progress.
-- Offline cache, Python and Docker launch options.
+- Подбор помощи по трём вопросам и каталог из 14 вымышленных программ с фильтром категории.
+- Русский и английский интерфейс, крупный шрифт, клавиатура, печать чек-листов и локальные отметки.
+- Офлайн-кэш, запуск Python и Docker.

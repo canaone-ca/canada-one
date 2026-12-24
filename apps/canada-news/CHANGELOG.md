@@ -1,13 +1,19 @@
-# Changelog
+[Русский](CHANGELOG.md) · [English](CHANGELOG_EN.md)
 
-## Unreleased
+# История изменений
 
-- Show the localized News heading beside the demo badge on every screen.
-- Update the offline cache and refresh both sets of screenshots.
+## 2026-12-24 — полная пара RU/EN
+
+- Парные документы и кадры экрана, manifest и установленное имя по языку, проверка переводов и офлайн-старта с параметром языка.
+
+## Ещё не выпущено
+
+- Локализованный заголовок «Новости» показан рядом с пометкой демо на каждом экране.
+- Обновлены офлайн-кэш и оба набора кадров.
 
 ## 1.0.0 — 2026-12-24
 
-- Bilingual feed with 24 fictional city stories and original local SVG covers.
-- Combined city/topic filters, full-text RU/EN search and chronological sorting.
-- Full stories with related reading, persistent reading shelf and offline snapshots.
-- Standalone PWA, Python and Docker launch, schema guide and dependency-free tests.
+- Двуязычная лента из 24 вымышленных городских новостей и собственные локальные обложки SVG.
+- Совместные фильтры по городу и теме, полнотекстовый поиск RU/EN и сортировка по времени.
+- Полные статьи, похожие материалы, сохранённая полка чтения и офлайн-копии.
+- Самостоятельная PWA, запуск Python/Docker, описание схемы и тесты без зависимостей.

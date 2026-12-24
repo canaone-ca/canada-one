@@ -1,0 +1,263 @@
+Русский · English
+
+# Canada One · Traffic
+
+> Trip planning, road conditions and housing comparisons.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- User guide
+- Data format
+- Contributor guide
+- Changelog
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.
+
+
+Русский · English
+
+# Canada One · Traffic
+
+Русский · [Canada One](https://canaone.ca/) · All screens
+
+Would you change trains to save seven minutes? Pick Sail and Lyre on the map. The direct train takes 30 minutes including walking. Changing at Maple cuts the trip to 23 minutes. Set an arrival deadline and compare when you would have to leave by metro or by car.
+
+Looking for a home near work or school? Select your station and the number of commuting days per week. Compare rent and fares per month with daily round-trip times. Sort by total cost, time, rent or fares.
+
+**Demo data.** All 22 stations, three lines, roads, homes and prices are fictional. Use the example to explore route planning and build your own interactive network. Costs are in Canadian dollars. The model assumes continuous train service with no waiting time.
+
+
+
+Trip · Rent and commute · Help
+
+## First launch
+
+1. Download and unpack the project. Open the folder containing `index.html`. You need Python 3.9 or later. No build or package installation is required.
+2. Run the command for your system and leave the terminal open.
+
+**Windows.** Type `powershell` in the folder address bar and press Enter. Check `py -3 --version`. If unavailable, install Python 3 from its official website and reopen PowerShell.
+
+```powershell
+py -3 -m http.server 18744 --bind localhost
+```
+
+**macOS.** Open Terminal, type `cd `, drag the folder into the window and press Enter. Check `python3 --version`. Install Python 3 for macOS if needed.
+
+**Linux.** Right-click inside the folder and choose Open in Terminal. Check `python3 --version`. Install Python 3 through your package manager if needed.
+
+Run this on macOS and Linux
+
+```sh
+python3 -m http.server 18744 --bind localhost
+```
+
+3. Visit localhost:18744. Choose EN in the header. Press Ctrl+C in the terminal to stop.
+
+## Docker
+
+Install and start Docker Desktop or Docker Engine with Compose v2. Open a terminal in the project folder as above. On Windows replace `python3` with `py -3` in both commands.
+
+```sh
+python3 docker.py up
+```
+
+Visit localhost:18745. Docker may download the nginx image on the first build. The script publishes the port on this computer only. Repeat the launch command after editing files. To remove the container, run
+
+```sh
+python3 docker.py down
+```
+
+## Bring your own data
+
+Edit the four JSON files under `data`. See field definitions and formulas for a sample station. Reload with the server running to check changes. Choose a station by tapping the map, using Tab and Enter, or opening the lists under Trip.
+
+## FAQ
+
+**How do I use it offline?** Wait for the first page load and service worker activation. Disconnect and reopen the same address in the same browser. You can also stop the local server to test the cached version.
+
+**How do I install it on my phone?** Host the static files on your own HTTPS site. Open it on your phone and choose Install app or Add to Home Screen in the browser menu. Localhost works on the device running the server.
+
+**Why is the page empty when I double-click the HTML file?** Module and data loading require HTTP. Start the server as shown above.
+
+**How do I check changes?** Run `node --test` in the project folder with Node.js 22 or later. Tests require no network connection or extra packages.
+
+License: MIT, © Canada One.
+
+
+## Screenshots
+
+Traffic · 390
+
+Traffic · 1440
+
+
+Русский · English
+
+# Custom city
+
+All four files under `data/` are local UTF-8 JSON. Use short labels in both languages. If a station ID changes, update lines, rentals and the initial `station`, `from`, `to` and `work` in `app.js`. Check the labels on a phone and adapt the example tests to your new network.
+
+## network.json
+
+Each station has a unique string ID, a name in both languages and an integer fare zone. The SVG canvas is 640 × 540 with the origin at top left. Label positions: `top`, `bottom`, `left`, `right`, `topLeft`, `topRight`. Each line needs a unique ID, both names, a hex colour, an ordered array of distinct station IDs and one positive integer travel time per adjacent pair. Times apply in both directions. Keep the network connected. Reuse station IDs across lines for transfers. Dijkstra's algorithm tracks station and last line, ranking by time then transfers or vice versa.
+
+```json
+{"id":"ab","ru":"Клён","en":"Maple","x":220,"y":240,"zone":1,"label":"topLeft"}
+```
+
+## fares.json
+
+| Field | Meaning |
+| --- | --- |
+| `baseCents` | Base fare in cents |
+| `perZoneCents` | Cents per zone difference |
+| `walkMinutes` | Walk in minutes at each end |
+| `transferMinutes` | Minutes per transfer |
+| `carCentsPerKm` | Driving cost in cents per kilometre |
+| `parkingCents` | One parking charge in cents |
+| `weeksPerMonth` | Average weeks per month |
+
+The ticket costs the base fare plus the absolute difference between endpoint zones times the supplement. Transfers are free. Living at the work station leaves two walks and no ticket. Use nonnegative values, with whole minutes and cents.
+
+## roads.json
+
+Each road needs both names, an SVG path and 24 hourly levels from midnight. Levels 0, 1 and 2 mean clear, busy and heavy traffic. Give three positive duration multipliers. Divide the sum of absolute coordinate differences by positive `unitsPerKm` for kilometres. Use positive `minutesPerKm` and nonnegative whole parking minutes. The citywide estimate averages road multipliers each minute. Arrival planning counts backwards from parking, then forwards again to show actual arrival.
+
+## rentals.json
+
+Each home has two names, a station ID and monthly rent in whole Canadian dollars. Monthly transit cents equal one fare × 2 × days per week × average weeks per month, rounded once at the end. Daily travel time is twice the fastest one-way duration.
+
+
+Русский · English
+
+# Canada One · Транспорт
+
+> Поездки, дорожная обстановка и сравнение жилья.
+
+Самостоятельное приложение с интерфейсом RU/EN, локальными примерами и офлайн-поддержкой. Это демонстрация, а не работающий с живыми данными сервис.
+
+- Инструкция
+- Формат данных
+- Участие
+- История изменений
+
+Лицензия приложения — MIT © Canada One. Настройки и сохранённое остаются в этом браузере. Для публичного хостинга нужен HTTPS.
+
+
+Русский · English
+
+# Canada One · Транспорт
+
+English · [Canada One](https://canaone.ca/) · Все экраны
+
+Стоит ли пересаживаться ради семи минут? Выберите «Парус» и «Лиру» на схеме. Прямой поезд довезёт вас за 30 минут с учётом ходьбы, а маршрут через «Клён» займёт 23 минуты. Укажите, к какому часу хотите приехать, и сравните время выхода из дома для метро и машины.
+
+Ищете жильё поближе к работе или учёбе? Выберите станцию и число дней в неделю. Таблица покажет, сколько вы потратите на аренду и билеты за месяц и сколько времени займёт дорога туда и обратно. Сортируйте по сумме, времени, аренде или проезду.
+
+**Демо-данные.** Все 22 станции, три линии, дороги, квартиры и цены вымышлены. Пример подойдёт для знакомства с поиском маршрута и для создания собственной интерактивной схемы. Расчёты показаны в канадских долларах. Движение поездов непрерывное, без ожидания.
+
+
+
+Поездка · Аренда и дорога · Подсказки
+
+## Первый запуск
+
+1. Скачайте проект и распакуйте архив. Откройте папку, где лежит `index.html`. Нужен Python 3.9 или новее. Сборка и установка пакетов не требуются.
+2. Выполните команду для своей системы. Оставьте окно открытым.
+
+**Windows.** В адресной строке папки наберите `powershell`, нажмите Enter. Проверьте `py -3 --version`. Если команда недоступна, установите Python 3 с официального сайта и заново откройте PowerShell.
+
+```powershell
+py -3 -m http.server 18744 --bind localhost
+```
+
+**macOS.** Откройте Терминал, введите `cd `, перетащите папку проекта в окно и нажмите Enter. Проверьте `python3 --version`. Если Python отсутствует, установите Python 3 для macOS.
+
+**Linux.** Выберите «Открыть в терминале» в папке проекта. Проверьте `python3 --version`. При необходимости установите Python 3 через менеджер пакетов.
+
+Команда для macOS и Linux
+
+```sh
+python3 -m http.server 18744 --bind localhost
+```
+
+3. Откройте localhost:18744 в браузере. Для остановки нажмите Ctrl+C в терминале.
+
+## Docker
+
+Установите и запустите Docker Desktop или Docker Engine с Compose v2. Откройте терминал в папке проекта, как описано выше. Для этих команд в Windows замените `python3` на `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Откройте localhost:18745. При первой сборке Docker может скачать образ nginx. Скрипт публикует порт только на этом компьютере. После изменений повторите команду запуска. Чтобы убрать контейнер, выполните
+
+```sh
+python3 docker.py down
+```
+
+## Свои данные
+
+Измените четыре JSON-файла в папке `data`. В описании формата есть пример станции и формулы расчёта. Чтобы проверить результат, перезагрузите страницу при работающем сервере. Выбрать станцию можно нажатием, клавишами Tab и Enter или в списке на вкладке «Поездка».
+
+## Частые вопросы
+
+**Как открыть без сети?** Дождитесь первой полной загрузки и активации service worker. Отключите сеть и снова откройте тот же адрес в том же браузере. Для проверки локальной копии можно также остановить сервер. Сохранится последняя загруженная версия.
+
+**Как установить на телефон?** Разместите статические файлы на своём HTTPS-хостинге, откройте страницу на телефоне. В меню браузера выберите «Установить приложение» или «На экран Домой». Адрес localhost действует на том устройстве, где запущен сервер.
+
+**Почему пусто после двойного щелчка по HTML?** Загрузка модулей и данных требует HTTP. Используйте команду запуска выше.
+
+**Как проверить изменения?** В корне проекта выполните `node --test` (Node.js 22 или новее). Тесты работают без сети и дополнительных пакетов.
+
+Лицензия: MIT, © Canada One.
+
+
+## Кадры экрана
+
+Транспорт · 390
+
+Транспорт · 1440
+
+
+Русский · English
+
+# Свой город
+
+Все четыре файла в `data/` локальные. Сохраните их в UTF-8. Используйте короткие названия для обеих языковых версий. Меняйте ссылки на станции одновременно в линиях, квартирах и начальном состоянии в `app.js` (поля `station`, `from`, `to`, `work`). После изменений проверьте подписи на экране телефона и обновите тесты для своей сети.
+
+## network.json
+
+```json
+{"id":"ab","ru":"Клён","en":"Maple","x":220,"y":240,"zone":1,"label":"topLeft"}
+```
+
+- `stations[]` — уникальный строковый `id`, названия `ru` и `en`, целая тарифная зона `zone`. Координаты SVG от левого верхнего угла, ширина 640, высота 540. Позиции подписи `top`, `bottom`, `left`, `right`, `topLeft`, `topRight`.
+- `lines[]` — уникальный `id`, названия, цвет `color` в формате #RRGGBB. Массив `stops` содержит идентификаторы станций по порядку, без повторений. В `minutes` для каждой пары соседей укажите целое число минут больше нуля. Так, для трёх станций нужны два числа. Направления равноправны. Все станции должны быть связаны. Общий идентификатор станции на двух линиях обозначает пересадку.
+- Алгоритм Дейкстры хранит станцию и последнюю линию. Для быстрого пути он сравнивает время, при равенстве — пересадки. Второй вариант меняет порядок критериев.
+
+## fares.json
+
+| Поле | Единицы и назначение |
+| --- | --- |
+| `baseCents` | Билет в центах |
+| `perZoneCents` | Доплата за единицу разницы зон |
+| `walkMinutes` | Пешком на каждом конце |
+| `transferMinutes` | Минут на пересадку |
+| `carCentsPerKm` | Центов на километр |
+| `parkingCents` | Парковка один раз |
+| `weeksPerMonth` | Среднее число недель |
+
+Цена билета равна базовой плюс модуль разницы зон отправления и прибытия, умноженный на доплату. Пересадки бесплатны. Если жильё рядом с рабочей станцией, остаются две пешие части пути без билета. Все значения неотрицательные, время и центы задаются целыми числами.
+
+## roads.json
+
+Для каждого элемента `roads[]` задайте названия, путь SVG `path` и 24 индекса `levels` с полуночи. Уровни 0, 1, 2 означают свободное движение, плотный поток и пробки. Массив `multipliers` даёт три положительных множителя длительности. Длина поездки в километрах равна сумме модулей разностей координат, делённой на `unitsPerKm`. Задайте положительные `unitsPerKm` и `minutesPerKm`, целое время парковки `parkingMinutes` от нуля.
+
+Это оценка по всему городу. На каждой минуте модель учитывает средний множитель всех дорог за текущий час. Для прибытия к сроку расчёт идёт назад от начала парковки, затем вперёд от найденного времени выезда.
+
+## rentals.json
+
+Массив квартир. Для каждой укажите `ru`, `en`, идентификатор станции `station` и месячную аренду `rent` в целых канадских долларах. Проезд за месяц в центах равен цене билета × 2 × число дней в неделю × `weeksPerMonth`, с округлением в конце. Время в день равно удвоенному времени быстрого пути.
+

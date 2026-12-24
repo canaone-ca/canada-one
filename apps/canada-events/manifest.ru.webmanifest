@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Афиша · Canada One",
+  "short_name": "Афиша",
+  "lang": "ru",
+  "start_url": "./?lang=ru",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#C8102E",
+  "description": "Концерты, сцена, искусство и семейные выходные.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

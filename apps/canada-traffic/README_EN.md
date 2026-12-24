@@ -1,3 +1,5 @@
+[Русский](README.md) · [English](README_EN.md)
+
 # Canada One · Traffic
 
 [Русский](README.md) · [Canada One](https://canaone.ca/) · [All screens](docs/screenshots/)
@@ -8,7 +10,7 @@ Looking for a home near work or school? Select your station and the number of co
 
 **Demo data.** All 22 stations, three lines, roads, homes and prices are fictional. Use the example to explore route planning and build your own interactive network. Costs are in Canadian dollars. The model assumes continuous train service with no waiting time.
 
-![Metro map and road traffic](docs/screenshots/en-1440-now.png)
+
 
 [Trip](docs/screenshots/en-390-trip.png) · [Rent and commute](docs/screenshots/en-390-rent.png) · [Help](docs/screenshots/en-390-help.png)
 
@@ -64,3 +66,10 @@ Edit the four JSON files under `data`. See [field definitions and formulas](docs
 **How do I check changes?** Run `node --test` in the project folder with Node.js 22 or later. Tests require no network connection or extra packages.
 
 License: [MIT](LICENSE), © Canada One.
+
+
+## Screenshots
+
+![Traffic · 390](art/en-390.png)
+
+![Traffic · 1440](art/en-1440.png)

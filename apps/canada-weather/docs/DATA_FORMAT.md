@@ -1,29 +1,23 @@
-# Данные о погоде / Weather data
+[Русский](DATA_FORMAT.md) · [English](DATA_FORMAT_EN.md)
 
-[Полный пример / Full example](../data/weather.json)
+# Данные о погоде
 
-Путь задаётся относительно папки приложения. Можно заменить файл или указать свой адрес в `config.json`. Для другого домена используйте HTTPS и разрешите чтение через CORS. При изменении адреса откройте страницу с сетью и дождитесь загрузки. Никаких секретов в статических файлах.
+[Полный пример](../data/weather.json). Путь в `config.json` считается от папки приложения: `{"url":"./data/weather.json"}`. Замените файл или задайте адрес своего JSON. Для другого домена используйте HTTPS и разрешите CORS. После изменения откройте страницу с сетью и дождитесь загрузки. Секреты в статические файлы не помещайте.
 
-Paths resolve from the app folder. Replace the sample or set your JSON address in `config.json`. For another domain use HTTPS and enable CORS. After changing the address, reload online and wait for the data. Keep secrets out of static files.
+| Поле | Требование |
+|---|---|
+| `date` | Местная дата ГГГГ-ММ-ДД |
+| `hour` | Местный час 0–23 |
+| `cities` | Все шесть ключей городов из примера |
+| `cities.*.wind` | Целое 0–300 км/ч |
+| `cities.*.humidity` | Целое 0–100 % |
+| `cities.*.hourly` | 24 записи подряд с текущего часа |
+| `hourly[].temp` | Целое от −70 до 60 °C |
+| `hourly[].pop` | Целое 0–100 % |
+| `cities.*.week` | Семь дней подряд с сегодняшнего |
+| `week[].low`, `week[].high` | Целые в том же диапазоне; минимум ≤ максимум |
+| `sky` | В каждой записи часа и дня: `clear`, `cloud`, `rain`, `snow` |
 
-```json
-{"url":"./data/weather.json"}
-```
+Первая температура входит в диапазон первого дня. Предупреждения строятся из первого часа и скорости ветра. Все города используют одинаковое местное показание часов. Числа и коды состояния не требуют перевода: их подписи берутся из словаря RU/EN, в том числе названия городов. Новые подписи добавляйте на обоих языках. После изменения оболочки увеличьте версию кэша в `sw.js`.
 
-| Поле / Field | Описание | Definition |
-|---|---|---|
-| date | Местная дата ГГГГ-ММ-ДД | Local date YYYY-MM-DD |
-| hour | Местный час 0–23 | Local hour 0–23 |
-| cities | Объект со всеми шестью ключами из примера | Object with all six city keys from the example |
-| cities.*.wind | Ветер 0–300 км/ч | Wind 0–300 km/h |
-| cities.*.humidity | Влажность 0–100 % | Humidity 0–100% |
-| cities.*.hourly | 24 записи подряд с текущего часа | 24 entries starting at the current hour |
-| hourly[].temp | Температура от −70 до 60 °C | Temperature from −70 to 60 °C |
-| hourly[].pop | Вероятность осадков 0–100 % | Chance of precipitation 0–100% |
-| cities.*.week | Семь дней подряд с сегодняшнего | Seven days starting today |
-| week[].low, week[].high | Минимум и максимум в том же диапазоне | Low and high in the same temperature range |
-| sky | В каждой записи часа и дня | Required on each hour and day |
-
-Все числа целые. Минимум ≤ максимум. Первая температура входит в диапазон первого дня. `sky` принимает `clear` (ясно), `cloud` (облачно), `rain` (дождь) или `snow` (снег). Приложение само строит предупреждения из первого часа и скорости ветра. Все города используют одинаковые показания местных часов.
-
-All numbers are integers. Low ≤ high. The first temperature falls within the first day's range. Choose `clear`, `cloud`, `rain` or `snow` for `sky`. Alerts derive from the first hour and wind speed. Each city uses the same local clock reading.
+Каждый объект `cities.*` также содержит строки `ru` и `en` — названия города для переключателя. Числовые записи прогноза и коды `sky` остаются общими для двух языков.

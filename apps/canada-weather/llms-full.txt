@@ -1,0 +1,231 @@
+[Русский](llms_ru.txt) · [English](llms.txt)
+
+# Canada One · Weather
+
+> Forecasts, alerts and clothing for the weather.
+
+This standalone application includes a Russian and English interface, local sample data and offline support. It is a demonstration, not a live service.
+
+- [User guide](README_EN.md)
+- [Data format](docs/DATA_FORMAT_EN.md)
+- [Contributor guide](AGENTS_EN.md)
+- [Changelog](CHANGELOG_EN.md)
+
+The application uses MIT © Canada One. Settings and saved items stay in this browser. Public hosting requires HTTPS.
+
+
+[Русский](README.md) · [English](README_EN.md)
+
+# Canada One · Weather
+
+[Русский](README.md) · [Canada One](https://canaone.ca/) · [All screens](docs/screenshots/)
+
+What should you wear for a Toronto morning? When will the rain let up in Vancouver? Choose a city, compare the next 24 hours and seven days, then check alerts and clothing tips. Switch between English and Russian, Celsius and Fahrenheit. Your browser remembers your choices.
+
+**Demo data.** All weather for Toronto, Calgary, Vancouver, Montreal, Ottawa and Edmonton is fictional. Use the project to explore progressive web apps or build your own forecast viewer. Check official forecasts for real trips.
+
+
+
+[Hourly](docs/screenshots/en-390-hourly.png) · [Week](docs/screenshots/en-390-week.png) · [Alerts](docs/screenshots/en-390-alerts.png) · [What to wear](docs/screenshots/en-390-wear.png)
+
+## First launch
+
+1. Download and unpack the project. Open the folder containing `index.html`. You need Python 3.9 or later. No build or package installation is required.
+2. Run the command for your system and leave the terminal open.
+
+**Windows.** Type `powershell` in the folder address bar and press Enter. Check `py -3 --version`. If unavailable, install Python 3 from its official website and reopen PowerShell.
+
+```powershell
+py -3 -m http.server 18734 --bind localhost
+```
+
+**macOS.** Open Terminal, type `cd `, drag the folder into the window and press Enter. Check `python3 --version`. Install Python 3 for macOS if needed.
+
+**Linux.** Right-click inside the folder and choose Open in Terminal. Check `python3 --version`. Install Python 3 through your package manager if needed.
+
+Run this on macOS and Linux
+
+```sh
+python3 -m http.server 18734 --bind localhost
+```
+
+3. Visit [localhost:18734](http://localhost:18734/). Choose EN in the header. Press Ctrl+C in the terminal to stop.
+
+## Docker
+
+Install and start Docker Desktop or Docker Engine with Compose v2. Open a terminal in the project folder as above. On Windows replace `python3` with `py -3` in both commands.
+
+```sh
+python3 docker.py up
+```
+
+Visit [localhost:18735](http://localhost:18735/). Docker may download the nginx image on the first build. The script publishes the port on this computer only. Repeat the launch command after editing files. To remove the container, run
+
+```sh
+python3 docker.py down
+```
+
+## Bring your own data
+
+Edit `data/weather.json` or set `url` in `config.json` to your own JSON address. See [field definitions and an example](docs/DATA_FORMAT.md). To use live forecasts, provide your own adapter that serves the same JSON format. This package includes a local sample only.
+
+## FAQ
+
+**How do I use it offline?** Wait for the first page load and service worker activation. Disconnect and reopen the same address in the same browser. You can also stop the local server to test the cached version.
+
+**How do I install it on my phone?** Host the static files on your own HTTPS site. Open it on your phone and choose Install app or Add to Home Screen in the browser menu. Localhost works on the device running the server.
+
+**Why is the page empty when I double-click the HTML file?** Module and data loading require HTTP. Start the server as shown above.
+
+**How do I check changes?** Run `node --test` in the project folder with Node.js 22 or later. Tests require no network connection or extra packages.
+
+License: [MIT](LICENSE), © Canada One.
+
+
+## Screenshots
+
+![Weather · 390](art/en-390.png)
+
+![Weather · 1440](art/en-1440.png)
+
+
+[Русский](DATA_FORMAT.md) · [English](DATA_FORMAT_EN.md)
+
+# Weather data
+
+[Full sample](../data/weather.json). Paths in `config.json` resolve from the application folder: `{"url":"./data/weather.json"}`. Replace the sample or set your JSON address. Cross-origin hosting requires HTTPS and CORS. Reload online and wait for data after a change. Keep secrets out of static files.
+
+| Field | Requirement |
+|---|---|
+| `date` | Local date YYYY-MM-DD |
+| `hour` | Local hour 0–23 |
+| `cities` | All six city keys from the sample |
+| `cities.*.wind` | Integer 0–300 km/h |
+| `cities.*.humidity` | Integer 0–100% |
+| `cities.*.hourly` | 24 consecutive entries starting at the current hour |
+| `hourly[].temp` | Integer −70 to 60 °C |
+| `hourly[].pop` | Integer 0–100% |
+| `cities.*.week` | Seven consecutive days starting today |
+| `week[].low`, `week[].high` | Integers in the same temperature range; low ≤ high |
+| `sky` | Required on every hour and day: `clear`, `cloud`, `rain`, `snow` |
+
+The first temperature must fall within the first day's range. Alerts derive from the first hour and wind speed. All cities use the same local clock reading. Numbers and condition codes are language-neutral: labels, including city names, come from the RU/EN dictionary. Add new labels in both languages. Bump the cache version in `sw.js` after shell changes.
+
+Each `cities.*` object also has `ru` and `en` strings for city names in the selector. Numeric forecast records and `sky` codes are shared by both languages.
+
+
+[Русский](llms_ru.txt) · [English](llms.txt)
+
+# Canada One · Погода
+
+> Прогноз, предупреждения и одежда по погоде.
+
+Самостоятельное приложение с интерфейсом RU/EN, локальными примерами и офлайн-поддержкой. Это демонстрация, а не работающий с живыми данными сервис.
+
+- [Инструкция](README.md)
+- [Формат данных](docs/DATA_FORMAT.md)
+- [Участие](AGENTS.md)
+- [История изменений](CHANGELOG.md)
+
+Лицензия приложения — MIT © Canada One. Настройки и сохранённое остаются в этом браузере. Для публичного хостинга нужен HTTPS.
+
+
+[Русский](README.md) · [English](README_EN.md)
+
+# Canada One · Погода
+
+[English](README_EN.md) · [Canada One](https://canaone.ca/) · [Все экраны](docs/screenshots/)
+
+Что надеть утром в Торонто и когда в Ванкувере закончится дождь? Выберите город, сравните ближайшие 24 часа и семь дней, откройте предупреждения и совет по одежде. Переключайтесь между русским и английским, градусами Цельсия и Фаренгейта. Браузер запомнит выбор.
+
+**Демо-данные.** Погода в Toronto, Calgary, Vancouver, Montreal, Ottawa и Edmonton выдумана. Пример подойдёт для знакомства с PWA и как основа собственного погодного справочника. Для реальных поездок сверяйтесь с официальным прогнозом.
+
+
+
+[По часам](docs/screenshots/ru-390-hourly.png) · [Неделя](docs/screenshots/ru-390-week.png) · [Предупреждения](docs/screenshots/ru-390-alerts.png) · [Что надеть](docs/screenshots/ru-390-wear.png)
+
+## Первый запуск
+
+1. Скачайте проект и распакуйте архив. Откройте папку, где лежит `index.html`. Нужен Python 3.9 или новее. Сборка и установка пакетов не требуются.
+2. Выполните команду для своей системы. Оставьте окно открытым.
+
+**Windows.** В адресной строке папки наберите `powershell`, нажмите Enter. Проверьте `py -3 --version`. Если команда недоступна, установите Python 3 с официального сайта и заново откройте PowerShell.
+
+```powershell
+py -3 -m http.server 18734 --bind localhost
+```
+
+**macOS.** Откройте Терминал, введите `cd `, перетащите папку проекта в окно и нажмите Enter. Проверьте `python3 --version`. Если Python отсутствует, установите Python 3 для macOS.
+
+**Linux.** Выберите «Открыть в терминале» в папке проекта. Проверьте `python3 --version`. При необходимости установите Python 3 через менеджер пакетов.
+
+Команда для macOS и Linux
+
+```sh
+python3 -m http.server 18734 --bind localhost
+```
+
+3. Откройте [localhost:18734](http://localhost:18734/) в браузере. Для остановки нажмите Ctrl+C в терминале.
+
+## Docker
+
+Установите и запустите Docker Desktop или Docker Engine с Compose v2. Откройте терминал в папке проекта, как описано выше. Для этих команд в Windows замените `python3` на `py -3`.
+
+```sh
+python3 docker.py up
+```
+
+Откройте [localhost:18735](http://localhost:18735/). При первой сборке Docker может скачать образ nginx. Скрипт публикует порт только на этом компьютере. После изменений повторите команду запуска. Чтобы убрать контейнер, выполните
+
+```sh
+python3 docker.py down
+```
+
+## Свои данные
+
+Измените `data/weather.json` или задайте в `config.json` поле `url` с адресом своего JSON. [Описание полей и пример](docs/DATA_FORMAT.md). Для живого прогноза подготовьте преобразователь на своей стороне, который отдаёт JSON такого же формата. В комплекте только локальный пример.
+
+## Частые вопросы
+
+**Как открыть без сети?** Дождитесь первой полной загрузки и активации service worker. Отключите сеть и снова откройте тот же адрес в том же браузере. Для проверки локальной копии можно также остановить сервер. Сохранится последняя загруженная версия.
+
+**Как установить на телефон?** Разместите статические файлы на своём HTTPS-хостинге, откройте страницу на телефоне. В меню браузера выберите «Установить приложение» или «На экран Домой». Адрес localhost действует на том устройстве, где запущен сервер.
+
+**Почему пусто после двойного щелчка по HTML?** Загрузка модулей и данных требует HTTP. Используйте команду запуска выше.
+
+**Как проверить изменения?** В корне проекта выполните `node --test` (Node.js 22 или новее). Тесты работают без сети и дополнительных пакетов.
+
+Лицензия: [MIT](LICENSE), © Canada One.
+
+
+## Кадры экрана
+
+![Погода · 390](art/ru-390.png)
+
+![Погода · 1440](art/ru-1440.png)
+
+
+[Русский](DATA_FORMAT.md) · [English](DATA_FORMAT_EN.md)
+
+# Данные о погоде
+
+[Полный пример](../data/weather.json). Путь в `config.json` считается от папки приложения: `{"url":"./data/weather.json"}`. Замените файл или задайте адрес своего JSON. Для другого домена используйте HTTPS и разрешите CORS. После изменения откройте страницу с сетью и дождитесь загрузки. Секреты в статические файлы не помещайте.
+
+| Поле | Требование |
+|---|---|
+| `date` | Местная дата ГГГГ-ММ-ДД |
+| `hour` | Местный час 0–23 |
+| `cities` | Все шесть ключей городов из примера |
+| `cities.*.wind` | Целое 0–300 км/ч |
+| `cities.*.humidity` | Целое 0–100 % |
+| `cities.*.hourly` | 24 записи подряд с текущего часа |
+| `hourly[].temp` | Целое от −70 до 60 °C |
+| `hourly[].pop` | Целое 0–100 % |
+| `cities.*.week` | Семь дней подряд с сегодняшнего |
+| `week[].low`, `week[].high` | Целые в том же диапазоне; минимум ≤ максимум |
+| `sky` | В каждой записи часа и дня: `clear`, `cloud`, `rain`, `snow` |
+
+Первая температура входит в диапазон первого дня. Предупреждения строятся из первого часа и скорости ветра. Все города используют одинаковое местное показание часов. Числа и коды состояния не требуют перевода: их подписи берутся из словаря RU/EN, в том числе названия городов. Новые подписи добавляйте на обоих языках. После изменения оболочки увеличьте версию кэша в `sw.js`.
+
+Каждый объект `cities.*` также содержит строки `ru` и `en` — названия города для переключателя. Числовые записи прогноза и коды `sky` остаются общими для двух языков.
+
