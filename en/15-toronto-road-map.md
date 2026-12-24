@@ -2,7 +2,7 @@
 
 Open the [Toronto road map](https://canaone.ca/en/toronto/probki/) to see when to leave home, how much the trip costs and what is happening along your route. The screenshots show examples. Check the times, fares and alerts again before you go.
 
-Video guide: coming soon
+Video guide: [watch on YouTube](https://youtu.be/LsD3dI9nVEg)
 
 ## 1. Choose what you need
 

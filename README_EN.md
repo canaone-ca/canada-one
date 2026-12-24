@@ -12,6 +12,14 @@ This page explains what the site is for, what it can do and which buttons to pre
 
 [Инструкция на русском (PDF)](downloads/Canada-One-instruktsiya.pdf?raw=true) · All files at once: the green **Code** button at the top of the page → **Download ZIP**. No GitHub account needed.
 
+## Video guide: Toronto road map
+
+[![How to use the Toronto road map — video](images/probki-video-en.png)](https://youtu.be/LsD3dI9nVEg)
+
+Plan a trip, check road closures and cameras before you leave. [Open the map](https://canaone.ca/en/toronto/probki/) · step by step — [Toronto road map](en/15-toronto-road-map.md).
+
+Short version — [Shorts](https://youtube.com/shorts/njPnJ9Bk-Zo) · all video guides — [playlist "How to use Canada One"](https://www.youtube.com/playlist?list=PLCbx2kI2X7A4).
+
 ## What do you need to do?
 
 | Task | Guide |

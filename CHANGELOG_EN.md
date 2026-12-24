@@ -4,6 +4,7 @@
 
 ## 1.1.0 — 2026-12-24
 
+- Added a video guide to the Toronto road map (RU/EN).
 - Nine standalone applications with RU/EN interfaces and demo text.
 - Paired instructions, data formats, contributor guides, trademark notices and AI descriptions.
 - Language-specific manifests and RU/EN screenshots at 390 and 1440 pixels.

@@ -12,6 +12,14 @@
 
 [Guide in English (PDF)](downloads/Canada-One-guide.pdf?raw=true) · Все файлы сразу: зелёная кнопка **Code** вверху страницы → **Download ZIP**. Регистрация на GitHub для этого не нужна.
 
+## Видеоинструкция: карта дорог Торонто
+
+[![Как пользоваться картой дорог Торонто — видео](images/probki-video.png)](https://youtu.be/NjdiUk23xqQ)
+
+Как рассчитать поездку, проверить перекрытия и камеры перед выходом. [Открыть карту](https://canaone.ca/toronto/probki/) · текстом — [Карта дорог Торонто](ru/15-karta-dorog-toronto.md).
+
+Коротко — [Shorts](https://youtube.com/shorts/ePTi9cAoGDg) · все видеоинструкции — [плейлист «Как пользоваться Canada One»](https://www.youtube.com/playlist?list=PLBYhoWO4u56s).
+
 ## Что вам нужно сделать?
 
 | Задача | Инструкция |
