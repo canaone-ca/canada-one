@@ -1,6 +1,6 @@
 # Canada One — how to use the portal
 
-**[▶ Try the apps in your browser](https://canaone-ca.github.io/canada-one/?lang=en)**: no install, no sign-in, sample data.
+**[▶ Try the apps in your browser](https://canaone.ca/demo/?lang=en)**: no install, no sign-in, sample data.
 
 **Canada One** ([canaone.ca](https://canaone.ca/en/)) is a free portal about life in Canada for Russian speakers: classifieds, jobs, housing, news, events, city guides and step-by-step help for newcomers.
 
