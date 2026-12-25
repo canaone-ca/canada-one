@@ -42,6 +42,11 @@ Short version — [Shorts](https://youtube.com/shorts/njPnJ9Bk-Zo) · all video 
 | Jump to a section | [Site map](en/13-site-map.md) |
 | Get a quick answer | [Questions and answers](en/14-faq.md) |
 
+## Other open tools
+
+- **[Express Entry CRS calculator](https://github.com/canaone-ca/express-entry-crs-calculator)**: runs in the browser and sends nothing to a server. [Try it](https://canaone.ca/demo/crs/).
+- **[cityguide-mcp](https://github.com/canaone-ca/cityguide-mcp)**: for developers and site owners. It lets AI assistants answer from your own city guide, with a link to the page.
+
 ## Who it is for
 
 - **People who have just arrived or plan to move.** Documents, health care, housing, work and first steps, in order and in plain language.
