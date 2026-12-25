@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canada One mini apps: live demos</title>
+<meta name="description" content="Nine small open-source web apps for newcomers to Canada, in English and Russian. Open in the browser, no install, no sign-in.">
+<link rel="icon" href="apps/canada-weather/icon.svg">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f9;--fg:#17202b;--mut:#56616e;--card:#fff;--line:#dde2e8;--red:#c8102e}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--fg:#eef1f5;--mut:#a9b3bf;--card:#1b2129;--line:#2f3843;--red:#ff7285}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1120px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:28px 0 10px}p{color:var(--mut);max-width:62ch;margin:0 0 14px}
+a{color:var(--red)}button{font:inherit;min-width:48px;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--red);font-weight:700}
+ul{list-style:none;padding:0;margin:26px 0;display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none}
+.card:hover,.card:focus-visible{border-color:var(--red);outline:2px solid var(--red);outline-offset:-1px}
+.card img{display:block;width:100%;height:250px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.t{display:block;padding:14px 16px 18px}.t b{display:block;font-size:20px}.t span{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;display:flex;flex-wrap:wrap;gap:8px 22px}
+</style>
+</head>
+<body><div class="w">
+<header><strong>Canada One</strong><div role="group" aria-label="Language"><button id="en" lang="en" aria-pressed="true">EN</button> <button id="ru" lang="ru" aria-pressed="false">RU</button></div></header>
+<main>
+<h1 data-ru="Девять мини-приложений для жизни в Канаде">Nine mini apps for life in Canada</h1>
+<p data-ru="Откройте любое прямо в браузере: без установки и регистрации. Каждое работает на телефоне и без интернета после первой загрузки.">Open any of them in your browser: no install, no sign-in. Each works on a phone, and offline after the first load.</p>
+<p data-ru="Это демонстрация: погода, дороги, события и объявления здесь – примеры, а не живые данные. Живые данные – на canaone.ca.">This is a demo: weather, traffic, events and listings here are sample data, not live. Live data is on canaone.ca.</p>
+<ul>
+<li><a class="card" href="apps/canada-newcomer/?lang=en" data-app="canada-newcomer">
+<img loading="lazy" src="apps/canada-newcomer/docs/screenshots/en-390-progress.png" data-shot="canada-newcomer/docs/screenshots/%-390-progress.png" alt="">
+<span class="t"><b data-ru="Первые шаги">New to Canada</b><span data-ru="Выберите провинцию и отмечайте первые дела после приезда.">Pick your province and check off the first tasks after arrival.</span></span></a></li>
+<li><a class="card" href="apps/canada-health/?lang=en" data-app="canada-health">
+<img loading="lazy" src="apps/canada-health/docs/screenshots/en-390-guide.png" data-shot="canada-health/docs/screenshots/%-390-guide.png" alt="">
+<span class="t"><b data-ru="Врач и аптека">Health</b><span data-ru="Куда обратиться за помощью и что сказать по телефону.">Find where to get care and prepare for a phone call.</span></span></a></li>
+<li><a class="card" href="apps/canada-social/?lang=en" data-app="canada-social">
+<img loading="lazy" src="apps/canada-social/docs/screenshots/en-390-now.png" data-shot="canada-social/docs/screenshots/%-390-now.png" alt="">
+<span class="t"><b data-ru="Программы помощи">Find support</b><span data-ru="Ответьте на вопросы – получите программу и список документов.">Answer a few questions, get a program and a document checklist.</span></span></a></li>
+<li><a class="card" href="apps/canada-traffic/?lang=en" data-app="canada-traffic">
+<img loading="lazy" src="apps/canada-traffic/docs/screenshots/en-390-now.png" data-shot="canada-traffic/docs/screenshots/%-390-now.png" alt="">
+<span class="t"><b data-ru="Дорога">Traffic</b><span data-ru="Сравните время в пути на машине и метро.">Compare travel times by car and subway.</span></span></a></li>
+<li><a class="card" href="apps/canada-weather/?lang=en" data-app="canada-weather">
+<img loading="lazy" src="apps/canada-weather/docs/screenshots/en-390-week.png" data-shot="canada-weather/docs/screenshots/%-390-week.png" alt="">
+<span class="t"><b data-ru="Погода">Weather</b><span data-ru="Прогноз на неделю и как одеться.">Weekly forecast and what to wear.</span></span></a></li>
+<li><a class="card" href="apps/canada-news/?lang=en" data-app="canada-news">
+<img loading="lazy" src="apps/canada-news/docs/screenshots/en-390-feed.png" data-shot="canada-news/docs/screenshots/%-390-feed.png" alt="">
+<span class="t"><b data-ru="Новости">News</b><span data-ru="Сохраняйте статьи и читайте без интернета.">Save articles and read them offline.</span></span></a></li>
+<li><a class="card" href="apps/canada-events/?lang=en" data-app="canada-events">
+<img loading="lazy" src="apps/canada-events/docs/screenshots/en-390-list.png" data-shot="canada-events/docs/screenshots/%-390-list.png" alt="">
+<span class="t"><b data-ru="Афиша">Events</b><span data-ru="Выберите событие и добавьте в календарь.">Pick an event and add it to your calendar.</span></span></a></li>
+<li><a class="card" href="apps/canada-directory/?lang=en" data-app="canada-directory">
+<img loading="lazy" src="apps/canada-directory/docs/screenshots/en-390-list.png" data-shot="canada-directory/docs/screenshots/%-390-list.png" alt="">
+<span class="t"><b data-ru="Каталог компаний">Business directory</b><span data-ru="Найдите услуги на своём языке.">Find services in your language.</span></span></a></li>
+<li><a class="card" href="apps/canada-classifieds/?lang=en" data-app="canada-classifieds">
+<img loading="lazy" src="apps/canada-classifieds/docs/screenshots/en-390-home.png" data-shot="canada-classifieds/docs/screenshots/%-390-home.png" alt="">
+<span class="t"><b data-ru="Объявления">Classifieds</b><span data-ru="Отбор объявлений по городу и цене.">Filter listings by city and price.</span></span></a></li>
+</ul>
+</main>
+<footer><a href="https://github.com/canaone-ca/canada-one" data-ru="Код и инструкции на GitHub">Code and guides on GitHub</a><a href="https://canaone.ca/en/" id="site">canaone.ca</a></footer>
+</div>
+<script>
+(function(){
+var els=[].slice.call(document.querySelectorAll('[data-ru]'));els.forEach(function(e){e.dataset.en=e.textContent});
+var T={en:document.title,ru:'Мини-приложения Canada One: живой показ'};
+function set(l){document.documentElement.lang=l;document.title=T[l];
+els.forEach(function(e){e.textContent=e.dataset[l]});
+document.querySelectorAll('[data-app]').forEach(function(a){a.href='apps/'+a.dataset.app+'/?lang='+l});
+document.querySelectorAll('[data-shot]').forEach(function(i){i.src='apps/'+i.dataset.shot.replace('%',l)});
+document.getElementById('site').href='https://canaone.ca/'+(l=='en'?'en/':'');
+['en','ru'].forEach(function(x){document.getElementById(x).setAttribute('aria-pressed',x==l)})}
+['en','ru'].forEach(function(x){document.getElementById(x).onclick=function(){set(x);history.replaceState(null,'','?lang='+x)}});
+if(new URLSearchParams(location.search).get('lang')=='ru')set('ru');
+})();
+</script>
+</body></html>

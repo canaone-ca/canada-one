@@ -2,6 +2,8 @@
 
 # Canada One mini apps
 
+**[▶ Live demo of all nine apps](https://canaone-ca.github.io/canada-one/?lang=en)**
+
 Each app runs independently and supports English and Russian. The apps use demo data.
 
 ## Download and run one app
