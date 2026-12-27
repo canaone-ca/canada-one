@@ -1,110 +1,118 @@
-# Canada One — как пользоваться порталом
+![Canada One](assets/banner.png)
 
-**[▶ Открыть приложения в браузере](https://canaone.ca/demo/?lang=ru)**: без установки и регистрации, на учебных данных.
+# Canada One · Guides and mini apps
 
-**Canada One** ([canaone.ca](https://canaone.ca/)) — бесплатный портал о жизни в Канаде на русском языке: объявления, работа, жильё, новости, афиша, справочники и пошаговые инструкции для новичков.
+Plan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian.
 
-Здесь собраны простые инструкции: что это за сайт, чем он поможет и что нажимать. Технические знания не нужны.
+**[Try the nine mini apps](https://canaone.ca/demo/?lang=en)** · [Читать по-русски](README_RU.md) · [Visit Canada One](https://canaone.ca/en/)
 
-[Read this in English](README_EN.md)
+[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) [![Release v1.1](https://img.shields.io/badge/Release-v1.1-0E3B3B)](https://github.com/canaone-ca/canada-one/releases/tag/v1.1)
 
-## Скачать всё одним файлом
+![Canada One mini apps in the browser](assets/demo.png)
 
-**[Скачать инструкцию (PDF, русский)](downloads/Canada-One-instruktsiya.pdf?raw=true)** — откроется на телефоне и компьютере, можно распечатать или переслать близким.
+## Quick start
 
-[Guide in English (PDF)](downloads/Canada-One-guide.pdf?raw=true) · Все файлы сразу: зелёная кнопка **Code** вверху страницы → **Download ZIP**. Регистрация на GitHub для этого не нужна.
+1. Open **New to Canada** in the demo and select your province.
+2. Check off a task and watch your progress change. You can try the apps without signing in or installing anything.
+3. For current listings and events, visit [Canada One](https://canaone.ca/en/). The demos use sample data.
 
-## Видеоинструкция: карта дорог Торонто
+## Download everything in one file
 
-[![Как пользоваться картой дорог Торонто — видео](images/probki-video.png)](https://youtu.be/NjdiUk23xqQ)
+**[Download the guide (PDF, English)](downloads/Canada-One-guide.pdf?raw=true)** — opens on a phone or computer; print it or send it to someone who needs it.
 
-Как рассчитать поездку, проверить перекрытия и камеры перед выходом. [Открыть карту](https://canaone.ca/toronto/probki/) · текстом — [Карта дорог Торонто](ru/15-karta-dorog-toronto.md).
+[Инструкция на русском (PDF)](downloads/Canada-One-instruktsiya.pdf?raw=true) · All files at once: the green **Code** button at the top of the page → **Download ZIP**. No GitHub account needed.
 
-Коротко — [Shorts](https://youtube.com/shorts/ePTi9cAoGDg) · все видеоинструкции — [плейлист «Как пользоваться Canada One»](https://www.youtube.com/playlist?list=PLBYhoWO4u56s).
+## Video guide: Toronto road map
 
-## Что вам нужно сделать?
+[![How to use the Toronto road map — video](images/probki-video-en.png)](https://youtu.be/LsD3dI9nVEg)
 
-| Задача | Инструкция |
+Plan a trip, check road closures and cameras before you leave. [Open the map](https://canaone.ca/en/toronto/probki/) · step by step — [Toronto road map](en/15-toronto-road-map.md).
+
+Short version — [Shorts](https://youtube.com/shorts/njPnJ9Bk-Zo) · all video guides — [playlist "How to use Canada One"](https://www.youtube.com/playlist?list=PLCbx2kI2X7A4).
+
+## What do you need to do?
+
+| Task | Guide |
 |---|---|
-| Понять, что это за сайт, и освоиться | [Начать за 5 минут](ru/01-nachat-za-5-minut.md) |
-| Снять квартиру, комнату или бейсмент | [Найти жильё](ru/02-nayti-zhilyo.md) |
-| Найти работу или разместить резюме | [Найти работу](ru/03-nayti-rabotu.md) |
-| Купить вещь или машину, найти мастера | [Купить или найти услугу](ru/04-kupit-ili-nayti-uslugu.md) |
-| Продать, сдать, предложить услугу | [Подать объявление](ru/05-podat-obyavlenie.md) |
-| Исправить или убрать своё объявление | [Изменить или снять объявление](ru/06-izmenit-ili-snyat.md) |
-| Не потерять деньги | [Защититься от мошенников](ru/07-zashchita-ot-moshennikov.md) |
-| Разобраться после переезда | [Первые недели в Канаде](ru/08-pervye-nedeli.md) |
-| Найти врача, аптеку, больницу в Торонто | [Врач и аптека](ru/09-vrach-i-apteka.md) |
-| Узнать про метро, лифты, аэропорт | [Транспорт](ru/10-transport.md) |
-| Рассчитать поездку и проверить дорогу перед выходом | [Карта дорог Торонто](ru/15-karta-dorog-toronto.md) |
-| Следить за новостями и событиями | [Новости, афиша, погода](ru/11-novosti-afisha-pogoda.md) |
-| Рассказать о своём деле | [Бизнесу и специалистам](ru/12-biznesu.md) |
-| Быстро найти нужный раздел | [Карта портала](ru/13-karta-portala.md) |
-| Получить короткий ответ | [Частые вопросы](ru/14-chastye-voprosy.md) |
+| Get to know the site | [Start in 5 minutes](en/01-start.md) |
+| Rent an apartment, room or basement | [Find a place to live](en/02-housing.md) |
+| Find work or say you're looking | [Find a job](en/03-jobs.md) |
+| Buy something or hire someone | [Buy or find a service](en/04-buy-or-hire.md) |
+| Sell, rent out or offer a service | [Post an ad](en/05-post-an-ad.md) |
+| Fix or take down your ad | [Edit or remove an ad](en/06-edit-or-remove.md) |
+| Keep your money safe | [Protect yourself from scams](en/07-avoid-scams.md) |
+| Settle in after moving | [Your first weeks in Canada](en/08-first-weeks.md) |
+| Find a doctor, pharmacy or hospital in Toronto | [Doctors and pharmacies](en/09-health.md) |
+| Check the subway, elevators or airport | [Getting around](en/10-transport.md) |
+| Find out when to leave and check traffic | [Toronto road map](en/15-toronto-road-map.md) |
+| Follow news and events | [News, events, weather](en/11-news-events-weather.md) |
+| Tell people about your business | [For businesses](en/12-business.md) |
+| Jump to a section | [Site map](en/13-site-map.md) |
+| Get a quick answer | [Questions and answers](en/14-faq.md) |
 
-## Другие открытые инструменты
+## Other open tools
 
-- **[Калькулятор баллов Express Entry (CRS)](https://github.com/canaone-ca/express-entry-crs-calculator)**: работает в браузере, данные никуда не отправляет. [Посчитать баллы](https://canaone.ca/demo/crs/).
-- **[cityguide-mcp](https://github.com/canaone-ca/cityguide-mcp)**: для разработчиков и владельцев сайтов. С ним ИИ-помощники отвечают по вашему справочнику города со ссылкой на источник.
+- **[Express Entry CRS calculator](https://github.com/canaone-ca/express-entry-crs-calculator)**: runs in the browser and sends nothing to a server. [Try it](https://canaone.ca/demo/crs/).
+- **[cityguide-mcp](https://github.com/canaone-ca/cityguide-mcp)**: for developers and site owners. It lets AI assistants answer from your own city guide, with a link to the page.
 
-## Для кого портал
+## Who it is for
 
-- **Недавно приехали или собираетесь.** Документы, медицина, жильё, работа и первые шаги — по порядку и на понятном языке.
-- **Давно живёте в Канаде.** Объявления, мастера, события на русском, новости своего города.
-- **Помогаете родителям, друзьям или подопечным.** Скачайте PDF и пройдите нужный раздел вместе.
-- **Ведёте дело или сдаёте жильё.** Объявление размещается бесплатно.
+- **People who have just arrived or plan to move.** Documents, health care, housing, work and first steps, in order and in plain language.
+- **People who have lived in Canada for years.** Ads, trades, events in Russian and local news.
+- **Anyone helping parents, friends or clients.** Download the PDF and go through a section together.
+- **Businesses and landlords.** Posting an ad is free.
 
-## Что умеет Canada One
+## What Canada One can do
 
-- **Объявления:** работа, жильё, авто, вещи, услуги. Можно искать по-русски и по-английски, выбирать город и цену. Фильтры зависят от раздела.
-- **Своё объявление бесплатно,** до 6 фото. Перед публикацией оно проходит проверку.
-- **Каталог** русскоязычных компаний и специалистов.
-- **Справочники** по восьми городам: Торонто, Ванкувер, Монреаль, Калгари, Эдмонтон, Оттава, Виннипег, Галифакс.
-- **Гид по Канаде:** иммиграция, налоги, аренда, медицина, школы, водительские права, банки.
-- **Врачи, аптеки и больницы Торонто** с телефонами и фразой для звонка на английском с переводом.
-- **Метро Торонто:** станции, состояние линий, работа лифтов и что рядом.
-- **Защита от мошенников:** как распознать обман и что делать, если деньги уже ушли.
-- **Новости, афиша на русском, погода, праздники, консульства.**
-- **Для настроения:** гороскопы, таро, нумерология и разбор «Предназначение».
+- **Classifieds:** jobs, housing, cars, items and services. Search in Russian or English; filter by city and price. Filters depend on the category.
+- **Free ads** with up to 6 photos. Every ad is reviewed before it goes live.
+- **A directory** of Russian-speaking businesses and specialists.
+- **City guides** for Toronto, Vancouver, Montreal, Calgary, Edmonton, Ottawa, Winnipeg and Halifax.
+- **A guide to Canada:** immigration, taxes, renting, health care, schools, driver's licences, banks.
+- **Toronto doctors, pharmacies and hospitals** with phone numbers and a short script for your call.
+- **Toronto subway:** stations, line status, elevators and what is nearby.
+- **Scam protection:** how to spot a scam and what to do if the money is already gone.
+- **News, events in Russian, weather, holidays and consulates.**
+- **Just for fun:** horoscopes, tarot and numerology, in Russian.
 
-Сайт есть и на [английском](https://canaone.ca/en/). Часть объявлений и статей там остаётся на русском.
+Not everything is in English yet. Some ads and articles are only in Russian.
 
-## Официальные адреса
+## Contact Canada One
 
 | | |
 |---|---|
-| Сайт | [canaone.ca](https://canaone.ca/) |
-| Помощь | [canaone.ca/pomosh](https://canaone.ca/pomosh/) |
-| Телефон | +1 416 876-7544 |
-| Почта | privacy@canaone.ca |
-| Соцсети | [Instagram](https://www.instagram.com/canada__one/) · [Facebook](https://www.facebook.com/canaone.ca) · [YouTube](https://www.youtube.com/@canaone_ca) |
+| Website | [canaone.ca/en](https://canaone.ca/en/) |
+| Help | [canaone.ca/en/pomosh](https://canaone.ca/en/pomosh/) |
+| Phone | +1 416 876-7544 |
+| Email | privacy@canaone.ca |
+| Social | [Instagram](https://www.instagram.com/canada__one/) · [Facebook](https://www.facebook.com/canaone.ca) · [YouTube](https://www.youtube.com/@canaone_ca) |
 
-> **Осторожно, подделки.** Никому не сообщайте пароль, код из SMS и данные карты, даже если человек представился поддержкой Canada One. Копию этого репозитория может сделать кто угодно, поэтому сверяйте адреса и телефон на самом сайте [canaone.ca](https://canaone.ca/o-proekte/).
+> **Watch out for copies.** Never share your password, SMS codes or card details, even with someone who says they are Canada One support. Anyone can copy this repository, so check addresses and phone numbers on [canaone.ca](https://canaone.ca/en/o-proekte/) itself.
 
-## Об этом репозитории
+## About this repository
 
-Здесь инструкции для людей и девять небольших приложений-примеров. Программного кода самого сайта здесь нет, вопросы и заявки через GitHub не принимаются: пишите на почту или звоните.
+It holds guides for people and nine small demo apps. The website's own source code is not here, and we don't take questions through GitHub: please email or call.
 
-Инструкции сверены с сайтом **23 декабря 2026 года**. Если кнопка на сайте называется иначе, верьте сайту.
+The guides were checked against the site on **December 23, 2026**. If a button on the site has a different name, trust the site.
 
-Тексты можно копировать, печатать и переводить по [лицензии CC BY 4.0](LICENSE): укажите Canada One и canaone.ca как источник, дайте ссылку на лицензию и отметьте, если что-то изменили. Название, логотип и картинки в лицензию не входят, но PDF целиком можно пересылать и печатать без изменений: [подробнее](TRADEMARK.md).
+You may copy, print and translate the text under the [CC BY 4.0 licence](LICENSE): credit Canada One and canaone.ca, link to the licence and say if you changed anything. The name, logo and pictures are not included, but you may share and print the whole PDF unchanged: [details](TRADEMARK_EN.md).
 
-## Мини-приложения
+## Mini apps
 
-Откройте терминал в папке приложения и выполните команду из таблицы. [Как скачать одно приложение и проверить его без интернета](apps/README.md).
+Run the command in a terminal in the app folder. [Download one app and test it offline](apps/README_EN.md).
 
-| Экран | Папка приложения | Что можно сделать | Запуск с Python 3 |
-| --- | --- | --- | --- |
-| [<img src="apps/canada-traffic/docs/screenshots/ru-390-now.png" width="64" alt="Дороги сейчас">](apps/canada-traffic/docs/screenshots/ru-390-now.png) | [Транспорт](apps/canada-traffic/) | Сравните поездки на машине и метро. | `python3 -m http.server 18744 --bind localhost` |
-| [<img src="apps/canada-classifieds/docs/screenshots/ru-390-home.png" width="64" alt="Поиск объявлений">](apps/canada-classifieds/docs/screenshots/ru-390-home.png) | [Объявления](apps/canada-classifieds/) | Отберите объявления по городу и цене. | `python3 -m http.server 18774 --bind localhost` |
-| [<img src="apps/canada-news/docs/screenshots/ru-390-saved.png" width="64" alt="Сохранённые статьи">](apps/canada-news/docs/screenshots/ru-390-saved.png) | [Новости](apps/canada-news/) | Сохраните статьи для чтения без интернета. | `python3 -m http.server 18754 --bind localhost` |
-| [<img src="apps/canada-events/docs/screenshots/ru-390-detail.png" width="64" alt="Карточка события">](apps/canada-events/docs/screenshots/ru-390-detail.png) | [Афиша](apps/canada-events/) | Выберите событие и добавьте его в календарь. | `python3 -m http.server 18784 --bind localhost` |
-| [<img src="apps/canada-weather/docs/screenshots/ru-390-week.png" width="64" alt="Прогноз на неделю">](apps/canada-weather/docs/screenshots/ru-390-week.png) | [Погода](apps/canada-weather/) | Посмотрите прогноз на неделю и решите, что надеть. | `python3 -m http.server 18734 --bind localhost` |
-| [<img src="apps/canada-social/docs/screenshots/ru-390-now.png" width="64" alt="Подбор программы">](apps/canada-social/docs/screenshots/ru-390-now.png) | [Подбор помощи](apps/canada-social/) | Подберите программу помощи и распечатайте список документов. | `python3 -m http.server 18764 --bind localhost` |
-| [<img src="apps/canada-directory/docs/screenshots/ru-390-favorites.png" width="64" alt="Избранные компании">](apps/canada-directory/docs/screenshots/ru-390-favorites.png) | [Компании и специалисты](apps/canada-directory/) | Найдите услугу на своём языке и сохраните контакт. | `python3 -m http.server 18794 --bind localhost` |
-| [<img src="apps/canada-newcomer/docs/screenshots/ru-390-progress.png" width="64" alt="Выполненные шаги">](apps/canada-newcomer/docs/screenshots/ru-390-progress.png) | [Первые шаги в Канаде](apps/canada-newcomer/) | Выберите провинцию и отмечайте выполненные шаги. | `python3 -m http.server 18804 --bind localhost` |
-| [<img src="apps/canada-health/docs/screenshots/ru-390-guide.png" width="64" alt="Выбор помощи">](apps/canada-health/docs/screenshots/ru-390-guide.png) | [Врач и аптека](apps/canada-health/) | Выберите, куда обратиться, и подготовьте фразы для звонка. | `python3 -m http.server 18814 --bind localhost` |
+| Screen | App and local launch command (Python 3) |
+| --- | --- |
+| [<img src="apps/canada-traffic/docs/screenshots/en-390-now.png" width="64" alt="Current traffic">](apps/canada-traffic/docs/screenshots/en-390-now.png) | **[Traffic](apps/canada-traffic/)**<br>Compare travel times by car and subway.<br>`python3 -m http.server 18744 --bind localhost` |
+| [<img src="apps/canada-classifieds/docs/screenshots/en-390-home.png" width="64" alt="Listing search">](apps/canada-classifieds/docs/screenshots/en-390-home.png) | **[Classifieds](apps/canada-classifieds/)**<br>Filter listings by city and price.<br>`python3 -m http.server 18774 --bind localhost` |
+| [<img src="apps/canada-news/docs/screenshots/en-390-saved.png" width="64" alt="Saved articles">](apps/canada-news/docs/screenshots/en-390-saved.png) | **[News](apps/canada-news/)**<br>Save articles to read offline.<br>`python3 -m http.server 18754 --bind localhost` |
+| [<img src="apps/canada-events/docs/screenshots/en-390-detail.png" width="64" alt="Event details">](apps/canada-events/docs/screenshots/en-390-detail.png) | **[Events](apps/canada-events/)**<br>Pick an event and add it to your calendar.<br>`python3 -m http.server 18784 --bind localhost` |
+| [<img src="apps/canada-weather/docs/screenshots/en-390-week.png" width="64" alt="Weekly forecast">](apps/canada-weather/docs/screenshots/en-390-week.png) | **[Weather](apps/canada-weather/)**<br>Check the weekly forecast and plan what to wear.<br>`python3 -m http.server 18734 --bind localhost` |
+| [<img src="apps/canada-social/docs/screenshots/en-390-now.png" width="64" alt="Program finder">](apps/canada-social/docs/screenshots/en-390-now.png) | **[Find support](apps/canada-social/)**<br>Find a support program and print a document checklist.<br>`python3 -m http.server 18764 --bind localhost` |
+| [<img src="apps/canada-directory/docs/screenshots/en-390-favorites.png" width="64" alt="Saved businesses">](apps/canada-directory/docs/screenshots/en-390-favorites.png) | **[Business directory](apps/canada-directory/)**<br>Find services in your language and save a contact.<br>`python3 -m http.server 18794 --bind localhost` |
+| [<img src="apps/canada-newcomer/docs/screenshots/en-390-progress.png" width="64" alt="Checklist progress">](apps/canada-newcomer/docs/screenshots/en-390-progress.png) | **[New to Canada](apps/canada-newcomer/)**<br>Choose your province and check off completed tasks.<br>`python3 -m http.server 18804 --bind localhost` |
+| [<img src="apps/canada-health/docs/screenshots/en-390-guide.png" width="64" alt="Care options">](apps/canada-health/docs/screenshots/en-390-guide.png) | **[Health](apps/canada-health/)**<br>Find where to get care and prepare for a phone call.<br>`python3 -m http.server 18814 --bind localhost` |
 
-В приложениях есть демонстрационные данные. Разделы здоровья и первых шагов также содержат официальные публичные справочные сведения.
+The apps use demo data. Health and New to Canada also include public reference information from official agencies.
 
-Справка распространяется по [CC BY 4.0](LICENSE), код в [apps/](apps/) — по лицензии MIT. Файл `LICENSE` есть в папке каждого приложения.
+The guides are licensed under [CC BY 4.0](LICENSE). The code in [apps/](apps/) is licensed under MIT. Each app folder includes its own `LICENSE` file.
