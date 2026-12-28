@@ -61,3 +61,21 @@ export function readStore(storage, key, fallback) {
     return fallback;
   }
 }
+
+export function searchSnapshot(rows, filters, name) {
+  return { name, filters, seen: filterListings(rows, filters).map(x => x.id) };
+}
+
+export function newMatches(rows, search) {
+  const seen = new Set(search.seen);
+  return filterListings(rows, search.filters).filter(x => !seen.has(x.id)).length;
+}
+
+export function validSearch(item) {
+  const f = item?.filters;
+  return typeof item?.name === 'string' && item.name.trim() && item.name.length <= 60 &&
+    Array.isArray(item.seen) && item.seen.every(id => typeof id === 'string') &&
+    ['category','city','min','max','sort'].every(k => typeof f?.[k] === 'string') &&
+    f.attributes && typeof f.attributes === 'object' && !Array.isArray(f.attributes) &&
+    Object.values(f.attributes).every(v => typeof v === 'string');
+}

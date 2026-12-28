@@ -66,3 +66,16 @@ test('car takes longer at rush hour, latest departure still arrives by the deadl
     assert.ok(latest + 1 + car(latest + 1).minutes > deadline)
   }
 })
+
+import { tripParams, readTrip } from '../model.js'
+test('shared trip restores supported inputs and drops unrelated fields', () => {
+  for (const mode of ['arrive','depart']) {
+    const trip = {from:'a1',to:'bc',time:'00:05',mode}
+    const query = tripParams({...trip,lang:'en',days:7})
+    assert.equal(new URLSearchParams(query).get('lang'),'en')
+    assert.ok(!query.includes('days'))
+    assert.deepEqual(readTrip(query,network.stations),{...trip,page:'trip'})
+    for (const change of [{from:'bad'},{to:'a1'},{time:'24:00'},{time:'00:60'},{mode:'bad'}])
+      assert.equal(readTrip(tripParams({...trip,...change}),network.stations),null)
+  }
+})

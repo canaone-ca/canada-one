@@ -1,5 +1,13 @@
 export const copy = {
   ru: {
+    share: 'Поделиться',
+    link: 'Ссылка на поездку',
+    summaryText: 'Текст расчёта',
+    copyLink: 'Скопировать ссылку',
+    copyText: 'Скопировать текст',
+    copied: 'Скопировано',
+    manual: 'Скопируйте выделенное вручную.',
+
     title:'Транспорт', demo:'Демо-данные', offline:'Без сети', help:'Помощь', lang:'Язык',
     now:'Карта', trip:'Поездка', rent:'Аренда + дорога', city:'Демо-сеть', network:'Схема метро и дорог',
     select:'Нажмите на станцию, чтобы выбрать начало или конец поездки.', metro:'Линии метро',
@@ -23,6 +31,14 @@ export const copy = {
     ]
   },
   en: {
+    share: 'Share',
+    link: 'Trip link',
+    summaryText: 'Trip summary',
+    copyLink: 'Copy link',
+    copyText: 'Copy text',
+    copied: 'Copied',
+    manual: 'Copy the selected content manually.',
+
     title:'Traffic', demo:'Demo data', offline:'Offline', help:'Help', lang:'Language',
     now:'Map', trip:'Trip', rent:'Rent + commute', city:'Demo network', network:'Metro and road map',
     select:'Select a station to set your trip’s start or destination.', metro:'Metro lines',

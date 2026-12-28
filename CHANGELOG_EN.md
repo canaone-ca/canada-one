@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 1.4.0 — 2026-12-30
+
+- Save classified filters under a name. Each search counts new matches since you last opened it.
+- Share a trip calculation. The link restores your stations and time. The text includes travel times and costs for each option.
+
 ## 1.3.0 — 2026-12-29
 
 - Compare seven days of weather in two cities, with daily differences in temperature and chance of precipitation.

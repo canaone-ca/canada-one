@@ -1,5 +1,5 @@
 const prefix = 'canada-traffic-' + self.registration.scope + '-'
-const cacheName = prefix + 'parity-20261224-1'
+const cacheName = prefix + 'release-20261230-2'
 const files = ['./','index.html','app.js','model.js','strings.js','style.css',
   'manifest.webmanifest','manifest.ru.webmanifest','language.js','icon.svg','map.js','icon-192.png','icon-512.png','data/network.json','data/fares.json','data/roads.json','data/rentals.json']
 self.addEventListener('install', event => event.waitUntil((async () => {

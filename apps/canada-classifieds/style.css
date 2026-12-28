@@ -700,3 +700,10 @@ footer {
     letter-spacing: -0.15px;
   }
 }
+
+.search-box { grid-column: 1 / -1; border-top: 1px solid #ccdcd8; margin: 12px 0; padding-top: 14px; min-width: 0 }
+.search-box .primary { width: 100% }
+#searches:not(:empty) { margin-top: 20px }
+.search-row { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 6px; margin-top: 10px }
+.search-row button { display: block; min-width: 0; white-space: normal; overflow-wrap: anywhere }
+.search-row strong { display: block; color: #116754 }

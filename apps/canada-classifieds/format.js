@@ -32,7 +32,12 @@ export function unitLabel(category, lang) {
     : '';
 }
 export function priceLabel(row, lang) {
-  return numberLabel(row.price, lang) + ' $' + unitLabel(row.category, lang);
+  const amount = Number(row.price);
+  const price = amount.toLocaleString(lang === 'ru' ? 'ru-RU' : 'en-CA', {
+    minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+    maximumFractionDigits: 2,
+  });
+  return (lang === 'ru' ? price + ' $' : '$' + price) + unitLabel(row.category, lang);
 }
 
 // Supply break points for browsers without a Russian hyphenation dictionary.

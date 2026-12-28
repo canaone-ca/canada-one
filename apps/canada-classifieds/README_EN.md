@@ -12,6 +12,10 @@ Explore a small neighborhood marketplace: vehicles, housing, electronics, applia
 
 [List](docs/screenshots/en-390-list.png) · [Details](docs/screenshots/en-390-detail.png) · [Favorites](docs/screenshots/en-390-favorites.png) · [Post](docs/screenshots/en-390-post.png) · [Preview](docs/screenshots/en-390-preview.png) · [Offline](docs/screenshots/en-390-offline.png)
 
+## Saved searches
+
+Save classified filters under a name. Each search counts new matches since you last opened it. In All listings, choose filters, enter a name and select Save search. Open the name to restore the filters and reset the count. Use × to delete a search. Searches stay in this browser. Add a matching listing to try the counter.
+
 ## Start with Python
 
 1. Download and unpack this application folder. Open the folder containing `index.html`. You need Python 3.9 or later; there are no packages to install.

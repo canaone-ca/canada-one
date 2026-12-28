@@ -1,7 +1,7 @@
 import {initialLanguage, applyLanguage} from './language.js';
 import {copy} from './strings.js'
 import {cityMap, escapeText as esc, trafficColors} from './map.js'
-import {route, drive, schedule, compareHomes, clock} from './model.js'
+import {route, drive, schedule, compareHomes, clock, tripParams, readTrip} from './model.js'
 
 const $ = selector => document.querySelector(selector)
 const main = $('main')
@@ -32,8 +32,12 @@ let t
 const station = id => network.stations.find(s => s.id === id)
 state.lang = initialLanguage(state.lang)
 const name = item => esc(item[state.lang])
-const money = cents => (cents / 100).toLocaleString(state.lang === 'ru' ? 'ru-CA' : 'en-CA',
-  {minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits:2}) + ' $'
+const money = cents => {
+  const price = (cents / 100).toLocaleString(state.lang === 'ru' ? 'ru-RU' : 'en-CA',
+    {minimumFractionDigits: cents % 100 ? 2 : 0, maximumFractionDigits:2})
+  return state.lang === 'ru' ? price + ' $' : '$' + price
+}
+const distance = km => km.toLocaleString(state.lang, {minimumFractionDigits:1, maximumFractionDigits:1})
 const lineTag = l => `<b class="tag" style="background:${esc(l.color)}">${esc(l.id)}</b>`
 const options = (key, pairs) => `<select id="${key}">${pairs.map(([value, label]) =>
   `<option value="${esc(value)}" ${state[key] === value ? 'selected' : ''}>${label}</option>`).join('')}</select>`
@@ -94,7 +98,7 @@ function tripPanel() {
     const times = key === 'car' ? schedule(trip.minutes,carStart,false) : schedule(trip.minutes,time,arrive)
     const walk = row(t.walk,fares.walkMinutes)
     const steps = key === 'car'
-      ? row(t.ride + ' · ' + car.distance.toFixed(1) + ' ' + t.km, car.driving) + row(t.parking, roads.parkingMinutes)
+      ? row(t.ride + ' · ' + distance(car.distance) + ' ' + t.km, car.driving) + row(t.parking, roads.parkingMinutes)
       : walk + trip.legs.map((leg,i) => {
         const line = network.lines.find(l => l.id === leg.line)
         const change = i ? row(t.transfer,fares.transferMinutes) : ''
@@ -107,7 +111,14 @@ function tripPanel() {
       <ul>${steps}</ul>
     </article>`
   }
-  return fields + `<section class="results" aria-live="polite">${card('fast',fast)}
+  return fields + `<details class="panel share">
+    <summary>${t.share}</summary>
+    <label>${t.link}<input id="trip-link" readonly></label>
+    <button data-copy="trip-link">${t.copyLink}</button>
+    <label>${t.summaryText}<textarea id="trip-summary" readonly rows="7"></textarea></label>
+    <button data-copy="trip-summary">${t.copyText}</button>
+    <span role="status"></span>
+  </details><section class="results" aria-live="polite">${card('fast',fast)}
     ${few.transfers < fast.transfers ? card('few',few) : ''}${card('car',car)}</section>
     <p class="note">${t.estimate} CAD.</p>`
 }
@@ -130,6 +141,16 @@ function rentPanel() {
 function showPage(focus) {
   main.dataset.view = state.page
   main.innerHTML = ({now:mapPanel,trip:tripPanel,rent:rentPanel})[state.page]()
+  if ($('#trip-link')) {
+    const url = new URL(location.href)
+    url.hash = ''
+    url.search = tripParams(state)
+    $('#trip-link').value = url.href
+    const heading = station(state.from)[state.lang] + ' → ' + station(state.to)[state.lang]
+    const cards = [...main.querySelectorAll('.results article')].map(card =>
+      [...card.querySelectorAll('h2,.summary,.times,small,li')].map(el => el.innerText.replace(/\s+/g,' ')).join(' · '))
+    $('#trip-summary').value = [t.demo + ' · CAD', heading, t[state.mode] + ' ' + state.time, ...cards].join('\n')
+  }
   for (const button of document.querySelectorAll('nav button')) {
     if (button.dataset.page === state.page) button.setAttribute('aria-current','page')
     else button.removeAttribute('aria-current')
@@ -153,10 +174,23 @@ function render() {
   showPage()
 }
 
-document.addEventListener('click', event => {
+document.addEventListener('click', async event => {
   const target = event.target.closest('button,[data-stop]')
   if (!target) return
   const {id,dataset} = target
+  if (dataset.copy) {
+    const field = $('#'+dataset.copy)
+    const status = $('.share [role="status"]')
+    try {
+      await navigator.clipboard.writeText(field.value)
+      status.textContent = t.copied
+    } catch {
+      field.focus()
+      field.select()
+      status.textContent = t.manual
+    }
+    return
+  }
   if (id === 'ru' || id === 'en') {
     state.lang = id
     try { localStorage.setItem('traffic-lang',id) } catch {}
@@ -205,5 +239,8 @@ function connection() { $('#offline').hidden = navigator.onLine }
 window.addEventListener('offline',connection)
 window.addEventListener('online',connection)
 connection()
-if (network) render()
+if (network) {
+  Object.assign(state, readTrip(location.search, network.stations))
+  render()
+}
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js')

@@ -1,5 +1,13 @@
 export const strings = {
   ru: {
+    searchName: 'Название поиска',
+    saveSearch: 'Сохранить поиск',
+    savedSearches: 'Сохранённые поиски',
+    newHits: 'Новых',
+    removeSearch: 'Удалить поиск',
+    duplicate: 'Выберите другое название.',
+    hint: 'Новые совпадения с последнего открытия. Поиски хранятся в этом браузере.',
+
     appTitle: 'Объявления',
     fiction: 'Это выдуманное объявление.',
     home: 'Категории',
@@ -55,6 +63,14 @@ export const strings = {
     notfound: 'Объявление не найдено',
   },
   en: {
+    searchName: 'Search name',
+    saveSearch: 'Save search',
+    savedSearches: 'Saved searches',
+    newHits: 'New',
+    removeSearch: 'Delete search',
+    duplicate: 'Choose a different name.',
+    hint: 'New matches since you last opened each search. Searches stay in this browser.',
+
     appTitle: 'Classifieds',
     fiction: 'This listing is fictional.',
     home: 'Categories',

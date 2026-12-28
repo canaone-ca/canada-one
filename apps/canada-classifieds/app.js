@@ -9,7 +9,7 @@ import {
   unitLabel,
 } from './format.js';
 import {
-  filterListings,
+  filterListings, searchSnapshot, newMatches, validSearch,
   validate,
   toggleFavorite,
   readStore,
@@ -164,6 +164,53 @@ function render() {
 function select(name, label, options, value) {
   return `<label>${label}<select name="${name}">${options.map(([v, l]) => `<option value="${esc(v)}" ${String(value) === String(v) ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label>`;
 }
+const searchKey = 'classifieds-searches';
+function savedSearches() {
+  const saved = readStore(storage, searchKey, []).filter(validSearch);
+  const panel = $('#searches');
+  panel.innerHTML = saved.length ? `<h3>${t('savedSearches')}</h3>
+    <small>${t('hint')}</small>${saved.map((item, index) => `
+      <div class="search-row">
+        <button type="button" data-open="${index}">${esc(item.name)}
+          <strong>${t('newHits')} · ${newMatches(all(), item)}</strong>
+        </button>
+        <button type="button" data-remove="${index}" aria-label="${t('removeSearch')} · ${esc(item.name)}">×</button>
+      </div>`).join('')}` : '';
+  panel.onclick = event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    if (button.hasAttribute('data-remove')) {
+      saved.splice(Number(button.dataset.remove), 1);
+      if (store(searchKey, saved)) savedSearches();
+      return;
+    }
+    const index = Number(button.dataset.open);
+    const item = saved[index];
+    filters = item.filters;
+    saved[index] = searchSnapshot(all(), filters, item.name);
+    store(searchKey, saved);
+    history.replaceState(null, '', '#list');
+    renderList();
+    $('#result-count').focus();
+  };
+  $('#filters').onsubmit = event => {
+    event.preventDefault();
+    const field = $('#search-name');
+    const name = field.value.trim();
+    if (!name || saved.some(item => item.name === name)) {
+      field.setCustomValidity(t('duplicate'));
+      field.reportValidity();
+      return;
+    }
+    const next = [...saved, searchSnapshot(all(), filters, name)];
+    if (store(searchKey, next)) {
+      field.value = '';
+      savedSearches();
+      $('#searches .search-row:last-child button').focus();
+    }
+  };
+  $('#search-name').oninput = event => event.target.setCustomValidity('');
+}
 function renderList() {
   const c = category(filters.category);
   app.innerHTML = `<h1>${t('list')}</h1><div class="listing-layout"><form id="filters" class="panel">${select('category', t('category'), [['', t('all')], ...cats.map((c) => [c.id, tr(c.name)])], filters.category)}${select('city', t('city'), [['', t('all')], ...[...new Set(all().map((x) => x.city))].sort((a, b) => city(a).localeCompare(city(b), lang)).map((v) => [v, city(v)])], filters.city)}<div class="pair"><label>${t('min')}<input name="min" type="number" min="0" value="${esc(filters.min)}"></label><label>${t('max')}<input name="max" type="number" min="0" value="${esc(filters.max)}"></label></div>${(
@@ -199,9 +246,16 @@ function renderList() {
       ['high', t('high')],
     ],
     filters.sort,
-  )}<button type="reset">${t('reset')}</button></form><section><p id="result-count" role="status"></p><div id="results" class="grid"></div></section></div>`;
+  )}<button type="reset">${t('reset')}</button>
+    <div class="search-box">
+      <label>${t('searchName')}<input id="search-name" required maxlength="60"></label>
+      <button class="primary" type="submit">${t('saveSearch')}</button>
+      <div id="searches"></div>
+    </div></form><section><p tabindex="-1" id="result-count" role="status"></p><div id="results" class="grid"></div></section></div>`;
   updateResults();
+  savedSearches();
   $('#filters').onchange = (e) => {
+    if (!e.target.name) return;
     const data = new FormData(e.currentTarget);
     const changed = filters.category !== data.get('category');
     filters = Object.fromEntries(
@@ -218,6 +272,12 @@ function renderList() {
       history.replaceState(null, '', '#list');
       renderList();
     } else updateResults();
+  };
+  $('#filters').oninput = e => {
+    if (e.target.type === 'number') {
+      filters = { ...filters, [e.target.name]: e.target.value };
+      updateResults();
+    }
   };
   $('#filters').onreset = (e) => {
     e.preventDefault();

@@ -6,15 +6,15 @@ Plan your first weeks in Canada with a checklist for your province, then explore
 
 **[Try the nine mini apps](https://canaone.ca/demo/?lang=en)** · [Читать по-русски](README_RU.md) · [Visit Canada One](https://canaone.ca/en/)
 
-[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) [![Release v1.3.0](https://img.shields.io/badge/Release-v1.3.0-0E3B3B)](https://github.com/canaone-ca/canada-one/releases/tag/v1.3.0)
+[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) **v1.4.0**
 
 ![Canada One mini apps in the browser](assets/demo.png)
 
-## What’s new in 1.3.0
+## What’s new in 1.4.0
 
-Compare seven days of weather in two cities, with daily differences in temperature and chance of precipitation.
+Save classified filters under a name. Each search counts new matches since you last opened it.
 
-Select phrases to show a doctor in Russian and English on one screen. Print the card or use it offline after the first visit.
+Share a trip calculation. The link restores your stations and time. The text includes travel times and costs for each option.
 
 ## Quick start
 

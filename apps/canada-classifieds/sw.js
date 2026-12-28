@@ -1,5 +1,5 @@
 const prefix = 'canada-classifieds-' + self.registration.scope;
-const version = prefix + 'parity-20261224-1';
+const version = prefix + 'release-20261230-2';
 const files = [
   './',
   'index.html',

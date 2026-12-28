@@ -158,6 +158,11 @@ test('Localized cities, numbers and dates', () => {
   assert.equal(numberLabel(61000, 'ru').replace(/\s/g, ' '), '61 000');
   assert.equal(dateLabel('2026-12-15', 'ru'), '15 дек.');
 });
+test('prices follow the selected language and keep cents', () => {
+  assert.equal(priceLabel({ price: 8500 }, 'en'), '$8,500');
+  assert.equal(priceLabel({ price: 3.5 }, 'en'), '$3.50');
+  assert.equal(priceLabel({ price: 3.5 }, 'ru'), '3,50 $');
+});
 test('rate units belong to the selected category only', () => {
   for (const category of ['auto', 'electronics', 'appliances'])
     assert.equal(priceLabel({ price: 50, category }, 'ru'), '50 $');
@@ -167,7 +172,7 @@ test('rate units belong to the selected category only', () => {
     ['services', 'сеанс', 'session'],
   ]) {
     assert.equal(priceLabel({ price: 50, category }, 'ru'), '50 $ / ' + ru);
-    assert.equal(priceLabel({ price: 50, category }, 'en'), '50 $ / ' + en);
+    assert.equal(priceLabel({ price: 50, category }, 'en'), '$50 / ' + en);
   }
 });
 test('each sample has its own illustration, paragraphs, title and list', () => {
@@ -203,4 +208,16 @@ test('soft hyphens affect only the rendered Russian title', () => {
   assert.match(rendered, /шести\u00adступен\u00adчатой/);
   assert.equal(rendered.replaceAll('\u00ad', ''), title);
   assert.equal(displayTitle(title, 'en'), title);
+});
+
+import { searchSnapshot, newMatches, validSearch } from '../model.js';
+test('saved filters count only unseen matching IDs until reopened', () => {
+  const filters = {category:'car', city:'A', min:'2', max:'8', attributes:{year:'2020'}, sort:'low'};
+  const row = {category:'car', city:'A', price:4, attributes:{year:2020}, id:'a'};
+  const saved = searchSnapshot([row], filters, 'Cars');
+  assert.ok(validSearch(saved));
+  assert.ok(!validSearch({...saved, seen:null}));
+  const rows = [row, {...row,id:'b'}, {...row,id:'c',city:'B'}, {...row,id:'d',price:9}];
+  assert.equal(newMatches(rows, saved), 1);
+  assert.equal(newMatches(rows, searchSnapshot(rows, filters, saved.name)), 0);
 });

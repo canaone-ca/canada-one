@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.4.0 — 2026-12-30
+
+- Save classified filters under a name. Each search counts new matches since you last opened it.
+
 ## 2026-12-24 — complete RU/EN parity
 
 - Paired documents and screenshots, language-specific manifest and installed name, translation checks and offline startup with a language parameter.

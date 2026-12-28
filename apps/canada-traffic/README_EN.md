@@ -14,6 +14,10 @@ Looking for a home near work or school? Select your station and the number of co
 
 [Trip](docs/screenshots/en-390-trip.png) · [Rent and commute](docs/screenshots/en-390-rent.png) · [Help](docs/screenshots/en-390-help.png)
 
+## Share a trip
+
+Share a trip calculation. The link restores your stations and time. The text includes travel times and costs for each option. Choose a departure or arrival time and open Share. Copy the link or text. The link restores the calculation in the same language with the same data. A local address works only on your own device.
+
 ## First launch
 
 1. Download and unpack the project. Open the folder containing `index.html`. You need Python 3.9 or later. No build or package installation is required.

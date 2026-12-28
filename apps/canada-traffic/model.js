@@ -85,3 +85,15 @@ export function compareHomes(network, fares, rentals, destination, days, sort) {
     return {...home, transit, total:home.rent * 100 + transit, daily:trip.minutes * 2}
   }).sort((a,b) => a[sort] - b[sort] || a.total - b.total || a.daily - b.daily)
 }
+
+export function tripParams({from, to, mode, time, lang}) {
+  return new URLSearchParams({from, to, mode, time, lang}).toString()
+}
+
+export function readTrip(search, stations) {
+  const params = new URLSearchParams(search)
+  const [from, to, mode, time] = ['from','to','mode','time'].map(key => params.get(key))
+  if (from === to || ![from,to].every(id => stations.some(s => s.id === id)) ||
+      !['arrive','depart'].includes(mode) || !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time)) return null
+  return {from, to, mode, time, page:'trip'}
+}

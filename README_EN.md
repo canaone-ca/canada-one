@@ -2,8 +2,8 @@
 
 [Read the English guide](README.md) · [Читать по-русски](README_RU.md)
 
-## What’s new in 1.3.0
+## What’s new in 1.4.0
 
-Compare seven days of weather in two cities, with daily differences in temperature and chance of precipitation.
+Save classified filters under a name. Each search counts new matches since you last opened it.
 
-Select phrases to show a doctor in Russian and English on one screen. Print the card or use it offline after the first visit.
+Share a trip calculation. The link restores your stations and time. The text includes travel times and costs for each option.
