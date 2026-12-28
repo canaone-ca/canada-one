@@ -40,3 +40,15 @@ export function calendar(item,city,lang,today=new Date()){
 export function stepForProvince(item,p){return {...item,title:Object.fromEntries(Object.entries(item.title).map(([k,v])=>[k,v.replace('{insurance}',p.insurance)])),url:item.id==='health'?p.healthURL:item.id==='drive'?p.driveURL:item.url}}
 export function progress(items,checked){const valid=items.filter(x=>checked.includes(x.id)).length;return {done:valid,total:items.length,percent:Math.round(valid/items.length*100)}}
 export function nextStep(questions,question,index){const q=questions.find(x=>x.id===question);const a=q?.answers[index];if(!a)throw Error('Invalid answer');return a}
+
+export function doctorPhrases(phrases,ids){
+ const chosen=new Set(Array.isArray(ids)?ids:[]);
+ return phrases.filter(p=>chosen.has(p.id));
+}
+
+export function doctorPhraseHTML(phrase){
+ return phrase.split(/\[([^\[\]]+)\]/gu).map((part,i)=>{
+  const safe=escapeHTML(part);
+  return i%2 ? `<span class="write-in"><span class="writing-line" aria-hidden="true"></span><small>${safe}</small></span>` : safe;
+ }).join('');
+}

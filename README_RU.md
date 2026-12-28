@@ -6,13 +6,15 @@
 
 **[Попробовать девять мини-приложений](https://canaone.ca/demo/?lang=ru)** · [Read in English](README.md) · [Открыть Canada One](https://canaone.ca/)
 
-[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) [![Release v1.2.0](https://img.shields.io/badge/Release-v1.2.0-0E3B3B)](https://github.com/canaone-ca/canada-one/releases/tag/v1.2.0)
+[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) [![Release v1.3.0](https://img.shields.io/badge/Release-v1.3.0-0E3B3B)](https://github.com/canaone-ca/canada-one/releases/tag/v1.3.0)
 
 ![Мини-приложения Canada One в браузере](assets/demo-ru.png)
 
-## Новое в 1.2.0
+## Новое в 1.3.0
 
-Сохраните все избранные события одним файлом календаря или выгрузите их в CSV. Распечатайте список первых шагов по выбранной провинции или сохраните его в CSV вместе с отметками. Оба приложения используют демонстрационные данные.
+Сравните прогноз на семь дней для двух городов. Для каждого дня видна разница в температуре и вероятности осадков.
+
+Выберите фразы для врача и покажите их по-русски и по-английски на одном экране. Карточку можно распечатать. После первой загрузки она доступна без сети.
 
 ## Быстрый старт
 

@@ -1,5 +1,5 @@
 const prefix = 'canada-weather-' + self.registration.scope + '-'
-const cacheName = prefix + 'parity-20261224-1'
+const cacheName = prefix + 'compare-1.3.0-2'
 const files = ['./','index.html','app.js','model.js','strings.js','style.css',
   'manifest.webmanifest','manifest.ru.webmanifest','language.js','icon.svg','winter.svg','icon-192.png','icon-512.png','config.json']
 self.addEventListener('install', event => event.waitUntil((async () => {

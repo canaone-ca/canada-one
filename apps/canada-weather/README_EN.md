@@ -12,6 +12,12 @@ What should you wear for a Toronto morning? When will the rain let up in Vancouv
 
 [Hourly](docs/screenshots/en-390-hourly.png) · [Week](docs/screenshots/en-390-week.png) · [Alerts](docs/screenshots/en-390-alerts.png) · [What to wear](docs/screenshots/en-390-wear.png)
 
+## Compare a week
+
+Choose Toronto, open Compare and select Calgary as the second city. On day one Toronto has a high of −2 °C and a 90% chance of precipitation. Calgary has a high of −11 °C and a 10% chance. Calgary is 9 degrees colder with an 80 percentage point lower chance of precipitation. All seven days are fictional.
+
+The table subtracts the first city’s displayed values from the second’s. In °F it subtracts rounded highs. Your browser remembers both cities in localStorage. Select the second city in the top menu to swap them.
+
 ## First launch
 
 1. Download and unpack the project. Open the folder containing `index.html`. You need Python 3.9 or later. No build or package installation is required.

@@ -210,5 +210,33 @@
   "network": {
     "ru": "Официальные сайты открываются отдельно и требуют интернета.",
     "en": "Official websites open separately and need internet."
+  },
+  "phraseHint": {
+    "ru": "Отметьте фразы для приёма. Выбор сохраняется в этом браузере.",
+    "en": "Select phrases for your visit. This browser remembers your choices."
+  },
+  "showDoctor": {
+    "ru": "Показать врачу",
+    "en": "Show doctor"
+  },
+  "doctorCard": {
+    "ru": "Фразы для приёма",
+    "en": "For my appointment"
+  },
+  "editPhrases": {
+    "ru": "Изменить выбор",
+    "en": "Edit selection"
+  },
+  "printCard": {
+    "ru": "Печать",
+    "en": "Print"
+  },
+  "clearPhrases": {
+    "ru": "Снять отметки",
+    "en": "Clear selection"
+  },
+  "chosen": {
+    "ru": "Выбрано",
+    "en": "Selected"
   }
 }

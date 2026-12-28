@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 1.3.0 — 2026-12-29
+
+- Compare seven days of weather in two cities, with daily differences in temperature and chance of precipitation.
+- Select phrases to show a doctor in Russian and English on one screen. Print the card or use it offline after the first visit.
+
 ## 1.2.0 — 2026-12-28
 
 - Download your favourite events as one calendar file or a CSV.

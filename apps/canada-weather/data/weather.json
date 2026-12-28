@@ -131,37 +131,44 @@
         {
           "low": -8,
           "high": -2,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 90
         },
         {
           "low": -10,
           "high": -3,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 75
         },
         {
           "low": -9,
           "high": -1,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 25
         },
         {
           "low": -6,
           "high": 0,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         },
         {
           "low": -7,
           "high": -2,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 30
         },
         {
           "low": -9,
           "high": -4,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 80
         },
         {
           "low": -11,
           "high": -5,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 10
         }
       ],
       "ru": "Торонто",
@@ -296,37 +303,44 @@
         {
           "low": -17,
           "high": -11,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 10
         },
         {
           "low": -19,
           "high": -12,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 65
         },
         {
           "low": -18,
           "high": -10,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 20
         },
         {
           "low": -15,
           "high": -9,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 0
         },
         {
           "low": -16,
           "high": -11,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 35
         },
         {
           "low": -18,
           "high": -13,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 60
         },
         {
           "low": -20,
           "high": -14,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         }
       ],
       "ru": "Калгари",
@@ -461,37 +475,44 @@
         {
           "low": 2,
           "high": 8,
-          "sky": "rain"
+          "sky": "rain",
+          "pop": 95
         },
         {
           "low": 0,
           "high": 7,
-          "sky": "rain"
+          "sky": "rain",
+          "pop": 85
         },
         {
           "low": 1,
           "high": 9,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 40
         },
         {
           "low": 4,
           "high": 10,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 10
         },
         {
           "low": 3,
           "high": 8,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 30
         },
         {
           "low": 1,
           "high": 6,
-          "sky": "rain"
+          "sky": "rain",
+          "pop": 90
         },
         {
           "low": -1,
           "high": 5,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         }
       ],
       "ru": "Ванкувер",
@@ -626,37 +647,44 @@
         {
           "low": -12,
           "high": -6,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 85
         },
         {
           "low": -14,
           "high": -7,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 70
         },
         {
           "low": -13,
           "high": -5,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 25
         },
         {
           "low": -10,
           "high": -4,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         },
         {
           "low": -11,
           "high": -6,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 35
         },
         {
           "low": -13,
           "high": -8,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 90
         },
         {
           "low": -15,
           "high": -9,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 0
         }
       ],
       "ru": "Монреаль",
@@ -791,37 +819,44 @@
         {
           "low": -14,
           "high": -8,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 35
         },
         {
           "low": -16,
           "high": -9,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 80
         },
         {
           "low": -15,
           "high": -7,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 20
         },
         {
           "low": -12,
           "high": -6,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         },
         {
           "low": -13,
           "high": -8,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 30
         },
         {
           "low": -15,
           "high": -10,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 70
         },
         {
           "low": -17,
           "high": -11,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 10
         }
       ],
       "ru": "Оттава",
@@ -956,37 +991,44 @@
         {
           "low": -22,
           "high": -16,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         },
         {
           "low": -24,
           "high": -17,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 60
         },
         {
           "low": -23,
           "high": -15,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 25
         },
         {
           "low": -20,
           "high": -14,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 5
         },
         {
           "low": -21,
           "high": -16,
-          "sky": "cloud"
+          "sky": "cloud",
+          "pop": 15
         },
         {
           "low": -23,
           "high": -18,
-          "sky": "snow"
+          "sky": "snow",
+          "pop": 75
         },
         {
           "low": -25,
           "high": -19,
-          "sky": "clear"
+          "sky": "clear",
+          "pop": 0
         }
       ],
       "ru": "Эдмонтон",

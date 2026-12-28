@@ -15,6 +15,7 @@
 | `hourly[].temp` | Integer −70 to 60 °C |
 | `hourly[].pop` | Integer 0–100% |
 | `cities.*.week` | Seven consecutive days starting today |
+| `week[].pop` | Optional integer 0–100 %, daily chance of precipitation. A missing value displays a dash for the probability and difference. |
 | `week[].low`, `week[].high` | Integers in the same temperature range; low ≤ high |
 | `sky` | Required on every hour and day: `clear`, `cloud`, `rain`, `snow` |
 

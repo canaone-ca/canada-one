@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {cities, valid, degrees, feelsLike, tips, alerts, skies} from '../model.js'
+import {cities, compareWeek, otherCity, valid, degrees, feelsLike, tips, alerts, skies} from '../model.js'
 import {copy, translate} from '../strings.js'
 
 const data = JSON.parse(readFileSync(new URL('../data/weather.json',import.meta.url)))
@@ -70,4 +70,39 @@ test('Canadian wind chill and clothing thresholds', () => {
   assert.deepEqual(tips(-10,49,0),['layers','dry','normal'])
   assert.equal(tips(1,49,29)[2],'normal')
   assert.equal(tips(1,49,30)[2],'hood')
+})
+
+test('Toronto and Calgary compare seven daily highs and precipitation chances', () => {
+  const a = data.cities.Toronto.week, b = data.cities.Calgary.week
+  const rows = compareWeek(a,b,'c')
+  assert.equal(rows.length,7)
+  assert.equal(rows[0].high,-9)
+  assert.equal(rows[0].pop,-80)
+  assert.equal(compareWeek(a,b,'f')[0].high,-16)
+  for (const [i,row] of rows.entries()) {
+    assert.equal(row.high,b[i].high-a[i].high)
+    assert.equal(row.pop,b[i].pop-a[i].pop)
+  }
+  assert.equal(compareWeek(b,a,'c')[0].pop,80)
+  assert.equal(compareWeek(a,a,'f')[0].high,0)
+})
+test('daily precipitation is optional, zero is distinct from missing', () => {
+  const sample = structuredClone(data)
+  const a = sample.cities.Toronto.week, b = sample.cities.Calgary.week
+  delete a[0].pop
+  assert.ok(valid(sample))
+  assert.equal(compareWeek(a,b,'c')[0].pop,null)
+  for (const value of [-1,101,null,'0',0.5]) {
+    a[0].pop = value
+    assert.equal(valid(sample),false)
+  }
+  a[0].pop = 0
+  b[0].pop = 100
+  assert.ok(valid(sample))
+  assert.equal(compareWeek(a,b,'c')[0].pop,100)
+})
+test('restore only distinct supported city pairs', () => {
+  assert.equal(otherCity('Toronto','Vancouver'),'Vancouver')
+  assert.equal(otherCity('Toronto','Toronto'),'Calgary')
+  assert.equal(otherCity('Calgary','unknown'),'Toronto')
 })

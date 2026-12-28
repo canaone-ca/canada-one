@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep} from '../model.js';
+import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep,doctorPhrases,doctorPhraseHTML} from '../model.js';
 const d=JSON.parse(fs.readFileSync(new URL('../data/content.json',import.meta.url)));
 const strings=JSON.parse(fs.readFileSync(new URL('../strings.json',import.meta.url)));
 test('all visible strings have RU and EN',()=>{for(const [k,v]of Object.entries(strings)){assert.ok(v.ru,k);assert.ok(v.en,k)}});
@@ -31,3 +31,29 @@ if(d.type==='health'){
  test('all care routes reachable and no dead ends',()=>{const seen=new Set();function visit(id){const q=d.health.questions.find(x=>x.id===id);assert.ok(q);for(let i=0;i<q.answers.length;i++){const a=nextStep(d.health.questions,id,i);if(a.result){assert.ok(d.health.results[a.result]);seen.add(a.result)}else visit(a.next)}}visit('emergency');assert.equal(seen.size,5)});
  test('health phrases are complete in both languages and help references are official',()=>{for(const p of d.health.phrases){assert.ok(p.ru);assert.ok(p.en)}for(const p of d.provinces){assert.ok(safeOfficial(p.helpURL));assert.equal(p.line,'811')}assert.throws(()=>nextStep(d.health.questions,'emergency',9))});
 }
+
+test('doctor card keeps bilingual pairs in catalogue order and drops stale or repeated IDs',()=>{
+ const phrases=d.health.phrases;
+ const ids=phrases.map(p=>p.id);
+ assert.ok(ids.every(id=>typeof id==='string' && id.length));
+ assert.equal(new Set(ids).size,phrases.length);
+ assert.deepEqual(doctorPhrases(phrases,[ids[4],ids[0],'missing',ids[0],ids[2]]),[phrases[0],phrases[2],phrases[4]]);
+});
+test('empty or invalid stored choices do not populate the doctor card',()=>{
+ for(const bad of [null,{},[],d.health.phrases[0].id])assert.deepEqual(doctorPhrases(d.health.phrases,bad),[]);
+});
+
+test('doctor card turns each prompt into a line with a caption in both languages',()=>{
+ const symptom=d.health.phrases.find(p=>p.id==='symptom');
+ for(const [lang,labels] of [['ru',['симптом','время']],['en',['symptom','time']]]){
+  const html=doctorPhraseHTML(symptom[lang]);
+  assert.doesNotMatch(html,/[\[\]]/);
+  assert.deepEqual([...html.matchAll(/class="writing-line"[^>]*><\/span><small>(.*?)<\/small>/g)].map(m=>m[1]),labels);
+ }
+});
+test('doctor card escapes text and preserves full captions for custom prompts',()=>{
+ assert.equal(doctorPhraseHTML('A & B'),'A &amp; B');
+ const html=doctorPhraseHTML('<script>[medication & dose][<long label>][date]');
+ assert.match(html,/^&lt;script&gt;/);
+ assert.deepEqual([...html.matchAll(/<small>(.*?)<\/small>/g)].map(m=>m[1]),['medication &amp; dose','&lt;long label&gt;','date']);
+});

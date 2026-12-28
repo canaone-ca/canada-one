@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.3.0
+
+- Compare two cities over seven days. The table shows differences in daily highs and precipitation chances. Your browser remembers both cities.
+
 ## 2026-12-24 — complete RU/EN parity
 
 - Paired documents and screenshots, language-specific manifest and installed name, translation checks and offline startup with a language parameter.

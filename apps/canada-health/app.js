@@ -1,5 +1,5 @@
 import {initialLanguage, applyLanguage} from './language.js';
-import {text,escapeHTML as esc,readStore,toggle,eventDate,filterItems,isOpen,cityClock,calendar,safeOfficial,stepForProvince,progress,nextStep} from './model.js';
+import {text,escapeHTML as esc,readStore,toggle,eventDate,filterItems,isOpen,cityClock,calendar,safeOfficial,stepForProvince,progress,nextStep,doctorPhrases,doctorPhraseHTML} from './model.js';
 const $=s=>document.querySelector(s),root=$('#app');
 let content,strings,storage;try{storage=localStorage}catch{storage={getItem:()=>null,setItem:()=>{throw Error('Storage unavailable')}}}
 let type='',prefix='',lang='ru',screen='',selected='',favorites=[],province='ON',checked={},question='emergency',result='',confirmReset=false,storeFailed=false;
@@ -46,9 +46,39 @@ function getChecked(){return Array.isArray(checked[province])?checked[province]:
 function stepView(item){const x=stepForProvince(item,prov()),done=getChecked().includes(x.id);return `<article class="step"><div class="step-body"><label class="${done?'complete':''}"><input type="checkbox" data-step="${x.id}" ${done?'checked':''}>${esc(tr(x.title))}</label><p>${esc(tr(x.description))}</p><small>${t('where')}: </small>${official(x.url)}</div></article>`}
 function newcomer(){const state=progress(content.items,getChecked());root.innerHTML=(screen==='checklist'?hero():`<h1>${t('progress')}</h1>`)+provinceControl()+`<p class="note">${t('stagesNote')}</p><section class="panel"><h2>${t('done')}: ${state.done} / ${state.total}</h2><progress class="progressbar" value="${state.done}" max="${state.total}" aria-label="${t('progress')}"></progress><p class="note">${t('network')}</p></section>`+(screen==='progress'?`<div class="progress-grid">${Object.entries(stageNames).map(([id,name])=>{const list=content.items.filter(x=>x.stage===id),p=progress(list,getChecked());return `<article><h2>${tr(name)}</h2><strong>${p.done} / ${p.total}</strong><small>${t('done')}</small></article>`}).join('')}</div><button data-screen="checklist" class="primary">${t('checklist')}</button><div class="heading"><button data-reset-progress>${t('resetProgress')}</button></div>${confirmReset?`<div class="confirm"><p>${t('resetProgress')}?</p><div class="actions"><button class="primary" data-confirm-reset>${t('confirm')}</button><button data-cancel>${t('cancel')}</button></div></div>`:''}`:Object.entries(stageNames).map(([id,name])=>`<section class="stage"><h2>${tr(name)}</h2><div class="steps">${content.items.filter(x=>x.stage===id).map(stepView).join('')}</div></section>`).join(''))}
 function contacts(){return `<h1>${t('contacts')}</h1><p class="note">${t('reference')}</p><div class="contact-grid"><article class="contact"><h2>${lang==='ru'?'Экстренная помощь в Канаде':'Emergency help in Canada'}</h2><a class="phone" href="tel:911">911</a><p>${t('disclaimer')}</p>${official(content.provinces.find(p=>p.id==='QC').helpURL)}</article>${content.provinces.map(p=>`<article class="contact"><h2>${esc(tr(p.name))}</h2><a class="phone" href="tel:811">811</a><p>${esc(tr(p.option))}</p>${official(p.helpURL)}</article>`).join('')}</div><p class="note">${t('network')}</p>`}
+let phraseIds=[];
+function phraseScreen(){
+ const phrases=content.health.phrases;
+ const chosen=doctorPhrases(phrases,phraseIds);
+ if(selected==='card' && chosen.length){
+  root.innerHTML=`<section id="doctor-card">
+   <div class="heading"><h1>${t('doctorCard')}</h1>
+   <div class="actions"><button data-screen="phrases">← ${t('editPhrases')}</button>
+   <button class="primary" data-print-card>${t('printCard')}</button></div></div>
+   ${chosen.map(({ru,en})=>`<article class="pair"><p lang="ru">${doctorPhraseHTML(ru)}</p><p lang="en">${doctorPhraseHTML(en)}</p></article>`).join('')}
+  </section>`;
+  return;
+ }
+ selected='';
+ root.innerHTML=`<h1>${t('phrases')}</h1><p class="note">${t('phraseHint')}</p>
+  <div class="contact-grid">${phrases.map(p=>`<label class="phrase">
+   <input type="checkbox" data-phrase="${esc(p.id)}" ${phraseIds.includes(p.id)?'checked':''}>
+   <span><strong>${esc(tr(p.title))}</strong>${esc(p[lang])}</span>
+  </label>`).join('')}</div>
+  <div class="phrase-tools">
+   <span role="status" id="phrase-count"></span>
+   <button data-clear-phrases>${t('clearPhrases')}</button>
+   <button class="primary" data-show-doctor>${t('showDoctor')}</button>
+  </div>`;
+ updatePhraseTools();
+}
+function updatePhraseTools(){
+ $('#phrase-count').textContent=t('chosen')+' · '+phraseIds.length;
+ $('[data-show-doctor]').disabled=$('[data-clear-phrases]').disabled=!phraseIds.length;
+}
 function health(){
  if(screen==='contacts'){root.innerHTML=contacts();return}
- if(screen==='phrases'){root.innerHTML=`<h1>${t('phrases')}</h1><p class="note">${lang==='ru'?'Покажите или прочитайте нужную фразу. Не вводите личные медицинские данные.':'Show or read the phrase you need. Do not enter personal medical information.'}</p><div class="contact-grid">${content.health.phrases.map(p=>`<article class="phrase"><h2>${esc(tr(p.title))}</h2><blockquote lang="${lang}"><p>${esc(p[lang])}</p></blockquote></article>`).join('')}</div>`;return}
+ if(screen==='phrases')return phraseScreen();
  let body='';if(result){const r=content.health.results[result];body=`<section class="panel question result"><h2>${esc(tr(r.title))}</h2><p>${esc(tr(r.text))}</p>${r.phone?`<a class="phone" href="tel:${r.phone}">${r.phone}</a>`:''}${result==='telehealth'?`<p>${esc(tr(prov().name))} · ${esc(tr(prov().option))}</p>`:''}<p>${official(result==='emergency'?content.provinces.find(p=>p.id==='QC').helpURL:prov().helpURL)}</p><p class="note">${t('disclaimer')}</p><div class="actions"><button data-restart>${t('restart')}</button><button data-screen="phrases">${t('phrases')}</button></div></section>`}else{const q=content.health.questions.find(x=>x.id===question);body=`<section class="panel question"><h2>${esc(tr(q.title))}</h2><p class="muted">${esc(tr(q.hint))}</p><div class="choices">${q.answers.map((a,i)=>`<button data-answer="${i}">${esc(tr(a.label))} →</button>`).join('')}</div>${question!=='emergency'?`<p><button data-restart>${t('restart')}</button></p>`:''}</section>`}
  root.innerHTML=hero()+provinceControl()+body+`<p class="note">${t('network')}</p>`;
 }
@@ -60,6 +90,13 @@ $('#nav').addEventListener('click',e=>{const b=e.target.closest('[data-screen]')
 root.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.hasAttribute('data-screen'))navigate(b.dataset.screen);
+ else if(b.hasAttribute('data-show-doctor'))navigate('phrases','card');
+ else if(b.hasAttribute('data-print-card'))window.print();
+ else if(b.hasAttribute('data-clear-phrases')){
+  phraseIds=[];save('phrases',phraseIds);
+  for(const input of root.querySelectorAll('[data-phrase]'))input.checked=false;
+  updatePhraseTools();root.querySelector('[data-phrase]')?.focus();
+ }
  else if(b.hasAttribute('data-detail'))navigate('detail',b.dataset.detail);
  else if(b.hasAttribute('data-save')){favorites=toggle(favorites,b.dataset.save);save('favorites',favorites);const y=window.scrollY,id=b.dataset.save;render();window.scrollTo(0,y);root.querySelector(`[data-save="${id}"]`)?.focus({preventScroll:true})}
  else if(b.hasAttribute('data-reset')){filters={city:'',kind:'',when:'',search:'',language:'',open:false};render()}
@@ -71,7 +108,10 @@ root.addEventListener('click',e=>{
  else if(b.hasAttribute('data-confirm-reset')){checked[province]=[];save('checked',checked);confirmReset=false;render()}
 });
 root.addEventListener('input',e=>{if(e.target.id==='search'){filters.search=e.target.value;renderResults()}});
-root.addEventListener('change',e=>{const el=e.target;if(el.dataset.step){checked[province]=toggle(getChecked(),el.dataset.step);save('checked',checked);const scroll=window.scrollY;render();window.scrollTo(0,scroll);root.querySelector(`[data-step="${el.dataset.step}"]`)?.focus({preventScroll:true})}else if(el.id==='province'){province=el.value;save('province',province);render()}else if(el.id==='open'){filters.open=el.checked;renderResults()}else if(el.dataset.filter){filters[el.dataset.filter]=el.value;renderResults()}});
+root.addEventListener('change',e=>{const el=e.target;if(el.dataset.phrase){
+ phraseIds=Array.from(root.querySelectorAll('[data-phrase]:checked'),input=>input.dataset.phrase);
+ save('phrases',phraseIds);updatePhraseTools();
+}else if(el.dataset.step){checked[province]=toggle(getChecked(),el.dataset.step);save('checked',checked);const scroll=window.scrollY;render();window.scrollTo(0,scroll);root.querySelector(`[data-step="${el.dataset.step}"]`)?.focus({preventScroll:true})}else if(el.id==='province'){province=el.value;save('province',province);render()}else if(el.id==='open'){filters.open=el.checked;renderResults()}else if(el.dataset.filter){filters[el.dataset.filter]=el.value;renderResults()}});
 window.addEventListener('online',()=>content&&offline());window.addEventListener('offline',()=>content&&offline());
 window.addEventListener('hashchange',()=>{const [s,id]=(location.hash.slice(1)||tabs()[0]).split('/');navigate(s,decodeURIComponent(id||''))});
 try{
@@ -79,6 +119,7 @@ try{
  type=content.type;prefix='canada-'+type+'-';const storedLang=readStore(storage,prefix+'language','ru');lang=new URLSearchParams(location.search).get('lang')||storedLang;lang=lang==='en'?'en':'ru';
  favorites=readStore(storage,prefix+'favorites',[]);if(!Array.isArray(favorites))favorites=[];favorites=favorites.filter(x=>typeof x==='string');
  checked=readStore(storage,prefix+'checked',{});if(!checked||Array.isArray(checked)||typeof checked!=='object')checked={};
+ if(type==='health')phraseIds=doctorPhrases(content.health.phrases,readStore(storage,prefix+'phrases',[])).map(p=>p.id);
  const p=readStore(storage,prefix+'province','ON');province=content.provinces.some(x=>x.id===p)?p:'ON';
  const [s,id]=(location.hash.slice(1)||tabs()[0]).split('/');screen=tabs().includes(s)||s==='detail'?s:tabs()[0];selected=id||'';
  render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{$('#status').textContent=lang==='ru'?'Офлайн-кэш недоступен.':'Offline cache unavailable.'});

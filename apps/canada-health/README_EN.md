@@ -12,6 +12,12 @@ Choose one of four provinces: Ontario, British Columbia, Alberta or Quebec. A sh
 
 
 
+## Doctor card
+
+Open **Call phrases**, select three examples and choose **Show doctor**. On phones, English follows Russian in each pair. Larger screens show both languages side by side. **Print** prints just the card. Use **Edit selection** and **Clear selection** to remove all choices from this browser.
+
+Only phrase IDs are saved for the card. The card replaces bracketed prompts with labelled lines. Write the symptom and time on the printed copy. After the first online load and service worker installation, reopen the same page offline. If browser storage is blocked, selections last only until reload.
+
 ## First launch
 
 Download and unpack the app into an empty folder. Open the folder containing `index.html`. You need Python 3.9 or later; there are no packages or build steps.

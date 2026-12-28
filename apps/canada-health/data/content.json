@@ -289,7 +289,8 @@
           "en": "Book an appointment"
         },
         "ru": "Здравствуйте. Можно записаться на ближайший доступный приём?",
-        "en": "Hello. Could I book the next available appointment?"
+        "en": "Hello. Could I book the next available appointment?",
+        "id": "appointment"
       },
       {
         "title": {
@@ -297,7 +298,8 @@
           "en": "Describe a symptom"
         },
         "ru": "У меня [симптом] с [время]. Мне нужна помощь, чтобы понять, куда обратиться.",
-        "en": "I have had [symptom] since [time]. I need help deciding where to get care."
+        "en": "I have had [symptom] since [time]. I need help deciding where to get care.",
+        "id": "symptom"
       },
       {
         "title": {
@@ -305,7 +307,8 @@
           "en": "Ask about coverage"
         },
         "ru": "Принимаете ли вы мою провинциальную медицинскую карту? Есть ли платные услуги?",
-        "en": "Do you accept my provincial health card? Are there any fees?"
+        "en": "Do you accept my provincial health card? Are there any fees?",
+        "id": "coverage"
       },
       {
         "title": {
@@ -313,7 +316,8 @@
           "en": "Ask for an interpreter"
         },
         "ru": "Я говорю по-русски. Можно ли подключить переводчика?",
-        "en": "I speak Russian. Could an interpreter be arranged?"
+        "en": "I speak Russian. Could an interpreter be arranged?",
+        "id": "interpreter"
       },
       {
         "title": {
@@ -321,7 +325,8 @@
           "en": "Confirm the location"
         },
         "ru": "Подскажите адрес, вход и время, к которому нужно прийти.",
-        "en": "Could you confirm the address, entrance and arrival time?"
+        "en": "Could you confirm the address, entrance and arrival time?",
+        "id": "location"
       },
       {
         "title": {
@@ -329,7 +334,8 @@
           "en": "Discuss a prescription"
         },
         "ru": "У меня вопрос об этом рецепте. Могу я поговорить с фармацевтом?",
-        "en": "I have a question about this prescription. May I speak to the pharmacist?"
+        "en": "I have a question about this prescription. May I speak to the pharmacist?",
+        "id": "prescription"
       }
     ]
   }

@@ -13,7 +13,8 @@ export function valid(data) {
     const d = data.cities?.[name]
     return inRange(d?.wind,0,300) && percent(d.humidity) &&
       series(d.hourly,24,v => temperature(v.temp) && percent(v.pop)) &&
-      series(d.week,7,v => temperature(v.low) && temperature(v.high) && v.low <= v.high) &&
+      series(d.week,7,v => temperature(v.low) && temperature(v.high) && v.low <= v.high &&
+        (v.pop === undefined || percent(v.pop))) &&
       d.week[0].low <= d.hourly[0].temp && d.hourly[0].temp <= d.week[0].high
   })
 }
@@ -43,3 +44,16 @@ export function alerts({hourly:[{temp,sky}], wind}) {
 }
 
 export const degrees = (t, unit) => unit === 'f' ? Math.round(t * 9/5 + 32) : t
+
+export function otherCity(city, preferred) {
+  return cities.includes(preferred) && preferred !== city ? preferred : cities.find(c => c !== city)
+}
+
+export function compareWeek(a, b, unit) {
+  return a.map((first,i) => {
+    const second = b[i]
+    return {first, second,
+      high: degrees(second.high,unit) - degrees(first.high,unit),
+      pop: percent(first.pop) && percent(second.pop) ? second.pop - first.pop : null}
+  })
+}
