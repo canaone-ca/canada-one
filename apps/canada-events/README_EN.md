@@ -8,7 +8,11 @@ Choose a city, date range and event type. Open a card, save an event or download
 
 **Demo data.** The app runs entirely on local files. All events, businesses, prices, phone numbers and addresses are fictional. Do not book or call using sample listings.
 
+## Export saved events
 
+Select **Save** on a few cards and open **Saved**. Choose **Download all to calendar (.ics)** to import a single file into your calendar. Each event uses its city's time zone. Choose **CSV** for a spreadsheet with dates, local times, venues, addresses and prices in Canadian dollars. Select UTF-8 and comma separation when opening it.
+
+Both files include every saved event, even when filters hide some cards. The buttons are disabled until you save an event. Files are created on your device in the current interface language. Demo dates depend on the day of export. Downloads do not update automatically.
 
 ## First launch
 

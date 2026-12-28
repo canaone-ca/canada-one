@@ -1,4 +1,12 @@
 {
+  "print": {
+    "ru": "Печать",
+    "en": "Print"
+  },
+  "csv": {
+    "ru": "Скачать CSV",
+    "en": "Download CSV"
+  },
   "all": {
     "ru": "Все",
     "en": "All"

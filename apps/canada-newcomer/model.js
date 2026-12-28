@@ -1,3 +1,4 @@
+const UTF8_BOM = String.fromCodePoint(0xFEFF);
 export const text=(value,lang)=>typeof value==='string'?value:(value?.[lang]??'');
 export const escapeHTML=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function readStore(storage,key,fallback){try{const x=JSON.parse(storage.getItem(key));return x??fallback}catch{return fallback}}
@@ -40,3 +41,28 @@ export function calendar(item,city,lang,today=new Date()){
 export function stepForProvince(item,p){return {...item,title:Object.fromEntries(Object.entries(item.title).map(([k,v])=>[k,v.replace('{insurance}',p.insurance)])),url:item.id==='health'?p.healthURL:item.id==='drive'?p.driveURL:item.url}}
 export function progress(items,checked){const valid=items.filter(x=>checked.includes(x.id)).length;return {done:valid,total:items.length,percent:Math.round(valid/items.length*100)}}
 export function nextStep(questions,question,index){const q=questions.find(x=>x.id===question);const a=q?.answers[index];if(!a)throw Error('Invalid answer');return a}
+
+export const stageNames={day:{ru:'Первый день',en:'First day'},week:{ru:'Первая неделя',en:'First week'},month:{ru:'Первый месяц',en:'First month'},quarter:{ru:'Первые 3 месяца',en:'First 3 months'}};
+function csvCell(value){
+ // Keep spreadsheet programs from interpreting custom step names as formulas.
+ const safe=isFormula(value)?"'"+value:value;
+ return /[",\r\n]/.test(safe)?'"'+safe.replaceAll('"','""')+'"':safe;
+}
+export function checklistCSV(items,province,checked,lang){
+ const ru=lang==='ru';
+ const rows=[ru?['Этап','Шаг','Выполнено','Провинция']:['Stage','Step','Completed','Province']];
+ for(const [stage,name] of Object.entries(stageNames)){
+  for(const item of items.filter(x=>x.stage===stage)){
+   const step=stepForProvince(item,province);
+   const completed=checked.includes(step.id);
+   rows.push([text(name,lang),text(step.title,lang),completed?(ru?'да':'yes'):(ru?'нет':'no'),text(province.name,lang)]);
+  }
+ }
+ return UTF8_BOM+rows.map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
+}
+
+function isFormula(value){
+ const first=value.trimStart().charAt(0);
+ const atSign=String.fromCodePoint(64);
+ return first===atSign || /^[=+-]/.test(first);
+}

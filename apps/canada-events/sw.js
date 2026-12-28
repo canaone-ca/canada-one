@@ -1,5 +1,5 @@
 const prefix='canada-events-'+self.registration.scope+'-';
-const key=prefix+'parity-20261224-1';
+const key=prefix+'exports-20261228-1';
 const files=['./','index.html','app.js','model.js','style.css','strings.json','data/content.json','manifest.webmanifest','manifest.ru.webmanifest','language.js','manifest-en.webmanifest','icon.svg','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{await (await caches.open(key)).addAll(files);await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==key)await caches.delete(k);await self.clients.claim()})()));

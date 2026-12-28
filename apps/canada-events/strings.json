@@ -111,6 +111,14 @@
     "ru": "Бесплатно",
     "en": "Free"
   },
+  "exportCalendar": {
+    "ru": "Скачать всё в календарь (.ics)",
+    "en": "Download all to calendar (.ics)"
+  },
+  "exportInfo": {
+    "ru": "В файл попадут все сохранённые события, включая скрытые фильтрами. Всего в файле –",
+    "en": "Both formats include hidden and visible events. Total saved –"
+  },
   "calendar": {
     "ru": "Добавить в календарь (.ics)",
     "en": "Add to calendar (.ics)"

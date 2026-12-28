@@ -1,7 +1,8 @@
+const UTF8_BOM = String.fromCodePoint(0xFEFF);
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep} from '../model.js';
+import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep,checklistCSV} from '../model.js';
 const d=JSON.parse(fs.readFileSync(new URL('../data/content.json',import.meta.url)));
 const strings=JSON.parse(fs.readFileSync(new URL('../strings.json',import.meta.url)));
 test('all visible strings have RU and EN',()=>{for(const [k,v]of Object.entries(strings)){assert.ok(v.ru,k);assert.ok(v.en,k)}});
@@ -30,4 +31,41 @@ if(d.type==='health'){
  test('emergency route immediately offers 911',()=>{const n=nextStep(d.health.questions,'emergency',0);assert.equal(n.result,'emergency');assert.equal(d.health.results[n.result].phone,'911')});
  test('all care routes reachable and no dead ends',()=>{const seen=new Set();function visit(id){const q=d.health.questions.find(x=>x.id===id);assert.ok(q);for(let i=0;i<q.answers.length;i++){const a=nextStep(d.health.questions,id,i);if(a.result){assert.ok(d.health.results[a.result]);seen.add(a.result)}else visit(a.next)}}visit('emergency');assert.equal(seen.size,5)});
  test('health phrases are complete in both languages and help references are official',()=>{for(const p of d.health.phrases){assert.ok(p.ru);assert.ok(p.en)}for(const p of d.provinces){assert.ok(safeOfficial(p.helpURL));assert.equal(p.line,'811')}assert.throws(()=>nextStep(d.health.questions,'emergency',9))});
+}
+
+{
+  const {items, provinces} = JSON.parse(fs.readFileSync(new URL('../data/content.json', import.meta.url)));
+  const province = id => provinces.find(p => p.id === id);
+
+  test('CSV exports all steps in checklist order with the current Russian province and marks', () => {
+    const csv = checklistCSV([...items].reverse(), province('QC'), ['health', 'unknown'], 'ru');
+    const rows = csv.split('\r\n');
+    assert.equal(rows.shift(), UTF8_BOM+'Этап,Шаг,Выполнено,Провинция');
+    assert.equal(rows.pop(), '');
+    assert.equal(rows.length, items.length);
+    assert.match(rows[0], /^Первый день,/);
+    assert.match(rows.at(-1), /^Первые 3 месяца,/);
+    assert.deepEqual(rows.filter(row => row.includes(',да,')), [
+      'Первая неделя,Проверить регистрацию в RAMQ,да,Квебек'
+    ]);
+    assert.equal(rows.filter(row => row.endsWith(',нет,Квебек')).length, items.length - 1);
+  });
+
+  test('English export resolves insurance and uses the selected progress only', () => {
+    const health = items.filter(item => item.id === 'health');
+    const header = UTF8_BOM+'Stage,Step,Completed,Province\r\n';
+    assert.equal(checklistCSV(health, province('ON'), [], 'en'),
+      header + 'First week,Check registration for OHIP,no,Ontario\r\n');
+    assert.equal(checklistCSV(health, province('BC'), ['health'], 'en'),
+      header + 'First week,Check registration for MSP,yes,British Columbia\r\n');
+    assert.equal(checklistCSV([], province('BC'), [], 'en'), header);
+  });
+
+  test('CSV quotes multiline custom titles, commas and quotes and guards formula prefixes', () => {
+    const custom = ['Find "work",\nthen rent', ' =1+1'].map(en => ({stage:'day', title:{en}}));
+    assert.equal(checklistCSV(custom, province('ON'), [], 'en'),
+      UTF8_BOM+'Stage,Step,Completed,Province\r\n' +
+      'First day,"Find ""work"",\nthen rent",no,Ontario\r\n' +
+      "First day,' =1+1,no,Ontario\r\n");
+  });
 }

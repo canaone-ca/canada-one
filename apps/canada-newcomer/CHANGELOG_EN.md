@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.2.0 — 2026-12-28
+
+- Print the checklist for your province or export your progress to CSV.
+
 ## 2026-12-24 — complete RU/EN parity
 
 - Paired documents and screenshots, language-specific manifest and installed name, translation checks and offline startup with a language parameter.

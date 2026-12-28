@@ -10,6 +10,12 @@ Choose Ontario, British Columbia, Alberta or Quebec. Check off steps for arrival
 
 
 
+## Print and CSV
+
+On the Checklist tab, choose a province and check off completed steps. Select **Print** for a list grouped by stage with ☑ and ☐ marks. You can also save a PDF if your browser offers that option in the print dialog.
+
+**Download CSV** saves every step for the selected province in the current language. The four columns are stage, step, completed (yes/no) and province. The file uses UTF-8 with a BOM and comma separators. It is generated on your device and captures your progress at download time. Download a fresh copy after making changes.
+
 ## First launch
 
 Download and unpack the app into an empty folder. Open the folder containing `index.html`. You need Python 3.9 or later; there are no packages or build steps.

@@ -1,5 +1,5 @@
 import {initialLanguage, applyLanguage} from './language.js';
-import {text,escapeHTML as esc,readStore,toggle,eventDate,filterItems,isOpen,cityClock,calendar,safeOfficial,stepForProvince,progress,nextStep} from './model.js';
+import {text,escapeHTML as esc,readStore,toggle,eventDate,filterItems,isOpen,cityClock,calendar,favoritesCalendar,favoritesCSV,safeOfficial,stepForProvince,progress,nextStep} from './model.js';
 const $=s=>document.querySelector(s),root=$('#app');
 let content,strings,storage;try{storage=localStorage}catch{storage={getItem:()=>null,setItem:()=>{throw Error('Storage unavailable')}}}
 let type='',prefix='',lang='ru',screen='',selected='',favorites=[],province='ON',checked={},question='emergency',result='',confirmReset=false,storeFailed=false;
@@ -29,10 +29,27 @@ function money(value){return value===0?t('free'):new Intl.NumberFormat(lang==='r
 function businessState(item){const c=city(item.city),open=isOpen(item,c.timezone);return `<b class="${open?'':'closed'}">${t(open?'open':'closed')}</b><span>${esc(tr(c.name))} · ${cityClock(c.timezone).time}</span>`}
 function card(item){return `<article class="card">${art(item)}<div class="card-body"><span class="pill">${esc(tr(kind(item.kind).name))}</span><h2>${esc(tr(item.title))}</h2><div class="meta">${type==='events'?`${esc(tr(city(item.city).name))} · ${eventMeta(item)}`:businessState(item)}</div><p>${esc(tr(item.description))}</p>${type==='events'?`<strong>${money(item.price)}</strong><small>${esc(tr(item.venue))}</small>`:`<small>${item.languages.join(' · ')}</small>`}<div class="actions"><button class="primary" data-detail="${item.id}">${t('details')}</button>${favoriteButton(item.id)}</div></div></article>`}
 function listFilters(){return `<div class="filters">${type==='directory'?`<label><span>${t('search')}</span><input id="search" type="search" maxlength="100" value="${esc(filters.search)}" placeholder="${lang==='ru'?'Например, ремонт':'Try repairs'}"></label>`:''}${select('city','city',opts(content.cities,filters.city))}${select('kind','kind',opts(content.kinds,filters.kind))}${type==='events'?select('when','when',`<option value="">${t('all')}</option>${['today','weekend','month'].map(k=>`<option value="${k}" ${filters.when===k?'selected':''}>${t(k)}</option>`).join('')}`):`${select('language','languages',`<option value="">${t('all')}</option>${['RU','UK','EN'].map(k=>`<option ${filters.language===k?'selected':''}>${k}</option>`).join('')}`)}<label class="check-label"><input id="open" type="checkbox" ${filters.open?'checked':''}>${t('open')}</label>`}<button data-reset>${t('reset')}</button></div>`}
+const savedItems=()=>content.items.filter(x=>favorites.includes(x.id));
+function exportControls(count){
+ if(type!=='events'||screen!=='favorites')return '';
+ const attrs=count?'aria-describedby="export-info"':'disabled aria-describedby="empty-favorites"';
+ return `<div class="actions exports">
+  <button class="primary" data-export="ics" ${attrs}>${t('exportCalendar')}</button>
+  <button data-export="csv" ${attrs}>CSV</button>
+ </div>${count?`<p class="note" id="export-info">${t('exportInfo')} ${count}</p>`:''}`;
+}
+function download(data,mime,name){
+ const url=URL.createObjectURL(new Blob([data],{type:mime+';charset=utf-8'}));
+ const a=document.createElement('a');
+ a.href=url;
+ a.download=name;
+ a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 function renderResults(){
- const source=screen==='favorites'?content.items.filter(x=>favorites.includes(x.id)):content.items;
+ const source=screen==='favorites'?savedItems():content.items;
  const rows=filterItems(source,filters,{cities:content.cities,type});
- $('#results').innerHTML=`<div class="heading"><h2>${t(screen==='favorites'?'favorites':'list')}</h2><span class="count" role="status">${t('found')}: ${rows.length}</span></div>${rows.length?`<div class="grid">${rows.map(card).join('')}</div>`:`<p class="empty">${t(screen==='favorites'&&!source.length?'emptyFav':'empty')}</p>`}`;
+ $('#results').innerHTML=`<div class="heading"><h2>${t(screen==='favorites'?'favorites':'list')}</h2><span class="count" role="status">${t('found')}: ${rows.length}</span></div>${exportControls(source.length)}${rows.length?`<div class="grid">${rows.map(card).join('')}</div>`:`<p class="empty" id="empty-favorites">${t(screen==='favorites'&&!source.length?'emptyFav':'empty')}</p>`}`;
 }
 function list(){root.innerHTML=(screen==='list'?hero():'')+listFilters()+`<p class="note">${t(type==='events'?'dateNote':'hourNote')}</p><div id="results"></div>`;renderResults()}
 function detail(){const item=content.items.find(x=>x.id===selected);if(!item){screen='list';return render()}
@@ -63,7 +80,17 @@ root.addEventListener('click',e=>{
  else if(b.hasAttribute('data-detail'))navigate('detail',b.dataset.detail);
  else if(b.hasAttribute('data-save')){favorites=toggle(favorites,b.dataset.save);save('favorites',favorites);const y=window.scrollY,id=b.dataset.save;render();window.scrollTo(0,y);root.querySelector(`[data-save="${id}"]`)?.focus({preventScroll:true})}
  else if(b.hasAttribute('data-reset')){filters={city:'',kind:'',when:'',search:'',language:'',open:false};render()}
- else if(b.hasAttribute('data-calendar')){const item=content.items.find(x=>x.id===b.dataset.calendar),blob=new Blob([calendar(item,city(item.city),lang)],{type:'text/calendar;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='demo-event-'+item.id+'.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+ else if(b.hasAttribute('data-calendar')){
+  const item=content.items.find(x=>x.id===b.dataset.calendar);
+  download(calendar(item,city(item.city),lang),'text/calendar','demo-event-'+item.id+'.ics');
+ }
+ else if(type==='events'&&screen==='favorites'&&b.hasAttribute('data-export')){
+  const items=savedItems();
+  if(!items.length)return;
+  const now=new Date();
+  if(b.dataset.export==='ics')download(favoritesCalendar(items,content.cities,lang,now),'text/calendar','demo-favorites.ics');
+  else if(b.dataset.export==='csv')download(favoritesCSV(items,content.cities,lang,now),'text/csv','demo-favorites.csv');
+ }
  else if(b.hasAttribute('data-answer')){const next=nextStep(content.health.questions,question,+b.dataset.answer);if(next.result)result=next.result;else question=next.next;render()}
  else if(b.hasAttribute('data-restart')){question='emergency';result='';render()}
  else if(b.hasAttribute('data-reset-progress')){confirmReset=true;render()}

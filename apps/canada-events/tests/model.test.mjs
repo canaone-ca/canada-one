@@ -1,7 +1,8 @@
+const UTF8_BOM = String.fromCodePoint(0xFEFF);
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep} from '../model.js';
+import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep,favoritesCalendar,favoritesCSV} from '../model.js';
 const d=JSON.parse(fs.readFileSync(new URL('../data/content.json',import.meta.url)));
 const strings=JSON.parse(fs.readFileSync(new URL('../strings.json',import.meta.url)));
 test('all visible strings have RU and EN',()=>{for(const [k,v]of Object.entries(strings)){assert.ok(v.ru,k);assert.ok(v.en,k)}});
@@ -30,4 +31,47 @@ if(d.type==='health'){
  test('emergency route immediately offers 911',()=>{const n=nextStep(d.health.questions,'emergency',0);assert.equal(n.result,'emergency');assert.equal(d.health.results[n.result].phone,'911')});
  test('all care routes reachable and no dead ends',()=>{const seen=new Set();function visit(id){const q=d.health.questions.find(x=>x.id===id);assert.ok(q);for(let i=0;i<q.answers.length;i++){const a=nextStep(d.health.questions,id,i);if(a.result){assert.ok(d.health.results[a.result]);seen.add(a.result)}else visit(a.next)}}visit('emergency');assert.equal(seen.size,5)});
  test('health phrases are complete in both languages and help references are official',()=>{for(const p of d.health.phrases){assert.ok(p.ru);assert.ok(p.en)}for(const p of d.provinces){assert.ok(safeOfficial(p.helpURL));assert.equal(p.line,'811')}assert.throws(()=>nextStep(d.health.questions,'emergency',9))});
+}
+
+{
+  const {items,cities}=JSON.parse(fs.readFileSync(new URL('../data/content.json',import.meta.url),'utf8'));
+  const saved=items.slice(0,2);
+  const today=new Date(2026,11,28,12);
+  const unfold=data=>data.replace(/\r\n /g,'');
+  const uids=data=>unfold(data).match(/^UID:.+$/gm);
+
+  test('one calendar contains every saved event once in its city time zone',()=>{
+   const data=favoritesCalendar(saved,cities,'en',today);
+   assert.equal(data.split('BEGIN:VCALENDAR').length,2);
+   assert.equal(data.split('END:VCALENDAR').length,2);
+   assert.ok(data.endsWith('END:VCALENDAR\r\n'));
+   const events=data.split('BEGIN:VEVENT\r\n').slice(1);
+   assert.equal(events.length,saved.length);
+   assert.equal(data.split('END:VEVENT\r\n').length,3);
+   assert.match(events[0],/DTSTART;TZID=America\/Toronto:20261228T193000/);
+   assert.match(events[1],/DTSTART;TZID=America\/Vancouver:/);
+   assert.equal(new Set(uids(data)).size,saved.length);
+   assert.deepEqual(uids(data),uids(favoritesCalendar(saved,cities,'ru',new Date(2027,0,1))));
+   assert.equal(calendar(items[0],cities[0],'en',today),favoritesCalendar([items[0]],cities,'en',today));
+  });
+
+  test('UTF-8 folding and escaping survive unfolding across punctuation and line endings',()=>{
+   const title='Кино 🎬'.repeat(30)+', зал; A\\ B\n C\r D\r\n E';
+   const data=favoritesCalendar([{...items[0],title:{ru:title}}],cities,'ru',today);
+   assert.ok(data.includes('\r\n '));
+   for(const line of data.split('\r\n'))assert.ok(Buffer.byteLength(line)<=75);
+   assert.ok(unfold(data).includes('SUMMARY:'+'Кино 🎬'.repeat(30)+'\\, зал\\; A\\\\ B\\n C\\n D\\n E\r\n'));
+  });
+
+  test('CSV includes a UTF-8 BOM, local dates, quoted fields and localized headers',()=>{
+   const item={...items[0],title:{ru:'Тест, "кино"\nзал',en:'Film'}};
+   const csv=favoritesCSV([item],cities,'ru',today);
+   assert.equal(Buffer.from(csv).subarray(0,3).toString('hex'),'efbbbf');
+   assert.ok(csv.startsWith(UTF8_BOM+'Событие (демо),Дата,'));
+   assert.ok(csv.includes('\r\n"Тест, ""кино""\nзал",2026-12-28,19:30,America/Toronto,90,'));
+   const en=favoritesCSV(saved,cities,'en',today);
+   assert.ok(en.startsWith(UTF8_BOM+'Event (demo),Date,'));
+   assert.ok(en.includes('America/Vancouver'));
+   assert.equal(en.trimEnd().split('\r\n').length,3);
+  });
 }

@@ -3,3 +3,23 @@
 @media(max-width:610px){.bar{min-height:62px;gap:6px}.brand{font-size:18px;gap:6px}.brand img{width:27px;height:27px}.title{margin:18px 0 13px;gap:8px}.title strong{font-size:19px}.grid,.contact-grid,.progress-grid{grid-template-columns:1fr}.hero{padding:23px 20px;grid-template-columns:1fr 50px;gap:5px;border-radius:18px}.hero .big-icon{width:50px;height:65px}h1{font-size:28px}.hero p{font-size:14px}.eyebrow{font-size:10px;letter-spacing:1px}nav button{font-size:12px;padding:9px 5px;gap:5px}nav svg{width:17px;height:17px}.filters{padding:15px;gap:12px}.filters label{flex:1 1 100%;min-width:0}.filters button{width:100%}.filters .check-label{flex:1 1 100%}.card-body{padding:18px}.art{height:120px}.card .actions button{flex:1;font-size:14px}.panel{padding:20px}.question h2{font-size:23px}.step{padding:15px;gap:10px}.step label{font-size:15px}.step p{font-size:13px}.step a{font-size:14px}dl{grid-template-columns:90px 1fr;gap:10px}.detail h1{font-size:27px}.warning{font-size:14px}.detail .actions button{width:100%}.heading h2{font-size:21px}}
 
 .art .scene{position:absolute;inset:0;width:100%;height:100%;stroke-width:1}.art>svg:not(.scene){position:relative}
+
+.print-title,.print-mark{display:none}
+.filters .actions{flex-wrap:wrap}
+.filters .actions button{width:auto}
+@media print{
+ body.print-checklist{background:white;color:black}
+ .print-checklist> :not(.wrap),
+ .print-checklist>.wrap> :not(#app),
+ .print-checklist #app> :not(.stage,.print-title),
+ .print-checklist .step-body> :not(label),
+ .print-checklist .step input{display:none!important}
+ .print-checklist .wrap{width:100%}
+ .print-checklist .print-title{display:block;font-size:17pt;margin:0 0 12pt}
+ .print-checklist .stage{margin:12pt 0;break-inside:avoid}
+ .print-checklist .stage h2{font-size:13pt;margin:0 0 4pt}
+ .print-checklist .steps{display:block;margin:0}
+ .print-checklist .step{display:block;padding:2pt 0;border:none;box-shadow:none}
+ .print-checklist .step label{font:11pt/1.35 system-ui;color:black;text-decoration:none}
+ .print-checklist .print-mark{display:inline;font:14pt/1.2 "DejaVu Sans","Segoe UI Symbol",sans-serif}
+}

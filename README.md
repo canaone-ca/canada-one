@@ -6,9 +6,13 @@ Plan your first weeks in Canada with a checklist for your province, then explore
 
 **[Try the nine mini apps](https://canaone.ca/demo/?lang=en)** · [Читать по-русски](README_RU.md) · [Visit Canada One](https://canaone.ca/en/)
 
-[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) [![Release v1.1](https://img.shields.io/badge/Release-v1.1-0E3B3B)](https://github.com/canaone-ca/canada-one/releases/tag/v1.1)
+[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) [![Release v1.2.0](https://img.shields.io/badge/Release-v1.2.0-0E3B3B)](https://github.com/canaone-ca/canada-one/releases/tag/v1.2.0)
 
 ![Canada One mini apps in the browser](assets/demo.png)
+
+## What’s new in 1.2.0
+
+Download your favourite events as one calendar file or a CSV. Print the checklist for your province or export your progress to CSV. Both apps use demo data.
 
 ## Quick start
 

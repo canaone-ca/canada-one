@@ -1,5 +1,5 @@
 import {initialLanguage, applyLanguage} from './language.js';
-import {text,escapeHTML as esc,readStore,toggle,eventDate,filterItems,isOpen,cityClock,calendar,safeOfficial,stepForProvince,progress,nextStep} from './model.js';
+import {text,escapeHTML as esc,readStore,toggle,eventDate,filterItems,isOpen,cityClock,calendar,safeOfficial,stepForProvince,progress,nextStep,stageNames,checklistCSV} from './model.js';
 const $=s=>document.querySelector(s),root=$('#app');
 let content,strings,storage;try{storage=localStorage}catch{storage={getItem:()=>null,setItem:()=>{throw Error('Storage unavailable')}}}
 let type='',prefix='',lang='ru',screen='',selected='',favorites=[],province='ON',checked={},question='emergency',result='',confirmReset=false,storeFailed=false;
@@ -40,11 +40,23 @@ function detail(){const item=content.items.find(x=>x.id===selected);if(!item){sc
  const hours=type==='directory'?`<div class="hours"><h2>${t('hours')}</h2>${[1,2,3,4,5,6,0].map(day=>`<div><span>${new Intl.DateTimeFormat(lang==='ru'?'ru':'en',{weekday:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2026,0,4+day)))}</span><strong>${item.hours[day]?.join('–')||(lang==='ru'?'Выходной':'Closed')}</strong></div>`).join('')}<p class="note">${t('hourNote')}</p></div>`:'';
  root.innerHTML=`<button data-screen="${tabs()[0]}">← ${t('back')}</button><section class="detail"><div>${art(item)}<h1>${esc(tr(item.title))}</h1><p class="note">${esc(tr(item.description))}</p></div><div class="panel"><span class="pill">${esc(tr(kind(item.kind).name))}</span><dl><dt>${t('city')}</dt><dd>${esc(tr(c.name))}</dd>${type==='events'?`<dt>${t('when')}</dt><dd>${eventMeta(item)}</dd><dt>${t('venue')}</dt><dd>${esc(tr(item.venue))}</dd><dt>${t('price')}</dt><dd>${money(item.price)}</dd>`:`<dt>${t('phone')}</dt><dd><a href="tel:${item.phone.replace(/[^+\d]/g,'')}">${esc(item.phone)}</a></dd><dt>${t('languages')}</dt><dd>${item.languages.join(' · ')}</dd>`}<dt>${t('address')}</dt><dd>${esc(tr(item.address))}</dd></dl>${type==='directory'?`<div class="meta">${businessState(item)}</div>`:''}<div class="actions">${favoriteButton(item.id)}${type==='events'?`<button class="primary" data-calendar="${item.id}">${t('calendar')}</button>`:''}</div>${hours}<p class="note">${t('fiction')}</p></div></section>`;
 }
-const stageNames={day:{ru:'Первый день',en:'First day'},week:{ru:'Первая неделя',en:'First week'},month:{ru:'Первый месяц',en:'First month'},quarter:{ru:'Первые 3 месяца',en:'First 3 months'}};
-function provinceControl(){return `<div class="filters">${select('province','province',opts(content.provinces,province,false))}<small>${type==='health'?'ON · BC · AB · QC':t('local')}</small></div>`}
+function exportControls(){
+ if(type!=='newcomer'||screen!=='checklist')return '';
+ return `<div class="actions"><button data-print>${t('print')}</button><button data-csv>${t('csv')}</button></div>`;
+}
+function downloadChecklist(){
+ const csv=checklistCSV(content.items,prov(),getChecked(),lang);
+ const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+ const link=document.createElement('a');
+ link.href=url;
+ link.download=`demo-checklist-${province}-${lang}.csv`;
+ link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function provinceControl(){return `<div class="filters">${select('province','province',opts(content.provinces,province,false))}<small>${type==='health'?'ON · BC · AB · QC':t('local')}</small>${exportControls()}</div>`}
 function getChecked(){return Array.isArray(checked[province])?checked[province]:[]}
-function stepView(item){const x=stepForProvince(item,prov()),done=getChecked().includes(x.id);return `<article class="step"><div class="step-body"><label class="${done?'complete':''}"><input type="checkbox" data-step="${x.id}" ${done?'checked':''}>${esc(tr(x.title))}</label><p>${esc(tr(x.description))}</p><small>${t('where')}: </small>${official(x.url)}</div></article>`}
-function newcomer(){const state=progress(content.items,getChecked());root.innerHTML=(screen==='checklist'?hero():`<h1>${t('progress')}</h1>`)+provinceControl()+`<p class="note">${t('stagesNote')}</p><section class="panel"><h2>${t('done')}: ${state.done} / ${state.total}</h2><progress class="progressbar" value="${state.done}" max="${state.total}" aria-label="${t('progress')}"></progress><p class="note">${t('network')}</p></section>`+(screen==='progress'?`<div class="progress-grid">${Object.entries(stageNames).map(([id,name])=>{const list=content.items.filter(x=>x.stage===id),p=progress(list,getChecked());return `<article><h2>${tr(name)}</h2><strong>${p.done} / ${p.total}</strong><small>${t('done')}</small></article>`}).join('')}</div><button data-screen="checklist" class="primary">${t('checklist')}</button><div class="heading"><button data-reset-progress>${t('resetProgress')}</button></div>${confirmReset?`<div class="confirm"><p>${t('resetProgress')}?</p><div class="actions"><button class="primary" data-confirm-reset>${t('confirm')}</button><button data-cancel>${t('cancel')}</button></div></div>`:''}`:Object.entries(stageNames).map(([id,name])=>`<section class="stage"><h2>${tr(name)}</h2><div class="steps">${content.items.filter(x=>x.stage===id).map(stepView).join('')}</div></section>`).join(''))}
+function stepView(item){const x=stepForProvince(item,prov()),done=getChecked().includes(x.id);return `<article class="step"><div class="step-body"><label class="${done?'complete':''}"><span class="print-mark" aria-hidden="true">${done?'☑':'☐'}</span><input type="checkbox" data-step="${x.id}" ${done?'checked':''}>${esc(tr(x.title))}</label><p>${esc(tr(x.description))}</p><small>${t('where')}: </small>${official(x.url)}</div></article>`}
+function newcomer(){const state=progress(content.items,getChecked());root.innerHTML=(screen==='checklist'?hero()+`<h1 class="print-title">${t('checklist')} · ${esc(tr(prov().name))} · ${t('demo')}</h1>`:`<h1>${t('progress')}</h1>`)+provinceControl()+`<p class="note">${t('stagesNote')}</p><section class="panel"><h2>${t('done')}: ${state.done} / ${state.total}</h2><progress class="progressbar" value="${state.done}" max="${state.total}" aria-label="${t('progress')}"></progress><p class="note">${t('network')}</p></section>`+(screen==='progress'?`<div class="progress-grid">${Object.entries(stageNames).map(([id,name])=>{const list=content.items.filter(x=>x.stage===id),p=progress(list,getChecked());return `<article><h2>${tr(name)}</h2><strong>${p.done} / ${p.total}</strong><small>${t('done')}</small></article>`}).join('')}</div><button data-screen="checklist" class="primary">${t('checklist')}</button><div class="heading"><button data-reset-progress>${t('resetProgress')}</button></div>${confirmReset?`<div class="confirm"><p>${t('resetProgress')}?</p><div class="actions"><button class="primary" data-confirm-reset>${t('confirm')}</button><button data-cancel>${t('cancel')}</button></div></div>`:''}`:Object.entries(stageNames).map(([id,name])=>`<section class="stage"><h2>${tr(name)}</h2><div class="steps">${content.items.filter(x=>x.stage===id).map(stepView).join('')}</div></section>`).join(''))}
 function contacts(){return `<h1>${t('contacts')}</h1><p class="note">${t('reference')}</p><div class="contact-grid"><article class="contact"><h2>${lang==='ru'?'Экстренная помощь в Канаде':'Emergency help in Canada'}</h2><a class="phone" href="tel:911">911</a><p>${t('disclaimer')}</p>${official(content.provinces.find(p=>p.id==='QC').helpURL)}</article>${content.provinces.map(p=>`<article class="contact"><h2>${esc(tr(p.name))}</h2><a class="phone" href="tel:811">811</a><p>${esc(tr(p.option))}</p>${official(p.helpURL)}</article>`).join('')}</div><p class="note">${t('network')}</p>`}
 function health(){
  if(screen==='contacts'){root.innerHTML=contacts();return}
@@ -52,7 +64,9 @@ function health(){
  let body='';if(result){const r=content.health.results[result];body=`<section class="panel question result"><h2>${esc(tr(r.title))}</h2><p>${esc(tr(r.text))}</p>${r.phone?`<a class="phone" href="tel:${r.phone}">${r.phone}</a>`:''}${result==='telehealth'?`<p>${esc(tr(prov().name))} · ${esc(tr(prov().option))}</p>`:''}<p>${official(result==='emergency'?content.provinces.find(p=>p.id==='QC').helpURL:prov().helpURL)}</p><p class="note">${t('disclaimer')}</p><div class="actions"><button data-restart>${t('restart')}</button><button data-screen="phrases">${t('phrases')}</button></div></section>`}else{const q=content.health.questions.find(x=>x.id===question);body=`<section class="panel question"><h2>${esc(tr(q.title))}</h2><p class="muted">${esc(tr(q.hint))}</p><div class="choices">${q.answers.map((a,i)=>`<button data-answer="${i}">${esc(tr(a.label))} →</button>`).join('')}</div>${question!=='emergency'?`<p><button data-restart>${t('restart')}</button></p>`:''}</section>`}
  root.innerHTML=hero()+provinceControl()+body+`<p class="note">${t('network')}</p>`;
 }
-function render(){header();if(type==='newcomer')newcomer();else if(type==='health')health();else if(screen==='detail')detail();else list()}
+function render(){
+ document.body.classList.toggle('print-checklist',type==='newcomer'&&screen==='checklist');
+ header();if(type==='newcomer')newcomer();else if(type==='health')health();else if(screen==='detail')detail();else list()}
 function navigate(s,id=''){if(![...tabs(),'detail'].includes(s))s=tabs()[0];screen=s;selected=id;confirmReset=false;if(s==='guide'){question='emergency';result=''}history.replaceState(null,'','#'+s+(id?'/'+encodeURIComponent(id):''));render();root.focus({preventScroll:true});window.scrollTo(0,0)}
 function offline(){ $('#offline').hidden=navigator.onLine;$('#offline').textContent=t('offline') }
 $('#languages').addEventListener('click',e=>{if(!content)return;const b=e.target.closest('button');if(!b)return;lang=b.id;save('language',lang);render()});
@@ -60,6 +74,8 @@ $('#nav').addEventListener('click',e=>{const b=e.target.closest('[data-screen]')
 root.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.hasAttribute('data-screen'))navigate(b.dataset.screen);
+ else if(type==='newcomer'&&b.hasAttribute('data-print'))window.print();
+ else if(type==='newcomer'&&b.hasAttribute('data-csv'))downloadChecklist();
  else if(b.hasAttribute('data-detail'))navigate('detail',b.dataset.detail);
  else if(b.hasAttribute('data-save')){favorites=toggle(favorites,b.dataset.save);save('favorites',favorites);const y=window.scrollY,id=b.dataset.save;render();window.scrollTo(0,y);root.querySelector(`[data-save="${id}"]`)?.focus({preventScroll:true})}
  else if(b.hasAttribute('data-reset')){filters={city:'',kind:'',when:'',search:'',language:'',open:false};render()}
