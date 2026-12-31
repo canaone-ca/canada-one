@@ -12,6 +12,11 @@ A small local reading companion. Choose a city and topic, search in Russian or E
 
 [Mobile feed](docs/screenshots/en-390-feed.png) · [Story](docs/screenshots/en-390-article.png) · [Read later](docs/screenshots/en-390-saved.png)
 
+
+## Markdown export
+
+Open a story and press “Download as Markdown”, or open “Read later” and press “Download shelf as Markdown”. The .md file goes to your browser downloads. It contains the title, city, topic, date, summary, full text and the demo-data note. Export works offline because saved stories are kept in the browser.
+
 ## First launch
 
 Download and extract the project archive. Open `apps/canada-news`, the folder containing `index.html`. Python 3.9 or newer is required. No package installation or build is needed. Run one command from this folder and leave the terminal open.

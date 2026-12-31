@@ -1,6 +1,6 @@
 import {initialLanguage, applyLanguage} from './language.js';
 import {strings,cities,topics} from './strings.js';
-import {validateNews,filterNews,readSaved,toggleSaved,relatedNews} from './model.js';
+import {validateNews,filterNews,readSaved,toggleSaved,relatedNews,articleMarkdown,shelfMarkdown,markdownName} from './model.js';
 const $=s=>document.querySelector(s);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const storage={getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)};
@@ -10,6 +10,8 @@ const t=k=>strings[lang][k];
 const cover=a=>`art/${a.topic}-${[...a.id].reduce((n,c)=>n+c.charCodeAt(0),0)%6}.svg`;
 const date=a=>new Intl.DateTimeFormat(lang==='ru'?'ru-CA':'en-CA',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(a.date));
 const isSaved=a=>saved.some(x=>x.id===a.id);
+const dict={cities,topics,strings};
+function download(text,name){const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([text],{type:'text/markdown;charset=utf-8'}));link.download=name;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),1000);notify('mdDone')}
 function notify(key){noticeKey=key;$('#notice').hidden=!key;$('#notice').textContent=key?t(key):'';}
 function saveButton(a){return `<button class="bookmark" data-save="${esc(a.id)}" aria-pressed="${isSaved(a)}">${isSaved(a)?'✓ ': '+ '}${t(isSaved(a)?'remove':'save')}</button>`}
 function card(a){const b=a[lang];return `<article class="card" data-id="${esc(a.id)}"><a class="cover" href="#article/${esc(a.id)}" tabindex="-1" aria-hidden="true"><img src="${cover(a)}" alt="" width="800" height="450" loading="lazy"><span class="tag">${topics[a.topic][lang]}</span></a><div class="cardbody"><div class="meta"><b>${cities[a.city][lang]}</b><span>·</span><time datetime="${esc(a.date)}">${date(a)}</time><span>· ${a.readingMinutes} ${t('minutes')}</span></div><h3><a href="#article/${esc(a.id)}">${esc(b.title)}</a></h3><p class="summary">${esc(b.summary)}</p><div class="cardbottom"><a class="read" href="#article/${esc(a.id)}">${t('read')} ↗</a>${saveButton(a)}</div></div></article>`}
@@ -34,9 +36,9 @@ function render(focus=false){
   if(!a){main.innerHTML+=`<h2 class="headline">${t('notFound')}</h2>`;return}
   const b=a[lang],related=relatedNews(items.length?items:saved,a);
   document.title=`${b.title} · Canada One`;
-  main.innerHTML+=`<article class="story"><div class="storyheader"><div class="meta"><b>${cities[a.city][lang]}</b><span>· ${topics[a.topic][lang]}</span><span>·</span><time datetime="${esc(a.date)}">${date(a)}</time><span>· ${a.readingMinutes} ${t('minutes')}</span></div><h2 class="headline">${esc(b.title)}</h2><p class="summary">${esc(b.summary)}</p>${saveButton(a)}</div><img class="storycover" src="${cover(a)}" alt="${t('cover')}: ${topics[a.topic][lang]}" width="800" height="450"><div class="prose">${b.body.map(p=>`<p>${esc(p)}</p>`).join('')}<p class="fiction">${t('fiction')}</p></div></article>${related.length?`<h2 class="related">${t('related')}</h2><div class="grid">${related.map(card).join('')}</div>`:''}`;
+  main.innerHTML+=`<article class="story"><div class="storyheader"><div class="meta"><b>${cities[a.city][lang]}</b><span>· ${topics[a.topic][lang]}</span><span>·</span><time datetime="${esc(a.date)}">${date(a)}</time><span>· ${a.readingMinutes} ${t('minutes')}</span></div><h2 class="headline">${esc(b.title)}</h2><p class="summary">${esc(b.summary)}</p><div class="storyactions">${saveButton(a)}<button class="mdbutton" data-md="${esc(a.id)}">⤓ ${t('md')}</button></div></div><img class="storycover" src="${cover(a)}" alt="${t('cover')}: ${topics[a.topic][lang]}" width="800" height="450"><div class="prose">${b.body.map(p=>`<p>${esc(p)}</p>`).join('')}<p class="fiction">${t('fiction')}</p></div></article>${related.length?`<h2 class="related">${t('related')}</h2><div class="grid">${related.map(card).join('')}</div>`:''}`;
  }else if(shelf){
-  main.innerHTML=`<div class="pageheading"><span class="eyebrow">CANADA ONE / ${t('saved')}</span><h2 class="headline">${t('savedTitle')}</h2><p>${t('savedIntro')}</p></div>${saved.length?`<div class="grid">${filterNews(saved).map(card).join('')}</div>`:empty('emptySaved')}`;
+  main.innerHTML=`<div class="pageheading"><span class="eyebrow">CANADA ONE / ${t('saved')}</span><h2 class="headline">${t('savedTitle')}</h2><p>${t('savedIntro')}</p>${saved.length?`<button class="mdbutton" id="md-all">⤓ ${t('mdAll')}</button>`:''}</div>${saved.length?`<div class="grid">${filterNews(saved).map(card).join('')}</div>`:empty('emptySaved')}`;
  }else{
   main.innerHTML=`<section class="hero"><div><span class="eyebrow">${t('eyebrow')}</span><h2 class="headline">${t('hero')}</h2><p>${t('intro')}</p></div><img src="art/transport-0.svg" alt="" width="800" height="450"></section>${filterForm()}`;
   renderResults();$('#filters').addEventListener('submit',e=>e.preventDefault());
@@ -48,6 +50,8 @@ function render(focus=false){
 }
 $('.skip').addEventListener('click',e=>{e.preventDefault();$('#main').focus();$('#main').scrollIntoView({block:'start'})});
 $('#main').addEventListener('click',e=>{
+ const md=e.target.closest('[data-md],#md-all');
+ if(md){const now=new Date();if(md.id==='md-all')download(shelfMarkdown(saved,lang,dict,now),markdownName(lang,'',now));else{const a=saved.find(x=>x.id===md.dataset.md)||items.find(x=>x.id===md.dataset.md);if(a)download(articleMarkdown(a,lang,dict),markdownName(lang,a.id,now))}return}
  const button=e.target.closest('[data-save]');if(!button)return;
  const id=button.dataset.save,a=items.find(a=>a.id===id)||saved.find(a=>a.id===id);if(!a)return;
  const wasSaved=isSaved(a),view=$('#main').dataset.view;

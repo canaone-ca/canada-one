@@ -1,5 +1,5 @@
 import {initialLanguage, applyLanguage} from './language.js';
-import {topics, people, timing, match, progress} from './model.js'
+import {topics, people, timing, match, progress, toCSV, csvName} from './model.js'
 import * as strings from './strings.js'
 
 const $ = selector => document.querySelector(selector)
@@ -90,11 +90,51 @@ function directory() {
     select.value = filter
     select.onchange = () => { filter = select.value; update() }
   }
+  const tools = el(main,'div',null,'actions listtools')
+  const csv = button(tools,t.csv,()=>{
+    const blob = new Blob([toCSV(current,lang,t,checked)],{type:'text/csv;charset=utf-8'})
+    const link = document.createElement('a')
+    link.href = URL.createObjectURL(blob)
+    link.download = csvName(lang,result ? answers : {topic:filter==='all'?'':filter})
+    document.body.append(link); link.click(); link.remove()
+    setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+    note.textContent = t.csvDone
+  })
+  csv.id = 'csv'
+  button(tools,t.printList,()=>{
+    document.body.classList.add('printing-list')
+    window.print()
+    setTimeout(()=>document.body.classList.remove('printing-list'),0)
+  },'primary').id = 'print-list'
+  const note = el(main,'p',t.listHint,'hint')
+  note.setAttribute('role','status')
   const count = el(main,'p',null,'eyebrow')
   count.setAttribute('role','status')
   const list = el(main,'div',null,'cards')
+  const sheet = el(main,'section',null,'printlist')
+  let current = []
+  function printable(items) {
+    sheet.replaceChildren()
+    const when = new Intl.DateTimeFormat(lang==='ru'?'ru-CA':'en-CA',{dateStyle:'long'}).format(new Date())
+    el(sheet,'p',(result ? questions.map(q => t[answers[q]]).join(' · ') : t[filter])+' · '+t.printedOn+' '+when,'eyebrow')
+    items.forEach((p,index) => {
+      const data = p[lang], {keys} = progress(p,checked)
+      const box = el(sheet,'article')
+      el(box,'h3',(index+1)+'. '+data.title)
+      el(box,'p',t[p.topic]+' · '+t.audience+': '+(p.people.map(id=>t[id]).join(', ') || t.everyone))
+      el(box,'p',data.description)
+      for (const section of ['docs','steps']) {
+        el(box,'h4',t[section])
+        const ul = el(box,'ul')
+        for (const text of data[section]) el(ul,'li',(checked.has(keys.shift())?'☑ ':'☐ ')+text)
+      }
+    })
+  }
   function update() {
     const items = result ? match(programs,answers) : programs.filter(p => filter === 'all' || p.topic === filter)
+    current = items
+    printable(items)
+    csv.disabled = !items.length
     list.replaceChildren()
     count.textContent = items.length ? t.found+' · '+items.length : t.empty
     for (const p of items) {

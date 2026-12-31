@@ -12,7 +12,7 @@ export const ru = {
  reason:'Подходит всем', urgent:'Для срочного обращения', later:'Для подготовки заранее',
  storage:'Браузер не сохраняет изменения. Перед закрытием распечатайте список.',
  failure:'Не удалось загрузить каталог. Проверьте подключение и обновите страницу.', saved:'Отметки сохраняются в этом браузере.',
- empty:'Вариантов пока нет. Посмотрите другие категории в каталоге.', skip:'Перейти к содержанию'
+ empty:'Вариантов пока нет. Посмотрите другие категории в каталоге.', skip:'Перейти к содержанию', printList:'Распечатать подборку', csv:'Скачать CSV', csvNo:'№', csvCategory:'Категория', csvProgram:'Программа', csvDescription:'Описание', csvTiming:'Срочность', csvDone:'Файл CSV сохранён. Откройте его в Excel, Numbers или Google Таблицах.', printedOn:'Список подготовлен', listHint:'CSV и печать берут весь список ниже вместе с документами, шагами и вашими отметками.'
 }
 export const en = {
  title:'Find support', demo:'Demo data: this is an example, not official information.', note:'Check the details with official services.',
@@ -28,5 +28,5 @@ export const en = {
  reason:'Suits everyone', urgent:'For urgent requests', later:'For planning ahead',
  storage:'This browser cannot save changes. Print your list before closing.',
  failure:'Could not load the directory. Check your connection and reload.', saved:'Checkmarks are saved in this browser.',
- empty:'No options yet. Try another category in the directory.', skip:'Skip to content'
+ empty:'No options yet. Try another category in the directory.', skip:'Skip to content', printList:'Print this list', csv:'Download CSV', csvNo:'No.', csvCategory:'Category', csvProgram:'Program', csvDescription:'Description', csvTiming:'Urgency', csvDone:'CSV file saved. Open it in Excel, Numbers or Google Sheets.', printedOn:'List prepared', listHint:'CSV and print include the whole list below with documents, steps and your checkmarks.'
 }

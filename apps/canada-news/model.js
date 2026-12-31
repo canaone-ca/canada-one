@@ -20,3 +20,17 @@ export function filterNews(items,{city='',topic='',query='',sort='newest'}={}){
 export function readSaved(storage){try{const a=JSON.parse(storage.getItem('canada-news.saved.v1')||'[]');if(!Array.isArray(a))return [];return a.filter(x=>{try{validateNews([x]);return true}catch{return false}}).filter((x,i,all)=>all.findIndex(y=>y.id===x.id)===i)}catch{return []}}
 export function toggleSaved(items,article,storage){const next=items.some(a=>a.id===article.id)?items.filter(a=>a.id!==article.id):[...items,article];storage.setItem('canada-news.saved.v1',JSON.stringify(next));return next;}
 export function relatedNews(items,article){return filterNews(items.filter(a=>a.id!==article.id)).sort((a,b)=>(Number(b.topic===article.topic)*2+Number(b.city===article.city))-(Number(a.topic===article.topic)*2+Number(a.city===article.city))).slice(0,3);}
+
+// Markdown export: plain text that opens in any notes app, works offline.
+const mdEscape=s=>String(s).replace(/([\\`*_{}\[\]<>#|])/g,'\\$1').replace(/^(\s*)([-+])(\s)/,'$1\\$2$3').replace(/^(\s*\d+)\.(\s)/,'$1\\.$2');
+export function articleMarkdown(a,lang,{cities,topics,strings},level=1){
+ const b=a[lang],t=strings[lang],h='#'.repeat(level);
+ const day=new Intl.DateTimeFormat(lang==='ru'?'ru-CA':'en-CA',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(a.date));
+ return [`${h} ${mdEscape(b.title)}`,'',`**${mdEscape(cities[a.city][lang])}** · ${mdEscape(topics[a.topic][lang])} · ${day} · ${a.readingMinutes} ${t.minutes}`,'',`> ${mdEscape(b.summary)}`,'',...b.body.flatMap(p=>[mdEscape(p),'']),`_${mdEscape(t.fiction)}_`].join('\n')+'\n';
+}
+export function shelfMarkdown(items,lang,dict,now=new Date()){
+ const t=dict.strings[lang],day=new Intl.DateTimeFormat(lang==='ru'?'ru-CA':'en-CA',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(now);
+ const list=filterNews(items);
+ return [`# ${t.savedTitle} · Canada One`,'',`${t.exportedOn}: ${day} · ${t.mdCount}: ${list.length}`,'',...list.flatMap(a=>['---','',articleMarkdown(a,lang,dict,2)])].join('\n').replace(/\n{3,}/g,'\n\n');
+}
+export function markdownName(lang,id,now=new Date()){return `canada-news-${id||'saved'}-${lang}-${now.toISOString().slice(0,10)}.md`}

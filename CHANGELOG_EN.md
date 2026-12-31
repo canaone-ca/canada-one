@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 1.5.0 — 2027-01-01
+
+- Download a story or your whole Read later shelf as Markdown. The file opens in notes apps and any text editor, and the button works offline.
+- Download your support matches as a CSV spreadsheet, or print the whole list with documents, steps and your checkmarks to share with a caseworker.
+
 ## 1.4.0 — 2026-12-30
 
 - Save classified filters under a name. Each search counts new matches since you last opened it.

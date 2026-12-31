@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.5.0 — 2027-01-01
+
+- Download your support matches as a CSV spreadsheet, or print the whole list with documents, steps and your checkmarks to share with a caseworker.
+
 ## 2026-12-24 — complete RU/EN parity
 
 - Paired documents and screenshots, language-specific manifest and installed name, translation checks and offline startup with a language parameter.

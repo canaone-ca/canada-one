@@ -14,6 +14,11 @@ Switch languages or use A+ for larger text. Press Tab to move, Enter to choose a
 
 [Profile](docs/screenshots/en-390-person.png) · [Urgency](docs/screenshots/en-390-time.png) · [Matches](docs/screenshots/en-390-results.png) · [Directory](docs/screenshots/en-390-catalog.png) · [Checklist](docs/screenshots/en-390-detail.png)
 
+
+## CSV and printable list
+
+Answer the three questions or open the directory. Above the list are “Download CSV” and “Print this list”. The UTF-8 CSV opens in Excel, Numbers and Google Sheets: category, program, description, who it is for, urgency, documents, steps and how many items you checked. Printing shows the whole list with ☑ and ☐ marks; the print dialog can save a PDF. Nothing is sent anywhere — the file is created in the browser.
+
 ## First launch
 
 1. Download and unpack the project. Open the folder containing `index.html`. You need Python 3.9 or later. No build or package installation is required.

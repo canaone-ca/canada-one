@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.5.0 — 2027-01-01
+
+- Download a story or your whole Read later shelf as Markdown. The file opens in notes apps and any text editor, and the button works offline.
+
 ## 2026-12-24 — complete RU/EN parity
 
 - Paired documents and screenshots, language-specific manifest and installed name, translation checks and offline startup with a language parameter.

@@ -1,5 +1,5 @@
 const prefix = 'canada-social-' + self.registration.scope + '-'
-const cacheName = prefix + 'parity-20261224-1'
+const cacheName = prefix + 'release-20270101-1'
 const files = ['./','index.html','app.js','model.js','strings.js','style.css',
   'manifest.webmanifest','manifest.ru.webmanifest','language.js','icon.svg','icon-192.png','icon-512.png','config.json']
 self.addEventListener('install', event => event.waitUntil((async () => {

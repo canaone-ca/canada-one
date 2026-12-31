@@ -1,1 +1,1 @@
-{"name":"canada-social","private":true,"type":"module","scripts":{"test":"node --test"}}
+{"name":"canada-social","version":"1.5.0","private":true,"type":"module","scripts":{"test":"node --test"}}

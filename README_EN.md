@@ -2,8 +2,8 @@
 
 [Read the English guide](README.md) · [Читать по-русски](README_RU.md)
 
-## What’s new in 1.4.0
+## What’s new in 1.5.0
 
-Save classified filters under a name. Each search counts new matches since you last opened it.
+Download a story or your whole Read later shelf as Markdown. The file opens in notes apps and any text editor, and the button works offline.
 
-Share a trip calculation. The link restores your stations and time. The text includes travel times and costs for each option.
+Download your support matches as a CSV spreadsheet, or print the whole list with documents, steps and your checkmarks to share with a caseworker.

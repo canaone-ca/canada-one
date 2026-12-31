@@ -56,7 +56,18 @@ footer{padding:1.5rem 0}
  .choices{gap:9px}
  .choices button{min-height:3.35rem}
 }
+
+.printlist{display:none}
+.listtools{margin:1rem 0 .3rem}
+.listtools button{border:1px solid var(--line);background:white}
+.listtools .primary{border-color:var(--red);background:var(--red);color:white}
+button:disabled{opacity:.5;cursor:not-allowed}
 @media print{
+ .printing-list main>:not(.printlist):not(h2){display:none}
+ .printing-list .printlist{display:block}
+ .printlist article{break-inside:avoid;border-top:1pt solid black;padding:.5rem 0}
+ .printlist h4{margin:.4rem 0 .1rem;font-size:11pt}
+ .printlist ul{margin:0;padding-left:0;list-style:none}
  header,nav,footer,.actions,.hint,#skip,#offline,#warning{display:none}
  body,.large{font-size:12pt;background:white;color:black}
  .wrap{width:100%}

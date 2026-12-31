@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validateNews,filterNews,readSaved,toggleSaved,relatedNews} from '../model.js';
+import {validateNews,filterNews,readSaved,toggleSaved,relatedNews,articleMarkdown,shelfMarkdown,markdownName} from '../model.js';
 import {strings,cities,topics} from '../strings.js';
 const news=JSON.parse(fs.readFileSync(new URL('../data/news.json',import.meta.url)));
 const storage=()=>{const m=new Map();return {getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,v)}};
@@ -58,4 +58,40 @@ test('service worker precaches all covers and full bundled data; relative resour
  const sw=fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8');assert.ok(sw.includes("'data/news.json'"));
  for(const topic of Object.keys(topics))for(let i=0;i<6;i++)assert.ok(fs.existsSync(new URL(`../art/${topic}-${i}.svg`,import.meta.url)));
  const manifest=JSON.parse(fs.readFileSync(new URL('../manifest.webmanifest',import.meta.url)));assert.equal(manifest.scope,'./');for(const i of manifest.icons)assert.ok(fs.existsSync(new URL('../'+i.src,import.meta.url)));
+});
+const mdItems=validateNews(JSON.parse(fs.readFileSync(new URL('../data/news.json',import.meta.url))));
+const mdDict={strings,cities,topics};
+test('story Markdown has title, meta, summary quote, every paragraph and the demo note',()=>{
+ for(const lang of ['ru','en']){
+  const a=mdItems[0],md=articleMarkdown(a,lang,mdDict);
+  assert.ok(md.startsWith('# '));
+  assert.ok(md.includes(cities[a.city][lang])&&md.includes(topics[a.topic][lang]));
+  assert.ok(md.includes('\n> '));
+  assert.equal(md.split('\n\n').length>=a[lang].body.length+3,true);
+  assert.ok(md.trimEnd().endsWith('_'));
+  assert.ok(md.includes(strings[lang].fiction.slice(0,20)));
+ }
+ assert.ok(!/[А-Яа-яЁё]/u.test(articleMarkdown(mdItems[0],'en',mdDict)));
+});
+test('shelf Markdown lists saved stories newest first as level-2 sections',()=>{
+ const pick=[mdItems[3],mdItems[0],mdItems[5]],md=shelfMarkdown(pick,'ru',mdDict,new Date('2027-01-01T00:00:00Z'));
+ assert.ok(md.startsWith('# '+strings['ru'].savedTitle));
+ assert.ok(md.includes(strings['ru'].mdCount+': 3'));
+ assert.equal((md.match(/^## /gm)||[]).length,3);
+ const order=[...md.matchAll(/^## (.*)$/gm)].map(m=>m[1]);
+ const expected=[...pick].sort((a,b)=>Date.parse(b.date)-Date.parse(a.date)||a.id.localeCompare(b.id)).map(a=>articleMarkdown(a,'ru',mdDict).split('\n')[0].slice(2));
+ assert.deepEqual(order,expected);
+ assert.ok(!/\n{3,}/.test(md));
+ assert.ok(shelfMarkdown([],'en',mdDict).includes(strings.en.mdCount+': 0'));
+});
+test('Markdown special characters in titles do not break formatting',()=>{
+ const a=structuredClone(mdItems[0]);a.en.title='# 1. *Big* [sale] <b>';a.en.body=['- not a list','2. not numbered'];
+ const md=articleMarkdown(a,'en',mdDict);
+ assert.ok(md.startsWith('# \\# 1. \\*Big\\* \\[sale\\] \\<b\\>'));
+ assert.ok(md.includes('\n\\- not a list\n')&&md.includes('\n2\\. not numbered\n'));
+});
+test('file names carry story id, language and date',()=>{
+ const d=new Date('2027-01-01T08:00:00Z');
+ assert.equal(markdownName('ru','',d),'canada-news-saved-ru-2027-01-01.md');
+ assert.equal(markdownName('en',mdItems[0].id,d),`canada-news-${mdItems[0].id}-en-2027-01-01.md`);
 });
