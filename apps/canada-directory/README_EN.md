@@ -10,6 +10,10 @@ Find a service by city, RU/UK/EN language and opening hours. Open its card for a
 
 
 
+## Widget for your website
+
+Open the Embed tab. Pick a city, a service type, the widget language and a height from 400 to 1200 px. Click Copy code and paste it into your page HTML. The preview below shows the widget as visitors will see it: no header or menu, with search, filters and cards. The Open full app link leads to the complete app. The widget works with the copy of the app where you opened it: if that site is unavailable, the widget on your page will not load.
+
 ## First launch
 
 Download and unpack the app into an empty folder. Open the folder containing `index.html`. You need Python 3.9 or later; there are no packages or build steps.

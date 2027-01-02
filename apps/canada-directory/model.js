@@ -40,3 +40,9 @@ export function calendar(item,city,lang,today=new Date()){
 export function stepForProvince(item,p){return {...item,title:Object.fromEntries(Object.entries(item.title).map(([k,v])=>[k,v.replace('{insurance}',p.insurance)])),url:item.id==='health'?p.healthURL:item.id==='drive'?p.driveURL:item.url}}
 export function progress(items,checked){const valid=items.filter(x=>checked.includes(x.id)).length;return {done:valid,total:items.length,percent:Math.round(valid/items.length*100)}}
 export function nextStep(questions,question,index){const q=questions.find(x=>x.id===question);const a=q?.answers[index];if(!a)throw Error('Invalid answer');return a}
+
+// Embeddable widget (directory). The origin and path come from the running page, so the code always points to where the app is hosted.
+export function embedOptions(search,content){const q=new URLSearchParams(search);if(q.get('embed')!=='1')return null;const pick=(key,list)=>list.some(x=>x.id===q.get(key))?q.get(key):'';return {city:pick('city',content.cities),kind:pick('kind',content.kinds)}}
+export function embedURL(origin,path,{lang='ru',city='',kind=''}={}){const p=new URLSearchParams({embed:'1',lang:lang==='en'?'en':'ru'});if(city)p.set('city',city);if(kind)p.set('kind',kind);return origin+path+'?'+p.toString()}
+export const embedHeight=value=>Math.min(1200,Math.max(400,Math.round(Number(value))||640));
+export function embedCode(url,title,height){return `<iframe src="${escapeHTML(url)}" title="${escapeHTML(title)}" width="100%" height="${embedHeight(height)}" style="border:0;max-width:100%" loading="lazy" referrerpolicy="no-referrer"></iframe>`}

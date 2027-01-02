@@ -210,5 +210,57 @@
   "network": {
     "ru": "Официальные сайты открываются отдельно и требуют интернета.",
     "en": "Official websites open separately and need internet."
+  },
+  "embed": {
+    "ru": "Код для сайта",
+    "en": "Embed"
+  },
+  "embedTitle": {
+    "ru": "Справочник на вашем сайте",
+    "en": "Directory on your website"
+  },
+  "embedIntro": {
+    "ru": "Выберите город, вид и язык, скопируйте код и вставьте его в HTML своей страницы. Виджет откроется без шапки и меню, с поиском и карточками.",
+    "en": "Choose a city, type and language, copy the code and paste it into your page’s HTML. The widget opens without the header and menu, with search and listings."
+  },
+  "embedHeight": {
+    "ru": "Высота, px",
+    "en": "Height, px"
+  },
+  "embedLanguage": {
+    "ru": "Язык виджета",
+    "en": "Widget language"
+  },
+  "embedCodeLabel": {
+    "ru": "Код вставки",
+    "en": "Embed code"
+  },
+  "copy": {
+    "ru": "Скопировать код",
+    "en": "Copy code"
+  },
+  "copied": {
+    "ru": "Код скопирован. Вставьте его в HTML страницы.",
+    "en": "Code copied. Paste it into your page’s HTML."
+  },
+  "copyFail": {
+    "ru": "Браузер не дал доступ к буферу. Код выделен, скопируйте его вручную.",
+    "en": "The browser blocked clipboard access. The code is selected, copy it manually."
+  },
+  "preview": {
+    "ru": "Предпросмотр",
+    "en": "Preview"
+  },
+  "openFull": {
+    "ru": "Открыть полностью",
+    "en": "Open full app"
+  },
+  "embedNote": {
+    "ru": "Виджет работает с той копией приложения, где вы его открыли. Пока сайт приложения недоступен, виджет на вашей странице не загрузится.",
+    "en": "The widget runs from the copy of the app where you opened it. If that copy is offline, the widget on your page will not load."
+  },
+  "widgetTitle": {
+    "ru": "Справочник Canada One",
+    "en": "Canada One directory"
   }
 }

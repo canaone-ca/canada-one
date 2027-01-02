@@ -6,15 +6,13 @@ Plan your first weeks in Canada with a checklist for your province, then explore
 
 **[Try the nine mini apps](https://canaone.ca/demo/?lang=en)** · [Читать по-русски](README_RU.md) · [Visit Canada One](https://canaone.ca/en/)
 
-[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) **v1.5.0**
+[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) **v1.6.0**
 
 ![Canada One mini apps in the browser](assets/demo.png)
 
-## What’s new in 1.5.0
+## What’s new in 1.6.0
 
-Download a story or your whole Read later shelf as Markdown. The file opens in notes apps and any text editor, and the button works offline.
-
-Download your support matches as a CSV spreadsheet, or print the whole list with documents, steps and your checkmarks to share with a caseworker.
+Embed the business directory on your own website. On the Embed tab, pick a city, service type, language and height, copy the code and paste it into your page HTML. The widget opens without the header and menu, with search and cards.
 
 ## Quick start
 

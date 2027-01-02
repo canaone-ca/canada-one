@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 1.6.0 — 2027-01-02
+
+- Embed the business directory on your own website: an Embed tab with city, service type, language and height, the embed code and a live preview. The widget opens without the header and menu, with search and cards.
+
 ## 1.5.0 — 2027-01-01
 
 - Download a story or your whole Read later shelf as Markdown. The file opens in notes apps and any text editor, and the button works offline.

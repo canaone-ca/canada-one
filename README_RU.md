@@ -6,15 +6,13 @@
 
 **[Попробовать девять мини-приложений](https://canaone.ca/demo/?lang=ru)** · [Read in English](README.md) · [Открыть Canada One](https://canaone.ca/)
 
-[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) **v1.5.0**
+[![Guides CC BY 4.0](https://img.shields.io/badge/Guides-CC%20BY%204.0-156457)](LICENSE) [![Apps MIT](https://img.shields.io/badge/Apps-MIT-156457)](apps/canada-newcomer/LICENSE) **v1.6.0**
 
 ![Мини-приложения Canada One в браузере](assets/demo-ru.png)
 
-## Новое в 1.5.0
+## Новое в 1.6.0
 
-Скачайте статью или всю полку «Прочитать позже» в Markdown. Файл открывается в заметках и любом текстовом редакторе, кнопка работает и без сети.
-
-Скачайте подборку помощи в CSV для таблицы или распечатайте весь список с документами, шагами и вашими отметками, чтобы передать соцработнику.
+Встройте справочник компаний на свой сайт. На вкладке «Код для сайта» выберите город, вид услуги, язык и высоту, скопируйте код и вставьте в HTML страницы. Виджет открывается без шапки и меню, с поиском и карточками.
 
 ## Быстрый старт
 

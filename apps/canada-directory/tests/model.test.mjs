@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep} from '../model.js';
+import {text,escapeHTML,readStore,toggle,eventDate,inPeriod,cityClock,isOpen,filterItems,safeOfficial,calendar,stepForProvince,progress,nextStep,embedOptions,embedURL,embedHeight,embedCode} from '../model.js';
 const d=JSON.parse(fs.readFileSync(new URL('../data/content.json',import.meta.url)));
 const strings=JSON.parse(fs.readFileSync(new URL('../strings.json',import.meta.url)));
 test('all visible strings have RU and EN',()=>{for(const [k,v]of Object.entries(strings)){assert.ok(v.ru,k);assert.ok(v.en,k)}});
@@ -30,4 +30,21 @@ if(d.type==='health'){
  test('emergency route immediately offers 911',()=>{const n=nextStep(d.health.questions,'emergency',0);assert.equal(n.result,'emergency');assert.equal(d.health.results[n.result].phone,'911')});
  test('all care routes reachable and no dead ends',()=>{const seen=new Set();function visit(id){const q=d.health.questions.find(x=>x.id===id);assert.ok(q);for(let i=0;i<q.answers.length;i++){const a=nextStep(d.health.questions,id,i);if(a.result){assert.ok(d.health.results[a.result]);seen.add(a.result)}else visit(a.next)}}visit('emergency');assert.equal(seen.size,5)});
  test('health phrases are complete in both languages and help references are official',()=>{for(const p of d.health.phrases){assert.ok(p.ru);assert.ok(p.en)}for(const p of d.provinces){assert.ok(safeOfficial(p.helpURL));assert.equal(p.line,'811')}assert.throws(()=>nextStep(d.health.questions,'emergency',9))});
+}
+if(d.type==='directory'){
+ test('embed mode reads only known city and type from the address',()=>{
+  assert.equal(embedOptions('?lang=en',d),null);
+  assert.deepEqual(embedOptions('?embed=1&city=calgary&kind=home',d),{city:'calgary',kind:'home'});
+  assert.deepEqual(embedOptions('?embed=1&city=paris&kind=%3Cscript%3E',d),{city:'',kind:''});
+ });
+ test('embed code points to the running copy of the app with chosen filters',()=>{
+  const url=embedURL('ORIGIN','/apps/canada-directory/index.html',{lang:'en',city:'toronto',kind:'legal'});
+  assert.equal(url,'ORIGIN/apps/canada-directory/index.html?embed=1&lang=en&city=toronto&kind=legal');
+  assert.equal(embedURL('ORIGIN','/x/',{lang:'xx'}),'ORIGIN/x/?embed=1&lang=ru');
+  const code=embedCode(url,'Canada One "demo"',900);
+  assert.match(code,/^<iframe src="ORIGIN[^"]*embed=1&amp;lang=en&amp;city=toronto&amp;kind=legal" /);
+  assert.match(code,/title="Canada One &quot;demo&quot;"/);
+  assert.match(code,/height="900"/);assert.match(code,/loading="lazy"/);assert.ok(!code.includes('<script'));
+  assert.equal(embedHeight('abc'),640);assert.equal(embedHeight(50),400);assert.equal(embedHeight(5000),1200);
+ });
 }
